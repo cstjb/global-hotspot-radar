@@ -1,39 +1,921 @@
 {
-  "generated_at": "2026-11-30T22:33:38.484170+00:00",
+  "generated_at": "2026-12-01T11:48:25.299179+00:00",
   "event_count": 10,
   "run": {
-    "status": "partial",
-    "articles_fetched": 137,
-    "articles_unique": 137,
-    "errors": [
-      {
-        "source": "GDELT: (conflict OR election OR economy OR technolog",
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
-      }
-    ]
+    "status": "success",
+    "articles_fetched": 179,
+    "articles_unique": 176,
+    "errors": []
   },
   "events": [
     {
-      "event_id": "evt_9f81ba5290822acf385e",
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "event_id": "evt_154f44f1fa079f1ecdcc",
+      "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
       "category": "国际政治",
-      "score": 81.3,
+      "score": 89.1,
       "score_breakdown": {
-        "coverage": 22.0,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 19.3,
+        "coverage": 20.8,
+        "source_diversity": 14.4,
+        "region_diversity": 7.5,
+        "recency": 21.6,
         "credibility": 9.8,
         "impact": 11.0,
-        "velocity": 3.5
+        "velocity": 3.9
       },
-      "first_seen": "2026-11-29T08:41:47+00:00",
-      "last_updated": "2026-11-30T19:23:04+00:00",
-      "source_count": 3,
-      "article_count": 8,
+      "first_seen": "2026-11-30T08:40:34+00:00",
+      "last_updated": "2026-12-01T11:22:00+00:00",
+      "source_count": 4,
+      "article_count": 7,
       "sources": [
+        "Al Jazeera",
         "BBC World",
         "DW Top Stories",
+        "NPR World"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East",
+        "North America"
+      ],
+      "keywords": [
+        "north",
+        "kim",
+        "china",
+        "jong",
+        "visit",
+        "jinping",
+        "state",
+        "korea's"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的7篇报道，当前关注的国际政治事件为“North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "North Korea",
+          "Kim Jong Un",
+          "China Why",
+          "China",
+          "Xi Jinping",
+          "Beijing North Korea",
+          "North Korean",
+          "Beijing"
+        ],
+        "latest_progress": [
+          "12月01日 11:22 UTC，DW Top Stories报道：“North Korea's Kim Jong Un arrives in China”。",
+          "12月01日 11:17 UTC，Al Jazeera报道：“Why is North Korea’s Kim Jong Un visiting China now?”。",
+          "12月01日 10:46 UTC，BBC World报道：“North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_8b0c2e5b38b70ef6c717",
+          "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-arrives-in-china/a-80103010?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/north-korea-s-kim-jong-un-arrives-in-china/a-80103010?maca=en-rss-en-top-1022-rdf",
+          "title": "North Korea's Kim Jong Un arrives in China",
+          "summary": "Kim's armored train pulled into Beijing Railway Station. The North Korean leader is expected to meet Chinese President Xi Jinping during the state visit.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-01T11:22:00+00:00",
+          "fetched_at": "2026-12-01T11:48:22.818851+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_f5b988f6742b13a783ee",
+          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss",
+          "title": "Why is North Korea’s Kim Jong Un visiting China now?",
+          "summary": "Analysts see the visit as an opportunity for North Korea to renew diplomacy with the US through China's help.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-01T11:17:08+00:00",
+          "fetched_at": "2026-12-01T11:48:23.291384+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_c8b690c8ec584c44eb1c",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_campaign=rss&at_medium=RSS",
+          "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+          "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-01T10:46:38+00:00",
+          "fetched_at": "2026-12-01T11:48:22.260797+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa53/live/1919c120-ed79-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "article_id": "art_c11c277479a37aca9d13",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
+          "title": "North Korea’s Kim Jong Un in China for first state visit",
+          "summary": "Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-01T05:15:15+00:00",
+          "fetched_at": "2026-12-01T11:48:23.293764+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_dbd91fe41200930727f6",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+          "canonical_url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+          "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+          "summary": "China has long been North Korea's main diplomatic backer and economic pipeline. But there have been questions about the countries' ties in recent years as Kim has shifted his foreign policy focus to Russia.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-01T01:47:24+00:00",
+          "fetched_at": "2026-12-01T11:48:23.007351+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_bab6155974c038528f02",
+          "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_campaign=rss&at_medium=RSS",
+          "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+          "summary": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-11-30T09:12:54+00:00",
+          "fetched_at": "2026-12-01T11:48:22.262627+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dd9/live/c0544430-ec9b-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "article_id": "art_a70c0ae3cb799d610786",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+          "canonical_url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+          "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+          "summary": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-11-30T08:40:34+00:00",
+          "fetched_at": "2026-12-01T11:48:23.007918+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1fda8865020bfb357950",
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+      "category": "军事安全",
+      "score": 81.6,
+      "score_breakdown": {
+        "coverage": 16.1,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 21.8,
+        "credibility": 9.9,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-01T06:12:20+00:00",
+      "last_updated": "2026-12-01T11:36:02+00:00",
+      "source_count": 3,
+      "article_count": 4,
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "israeli",
+        "west",
+        "bank",
+        "attacks",
+        "churches",
+        "settler",
+        "palestinians",
+        "violence"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的4篇报道，当前关注的军事安全事件为“The retired Israeli generals protecting Palestinians from West Bank settler attacks”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Israeli",
+          "West Bank",
+          "Palestinian",
+          "Palestinians"
+        ],
+        "latest_progress": [
+          "12月01日 11:36 UTC，BBC World报道：“Israeli extremists set fire to churches in West Bank, drawing outrage”。",
+          "12月01日 09:54 UTC，DW Top Stories报道：“Israeli settlers who set fire to West Bank churches condemned as 'terrorists'”。",
+          "12月01日 09:43 UTC，Al Jazeera报道：“Israeli settlers target churches in attacks on Palestinian villages”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_ea583c339230d4190eb2",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_campaign=rss&at_medium=RSS",
+          "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+          "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-01T11:36:02+00:00",
+          "fetched_at": "2026-12-01T11:48:22.260614+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d75b/live/21dcfb50-ed6b-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "article_id": "art_83d7f08c95aab3a21ce3",
+          "url": "https://www.dw.com/en/israeli-settlers-who-set-fire-to-west-bank-churches-condemned-as-terrorists/a-80103722?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/israeli-settlers-who-set-fire-to-west-bank-churches-condemned-as-terrorists/a-80103722?maca=en-rss-en-top-1022-rdf",
+          "title": "Israeli settlers who set fire to West Bank churches condemned as 'terrorists'",
+          "summary": "Religious and state officials confirmed the attacks, promising swift justice for the perpetrators. There has been an increase in Israeli settler violence in the occupied West Bank in recent years.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-01T09:54:00+00:00",
+          "fetched_at": "2026-12-01T11:48:22.819207+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_dbf7c8c9794cd24e5c1d",
+          "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
+          "title": "Israeli settlers target churches in attacks on Palestinian villages",
+          "summary": "US ambassador to Israel condemns attacks on churches in Taybeh and Aboud near Ramallah in the occupied West Bank.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-01T09:43:10+00:00",
+          "fetched_at": "2026-12-01T11:48:23.292269+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_b576969ade5ab537fc8c",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_campaign=rss&at_medium=RSS",
+          "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+          "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-01T06:12:20+00:00",
+          "fetched_at": "2026-12-01T11:48:22.262985+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5b9/live/7a1af270-ed7c-11f1-b51d-fbf7c298adc7.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_bef890e57c81dc80afae",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "category": "国际政治",
+      "score": 74.4,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 20.4,
+        "credibility": 9.8,
+        "impact": 11.0,
+        "velocity": 3.4
+      },
+      "first_seen": "2026-11-30T20:54:00+00:00",
+      "last_updated": "2026-12-01T10:03:04+00:00",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "border",
+        "russia",
+        "estonia",
+        "months",
+        "crossings",
+        "shuts",
+        "alleged",
+        "russian"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的国际政治事件为“Estonia's border shutdown with Russia poses dilemma for families”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Why",
+          "Estonia",
+          "Russia",
+          "Russian"
+        ],
+        "latest_progress": [
+          "12月01日 10:03 UTC，Al Jazeera报道：“Why is Estonia closing all border crossings with Russia?”。",
+          "11月30日 22:03 UTC，BBC World报道：“Estonia's border shutdown with Russia poses dilemma for families”。",
+          "11月30日 20:54 UTC，DW Top Stories报道：“Estonia shuts border with Russia over alleged Russian sabotage plot”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_5fe9cd3f2909dc6b7e2b",
+          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss",
+          "title": "Why is Estonia closing all border crossings with Russia?",
+          "summary": "The decision is 'a protective measure and an asymmetric response' following Moscow's 'sabotage' attempts on Tallinn.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-01T10:03:04+00:00",
+          "fetched_at": "2026-12-01T11:48:23.292023+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_84b719499715d6a092a9",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_campaign=rss&at_medium=RSS",
+          "title": "Estonia's border shutdown with Russia poses dilemma for families",
+          "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-11-30T22:03:24+00:00",
+          "fetched_at": "2026-12-01T11:48:22.261990+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a16/live/e1db8890-ed7a-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "article_id": "art_547d473c1f7dd4dd246b",
+          "url": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-top-1022-rdf",
+          "title": "Estonia shuts border with Russia over alleged Russian sabotage plot",
+          "summary": "Estonia said the border would be closed for 6 months and could be reopened if Russia ends its \"aggressive acts\" against European countries.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-11-30T20:54:00+00:00",
+          "fetched_at": "2026-12-01T11:48:22.819967+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_342d89413216a7f17cd9",
+      "title": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
+      "category": "军事安全",
+      "score": 73.7,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 21.7,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 3.1
+      },
+      "first_seen": "2026-11-30T20:46:16+00:00",
+      "last_updated": "2026-12-01T11:28:32+00:00",
+      "source_count": 2,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "NPR World"
+      ],
+      "regions": [
+        "Middle East",
+        "North America"
+      ],
+      "keywords": [
+        "former",
+        "syrian",
+        "general",
+        "arrested",
+        "wanted",
+        "lebanon",
+        "bassam",
+        "al-hassan"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、NPR World等来源的3篇报道，当前关注的军事安全事件为“Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Who",
+          "Bassam",
+          "Hassan",
+          "Syrian",
+          "Lebanon",
+          "Former Syrian"
+        ],
+        "latest_progress": [
+          "12月01日 11:28 UTC，Al Jazeera报道：“Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?”。",
+          "12月01日 04:51 UTC，Al Jazeera报道：“Former Syrian general arrested for ties to 2013 chemical attack”。",
+          "11月30日 20:46 UTC，NPR World报道：“Former Syrian general wanted for crimes against humanity arrested in Lebanon”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_4f63d93ce1b792e1a8d3",
+          "url": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss",
+          "title": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
+          "summary": "Former adviser to Bashar al-Assad wanted by France over alleged role in chemical weapons attacks in Syria in 2013.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-01T11:28:32+00:00",
+          "fetched_at": "2026-12-01T11:48:23.291226+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_9074da623c875ad6d699",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+          "title": "Former Syrian general arrested for ties to 2013 chemical attack",
+          "summary": "Bassam al-Hassan, a former Syrian major general wanted by France has been arrested.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-01T04:51:49+00:00",
+          "fetched_at": "2026-12-01T11:48:23.293873+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_82f293d16a2fe6b9e7bf",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+          "canonical_url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+          "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+          "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-11-30T20:46:16+00:00",
+          "fetched_at": "2026-12-01T11:48:23.007463+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_4663bac36004730b7356",
+      "title": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
+      "category": "军事安全",
+      "score": 72.5,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 21.5,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-01T09:45:02+00:00",
+      "last_updated": "2026-12-01T11:15:45+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "NPR World"
+      ],
+      "regions": [
+        "Middle East",
+        "North America"
+      ],
+      "keywords": [
+        "attacks",
+        "russian",
+        "ukraine",
+        "people",
+        "trains",
+        "ukrainians",
+        "adapt",
+        "railway"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、NPR World等来源的2篇报道，当前关注的军事安全事件为“Russian daytime attacks kill four people in Ukraine’s capital, Kyiv”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Russian",
+          "Ukraine",
+          "Kyiv Ukrainians"
+        ],
+        "latest_progress": [
+          "12月01日 11:15 UTC，Al Jazeera报道：“Russian daytime attacks kill four people in Ukraine’s capital, Kyiv”。",
+          "12月01日 09:45 UTC，NPR World报道：“Ukrainians adapt to Russian attacks on railway system”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_9504afebe626e7122ab2",
+          "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
+          "title": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
+          "summary": "The strikes occurred just after President Zelenskyy put cities on high alert and roads and bridges were closed.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-01T11:15:45+00:00",
+          "fetched_at": "2026-12-01T11:48:23.291519+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_6310cb5ea633c50eb7d9",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+          "canonical_url": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+          "title": "Ukrainians adapt to Russian attacks on railway system",
+          "summary": "Since the start of the war, planes can no longer fly in Ukraine so people must rely on trains. Last year, Russia began targeting moving trains in attacks.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-01T09:45:02+00:00",
+          "fetched_at": "2026-12-01T11:48:23.007090+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_5c68cfa0bbc2616d73c5",
+      "title": "UN investigation says Israel committed war crimes in Lebanon",
+      "category": "军事安全",
+      "score": 71.9,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 21.0,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-01T09:17:30+00:00",
+      "last_updated": "2026-12-01T10:38:36+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "NPR World"
+      ],
+      "regions": [
+        "Middle East",
+        "North America"
+      ],
+      "keywords": [
+        "crimes",
+        "israel",
+        "committed",
+        "war",
+        "lebanon",
+        "against",
+        "humanity",
+        "investigation"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、NPR World等来源的2篇报道，当前关注的军事安全事件为“UN investigation says Israel committed war crimes in Lebanon”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Israel",
+          "Lebanon",
+          "UN"
+        ],
+        "latest_progress": [
+          "12月01日 10:38 UTC，NPR World报道：“U.N. says it believes Israel may have committed crimes against humanity in Lebanon”。",
+          "12月01日 09:17 UTC，Al Jazeera报道：“UN investigation says Israel committed war crimes in Lebanon”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_c7e345722f645623d118",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+          "canonical_url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+          "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "summary": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-01T10:38:36+00:00",
+          "fetched_at": "2026-12-01T11:48:23.006949+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_ba3e3c94acc884e56215",
+          "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+          "title": "UN investigation says Israel committed war crimes in Lebanon",
+          "summary": "Report details violations including intentional killings, enforced disappearances and the razing of whole villages.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-01T09:17:30+00:00",
+          "fetched_at": "2026-12-01T11:48:23.292500+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e60187a9c837f205cd0c",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "category": "军事安全",
+      "score": 67.3,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 2.5,
+        "recency": 20.4,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 3.4
+      },
+      "first_seen": "2026-12-01T01:14:00+00:00",
+      "last_updated": "2026-12-01T09:58:55+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "execution",
+        "judge",
+        "pauses",
+        "fort",
+        "hood",
+        "firing",
+        "squad",
+        "nidal"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“US judge pauses planned firing squad execution of Fort Hood attacker”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "US",
+          "Fort Hood"
+        ],
+        "latest_progress": [
+          "12月01日 09:58 UTC，BBC World报道：“US judge pauses planned firing squad execution of Fort Hood attacker”。",
+          "12月01日 01:14 UTC，DW Top Stories报道：“US judge pauses execution of Fort Hood shooter”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_8ccc99994e273aed5363",
+          "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_campaign=rss&at_medium=RSS",
+          "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+          "summary": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-01T09:58:55+00:00",
+          "fetched_at": "2026-12-01T11:48:22.261382+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/925e/live/a14aee40-ed13-11f1-99a1-253766e7ad8b.jpg"
+        },
+        {
+          "article_id": "art_c50008a2f355592ad87f",
+          "url": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571?maca=en-rss-en-top-1022-rdf",
+          "title": "US judge pauses execution of Fort Hood shooter",
+          "summary": "The execution by firing squad of Nidal Hasan, which had been scheduled for this week, has been postponed, enabling the convict to appeal his death sentence.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-01T01:14:00+00:00",
+          "fetched_at": "2026-12-01T11:48:22.819877+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ac6c1de35cf45ac9edc3",
+      "title": "以科技创新铸就先进制造业 _ 广州日报大洋网",
+      "category": "科技AI",
+      "score": 67.1,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 2.5,
+        "recency": 17.6,
+        "credibility": 7.5,
+        "impact": 9.8,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-01T02:30:00+00:00",
+      "last_updated": "2026-12-01T06:30:00+00:00",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "163.com",
+        "news.cyol.com",
+        "news.dayoo.com"
+      ],
+      "regions": [
+        "China"
+      ],
+      "keywords": [
+        "以科",
+        "科技",
+        "技创",
+        "创新",
+        "新铸",
+        "铸就",
+        "就先",
+        "先进"
+      ],
+      "analysis": {
+        "what_happened": "据163.com、news.cyol.com、news.dayoo.com等来源的3篇报道，当前关注的科技AI事件为“以科技创新铸就先进制造业 _ 广州日报大洋网”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
+        "participants": [
+          "163.com",
+          "news.cyol.com",
+          "news.dayoo.com"
+        ],
+        "latest_progress": [
+          "12月01日 06:30 UTC，news.cyol.com报道：“以科技创新铸就先进制造业”。",
+          "12月01日 02:30 UTC，163.com报道：“以科技创新铸就先进制造业”。",
+          "12月01日 02:30 UTC，news.dayoo.com报道：“以科技创新铸就先进制造业 _ 广州日报大洋网”。"
+        ],
+        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
+        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
+        "watch_indicators": [
+          "产品与模型实际能力",
+          "监管与出口限制",
+          "企业资本开支和商业化数据"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_f17888b641cd9519ecb1",
+          "url": "http://news.cyol.com/gb/news/articles/2026-12/01/content_mOAPKqfYqR.html",
+          "canonical_url": "https://news.cyol.com/gb/news/articles/2026-12/01/content_mOAPKqfYqR.html",
+          "title": "以科技创新铸就先进制造业",
+          "summary": "",
+          "source": "news.cyol.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-01T06:30:00+00:00",
+          "fetched_at": "2026-12-01T11:47:48.296243+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": null
+        },
+        {
+          "article_id": "art_876c88b14c169a26e74c",
+          "url": "https://www.163.com/news/article/LD290MGK000189FH.html",
+          "canonical_url": "https://www.163.com/news/article/LD290MGK000189FH.html",
+          "title": "以科技创新铸就先进制造业",
+          "summary": "",
+          "source": "163.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-01T02:30:00+00:00",
+          "fetched_at": "2026-12-01T11:47:48.295942+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": null
+        },
+        {
+          "article_id": "art_6b57eca8497b9f21890a",
+          "url": "https://news.dayoo.com/china/202612/01/139997_55029252.htm",
+          "canonical_url": "https://news.dayoo.com/china/202612/01/139997_55029252.htm",
+          "title": "以科技创新铸就先进制造业 _ 广州日报大洋网",
+          "summary": "",
+          "source": "news.dayoo.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-01T02:30:00+00:00",
+          "fetched_at": "2026-12-01T11:47:48.296306+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a163a70a772b3c783619",
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "category": "国际政治",
+      "score": 65.7,
+      "score_breakdown": {
+        "coverage": 17.9,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 11.1,
+        "credibility": 9.8,
+        "impact": 11.0,
+        "velocity": 3.6
+      },
+      "first_seen": "2026-11-29T22:23:49+00:00",
+      "last_updated": "2026-11-30T19:23:04+00:00",
+      "source_count": 2,
+      "article_count": 5,
+      "sources": [
+        "BBC World",
         "NPR World"
       ],
       "regions": [
@@ -43,30 +925,29 @@
       "keywords": [
         "spain's",
         "party",
-        "election",
         "far-right",
-        "vox",
-        "government",
-        "right",
-        "could"
+        "conservative",
+        "election",
+        "people's",
+        "wins",
+        "role"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的8篇报道，当前关注的国际政治事件为“Spain's right wing seeks coalition as PM resigns as party leader over election loss”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、NPR World等来源的5篇报道，当前关注的国际政治事件为“Spain's far right eyeing role in power for first time in 51 years”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
           "What Spain",
-          "Europe Spain",
-          "PM",
-          "Feijoo",
+          "Europe Who",
           "Spain",
+          "People",
+          "Party",
           "And",
-          "Congress",
-          "Vox"
+          "Congress"
         ],
         "latest_progress": [
           "11月30日 19:23 UTC，BBC World报道：“What Spain's election means for Europe”。",
-          "11月30日 15:51 UTC，DW Top Stories报道：“Spain's new PM Feijoo: A steady hand with a balancing act”。",
-          "11月30日 15:46 UTC，BBC World报道：“Spain's right wing seeks coalition as PM resigns as party leader over election loss”。"
+          "11月30日 17:08 UTC，BBC World报道：“Who are Spain's People's Party and what do they stand for?”。",
+          "11月30日 12:20 UTC，NPR World报道：“Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -87,41 +968,26 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-11-30T19:23:04+00:00",
-          "fetched_at": "2026-11-30T22:33:35.929427+00:00",
+          "fetched_at": "2026-12-01T11:48:22.263142+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg"
         },
         {
-          "article_id": "art_915c3ad940f4e688f265",
-          "url": "https://www.dw.com/en/spain-s-new-pm-feijoo-a-steady-hand-with-a-balancing-act/a-80099067?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/spain-s-new-pm-feijoo-a-steady-hand-with-a-balancing-act/a-80099067?maca=en-rss-en-top-1022-rdf",
-          "title": "Spain's new PM Feijoo: A steady hand with a balancing act",
-          "summary": "Alberto Nunez Feijoo is set to be Spain's new prime minister but must work with the right wing Vox party. Feijoo's rise has been slow and steady but the Galician has moved away from the moderate he once was.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-11-30T15:51:00+00:00",
-          "fetched_at": "2026-11-30T22:33:36.674010+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_8f188441fbfbc27c822f",
-          "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_campaign=rss&at_medium=RSS",
-          "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-          "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
+          "article_id": "art_b126597e57016cd1fc00",
+          "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_campaign=rss&at_medium=RSS",
+          "title": "Who are Spain's People's Party and what do they stand for?",
+          "summary": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-11-30T15:46:43+00:00",
-          "fetched_at": "2026-11-30T22:33:35.929237+00:00",
+          "published_at": "2026-11-30T17:08:12+00:00",
+          "fetched_at": "2026-12-01T11:48:22.262510+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b22/live/16794f20-ece9-11f1-99a1-253766e7ad8b.jpg"
         },
         {
           "article_id": "art_4a96884e9773998bc15c",
@@ -132,24 +998,9 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-11-30T12:20:11+00:00",
-          "fetched_at": "2026-11-30T22:33:36.820253+00:00",
+          "fetched_at": "2026-12-01T11:48:23.007700+00:00",
           "language": "en",
           "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_8367b6271153e996a597",
-          "url": "https://www.dw.com/en/spain-s-far-right-vox-sees-path-into-government-with-the-conservative-people-s-party/a-80096730?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/spain-s-far-right-vox-sees-path-into-government-with-the-conservative-people-s-party/a-80096730?maca=en-rss-en-top-1022-rdf",
-          "title": "Spain's far-right Vox sees path into government with the conservative People's Party",
-          "summary": "Spain's conservatives have won the election but fallen short of a majority, meaning far-right Vox could join the next government. Socialist Prime Minister Pedro Sanchez, who called the snap vote, has conceded defeat.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-11-30T11:38:00+00:00",
-          "fetched_at": "2026-11-30T22:33:36.675266+00:00",
-          "language": "en",
-          "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
         },
@@ -162,7 +1013,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-11-30T06:03:19+00:00",
-          "fetched_at": "2026-11-30T22:33:35.932310+00:00",
+          "fetched_at": "2026-12-01T11:48:22.262755+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -177,745 +1028,30 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-11-29T22:23:49+00:00",
-          "fetched_at": "2026-11-30T22:33:36.820989+00:00",
+          "fetched_at": "2026-12-01T11:48:23.008026+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
           "image_url": null
-        },
-        {
-          "article_id": "art_afa0307d1924d129e133",
-          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_campaign=rss&at_medium=RSS",
-          "title": "Why Spain's election is so important",
-          "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-11-29T08:41:47+00:00",
-          "fetched_at": "2026-11-30T22:33:35.932745+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_a88c06f199065bad4ef0",
-      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "event_id": "evt_b0ee579eb49c6fc985c3",
+      "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
       "category": "军事安全",
-      "score": 80.4,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 7.5,
-        "recency": 20.4,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-11-30T16:49:35+00:00",
-      "last_updated": "2026-11-30T20:46:16+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "NPR World"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East",
-        "North America"
-      ],
-      "keywords": [
-        "lebanon",
-        "syrian",
-        "wanted",
-        "general",
-        "chemical",
-        "arrested",
-        "former",
-        "bassam"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、NPR World等来源的3篇报道，当前关注的军事安全事件为“Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Former Syrian",
-          "Lebanon Lebanon",
-          "Syrian",
-          "Lebanon",
-          "Ghouta"
-        ],
-        "latest_progress": [
-          "11月30日 20:46 UTC，NPR World报道：“Former Syrian general wanted for crimes against humanity arrested in Lebanon”。",
-          "11月30日 19:37 UTC，BBC World报道：“Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks”。",
-          "11月30日 16:49 UTC，Al Jazeera报道：“Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_82f293d16a2fe6b9e7bf",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-          "canonical_url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-          "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-          "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-11-30T20:46:16+00:00",
-          "fetched_at": "2026-11-30T22:33:36.819792+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_9ed8a88b5992044dd394",
-          "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_campaign=rss&at_medium=RSS",
-          "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-          "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-11-30T19:37:09+00:00",
-          "fetched_at": "2026-11-30T22:33:35.930388+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg"
-        },
-        {
-          "article_id": "art_f74d14bda3b921786b12",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
-          "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
-          "summary": "Lebanon says it has arrested former Syrian military commander Bassam al-Hassan following a French judicial request.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-11-30T16:49:35+00:00",
-          "fetched_at": "2026-11-30T22:33:37.017862+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_154f44f1fa079f1ecdcc",
-      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
-      "category": "国际政治",
-      "score": 78.8,
-      "score_breakdown": {
-        "coverage": 16.1,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 21.7,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 4.4
-      },
-      "first_seen": "2026-11-30T08:40:34+00:00",
-      "last_updated": "2026-11-30T22:11:04+00:00",
-      "source_count": 3,
-      "article_count": 4,
-      "sources": [
-        "BBC World",
-        "DW Top Stories",
-        "NPR World"
-      ],
-      "regions": [
-        "Europe",
-        "North America"
-      ],
-      "keywords": [
-        "visit",
-        "kim",
-        "jong",
-        "china",
-        "state",
-        "jinping",
-        "north",
-        "trip"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的4篇报道，当前关注的国际政治事件为“Will Kim Jong Un's visit to China set up Trump meeting?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Kim Jong Un",
-          "China",
-          "Xi Jinping",
-          "Will Kim Jong Un",
-          "Trump",
-          "North Korea"
-        ],
-        "latest_progress": [
-          "11月30日 22:11 UTC，BBC World报道：“Kim Jong Un to visit China, says state media”。",
-          "11月30日 09:54 UTC，DW Top Stories报道：“Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties”。",
-          "11月30日 09:12 UTC，BBC World报道：“Will Kim Jong Un's visit to China set up Trump meeting?”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_c8b690c8ec584c44eb1c",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_campaign=rss&at_medium=RSS",
-          "title": "Kim Jong Un to visit China, says state media",
-          "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-11-30T22:11:04+00:00",
-          "fetched_at": "2026-11-30T22:33:35.930971+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
-        },
-        {
-          "article_id": "art_06d6ea0c52826a4b496f",
-          "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-top-1022-rdf",
-          "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
-          "summary": "It is the second time North Korea's Kim Jong Un will have visited China in recent months, but this would mark his first ever state visit.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-11-30T09:54:00+00:00",
-          "fetched_at": "2026-11-30T22:33:36.675392+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_bab6155974c038528f02",
-          "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_campaign=rss&at_medium=RSS",
-          "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
-          "summary": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-11-30T09:12:54+00:00",
-          "fetched_at": "2026-11-30T22:33:35.932165+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dd9/live/c0544430-ec9b-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "article_id": "art_a70c0ae3cb799d610786",
-          "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-          "canonical_url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-          "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-          "summary": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-11-30T08:40:34+00:00",
-          "fetched_at": "2026-11-30T22:33:36.820770+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_f866f388f261628085b3",
-      "title": "Estonia prepares to close Russian border crossings, deepening rift",
-      "category": "国际政治",
-      "score": 77.1,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 21.5,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-11-30T17:19:48+00:00",
-      "last_updated": "2026-11-30T22:03:24+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "estonia",
-        "border",
-        "russia",
-        "russian",
-        "crossings",
-        "national",
-        "security",
-        "alleged"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的国际政治事件为“Estonia prepares to close Russian border crossings, deepening rift”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Estonia",
-          "Russia",
-          "Russian"
-        ],
-        "latest_progress": [
-          "11月30日 22:03 UTC，BBC World报道：“Estonia's border shutdown with Russia poses dilemma for families”。",
-          "11月30日 20:54 UTC，DW Top Stories报道：“Estonia shuts border with Russia over alleged Russian sabotage plot”。",
-          "11月30日 17:19 UTC，Al Jazeera报道：“Estonia prepares to close Russian border crossings, deepening rift”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_84b719499715d6a092a9",
-          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_campaign=rss&at_medium=RSS",
-          "title": "Estonia's border shutdown with Russia poses dilemma for families",
-          "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-11-30T22:03:24+00:00",
-          "fetched_at": "2026-11-30T22:33:35.929746+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg"
-        },
-        {
-          "article_id": "art_547d473c1f7dd4dd246b",
-          "url": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-top-1022-rdf",
-          "title": "Estonia shuts border with Russia over alleged Russian sabotage plot",
-          "summary": "Estonia said the border would be closed for 6 months and could be reopened if Russia ends its \"aggressive acts\" against European countries.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-11-30T20:54:00+00:00",
-          "fetched_at": "2026-11-30T22:33:36.673340+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_a63173c0652b95f06780",
-          "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss",
-          "title": "Estonia prepares to close Russian border crossings, deepening rift",
-          "summary": "Estonia says move deemed crucial for national security after an alleged Moscow-led sabotage attempt.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-11-30T17:19:48+00:00",
-          "fetched_at": "2026-11-30T22:33:37.017411+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_7092d94540dc47672786",
-      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
-      "category": "国际政治",
-      "score": 74.3,
-      "score_breakdown": {
-        "coverage": 16.1,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 17.6,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 3.9
-      },
-      "first_seen": "2026-11-30T02:00:50+00:00",
-      "last_updated": "2026-11-30T17:12:42+00:00",
-      "source_count": 3,
-      "article_count": 4,
-      "sources": [
-        "BBC World",
-        "DW Top Stories",
-        "NPR World"
-      ],
-      "regions": [
-        "Europe",
-        "North America"
-      ],
-      "keywords": [
-        "trial",
-        "duterte",
-        "crimes",
-        "against",
-        "humanity",
-        "rodrigo",
-        "former",
-        "philippine"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的4篇报道，当前关注的国际政治事件为“Ex-president Duterte pleads not guilty as his crimes against humanity trial opens”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Ex",
-          "Duterte",
-          "Can Duterte",
-          "Former Philippine President Duterte",
-          "ICC",
-          "What",
-          "Rodrigo Duterte"
-        ],
-        "latest_progress": [
-          "11月30日 17:12 UTC，BBC World报道：“Ex-president Duterte pleads not guilty as his crimes against humanity trial opens”。",
-          "11月30日 10:00 UTC，NPR World报道：“Can Duterte's 'drug war' trial restore faith in international justice?”。",
-          "11月30日 08:47 UTC，DW Top Stories报道：“Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_11a4721e00946647f277",
-          "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_campaign=rss&at_medium=RSS",
-          "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
-          "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-11-30T17:12:42+00:00",
-          "fetched_at": "2026-11-30T22:33:35.929590+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad74/live/e29948d0-ed02-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "article_id": "art_212dff5df3ec50561f3e",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-          "canonical_url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-          "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
-          "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-11-30T10:00:00+00:00",
-          "fetched_at": "2026-11-30T22:33:36.820511+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_1306b0827a4467d61fa5",
-          "url": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-top-1022-rdf",
-          "title": "Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs",
-          "summary": "Victims' families sought justice over a crackdown that killed thousands in the Philippines. While prosecutors accuse Rodrigo Duterte of crimes against humanity, his lawyers dispute the case and his fitness for trial.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-11-30T08:47:00+00:00",
-          "fetched_at": "2026-11-30T22:33:36.675632+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_839eb2680edd5af93ba0",
-          "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_campaign=rss&at_medium=RSS",
-          "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-          "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-11-30T02:00:50+00:00",
-          "fetched_at": "2026-11-30T22:33:35.932457+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1cf3/live/39b075d0-eca9-11f1-a094-5fdc692f3e33.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_f5821348fcc4f3647ce4",
-      "title": "稳中求进每月看｜蓄势聚能阔步行 11月全国各地经济社会发展观察 _ 东方财富网",
-      "category": "经济金融",
-      "score": 74.0,
-      "score_breakdown": {
-        "coverage": 17.9,
-        "source_diversity": 18.0,
-        "region_diversity": 2.5,
-        "recency": 11.4,
-        "credibility": 7.5,
-        "impact": 11.7,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-11-29T16:30:00+00:00",
-      "last_updated": "2026-11-30T06:45:00+00:00",
-      "source_count": 5,
-      "article_count": 5,
-      "sources": [
-        "163.com",
-        "finance.eastmoney.com",
-        "finance.qianlong.com",
-        "finance.sina.com.cn",
-        "news.china.com.cn"
-      ],
-      "regions": [
-        "China"
-      ],
-      "keywords": [
-        "蓄势",
-        "势聚",
-        "聚能",
-        "能阔",
-        "阔步",
-        "步行",
-        "月全",
-        "全国"
-      ],
-      "analysis": {
-        "what_happened": "据163.com、finance.eastmoney.com、finance.qianlong.com、finance.sina.com.cn等来源的5篇报道，当前关注的经济金融事件为“稳中求进每月看｜蓄势聚能阔步行 11月全国各地经济社会发展观察 _ 东方财富网”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
-        "participants": [
-          "163.com",
-          "finance.eastmoney.com",
-          "finance.qianlong.com",
-          "finance.sina.com.cn",
-          "news.china.com.cn"
-        ],
-        "latest_progress": [
-          "11月30日 06:45 UTC，finance.qianlong.com报道：“稳中求进每月看丨蓄势聚能阔步行 11月全国各地经济社会发展观察”。",
-          "11月30日 02:30 UTC，163.com报道：“稳中求进每月看丨蓄势聚能阔步行 11月全国各地经济社会发展观察”。",
-          "11月30日 01:45 UTC，finance.sina.com.cn报道：“蓄势聚能阔步行 11月全国各地经济社会发展观察”。"
-        ],
-        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
-        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
-        "watch_indicators": [
-          "央行与财政部门表态",
-          "通胀和就业数据",
-          "利率、汇率与资金流向"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_ea780a6271a2f7558a24",
-          "url": "https://finance.qianlong.com/2026/1130/8757170.shtml",
-          "canonical_url": "https://finance.qianlong.com/2026/1130/8757170.shtml",
-          "title": "稳中求进每月看丨蓄势聚能阔步行 11月全国各地经济社会发展观察",
-          "summary": "",
-          "source": "finance.qianlong.com",
-          "source_type": "gdelt",
-          "published_at": "2026-11-30T06:45:00+00:00",
-          "fetched_at": "2026-11-30T22:33:35.638030+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_515cc850088cbb40d8d3",
-          "url": "https://www.163.com/news/article/LCU1ILM30001A1UG.html",
-          "canonical_url": "https://www.163.com/news/article/LCU1ILM30001A1UG.html",
-          "title": "稳中求进每月看丨蓄势聚能阔步行 11月全国各地经济社会发展观察",
-          "summary": "",
-          "source": "163.com",
-          "source_type": "gdelt",
-          "published_at": "2026-11-30T02:30:00+00:00",
-          "fetched_at": "2026-11-30T22:33:35.638570+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_dfb82e5108c02f9dbbc4",
-          "url": "https://finance.sina.com.cn/tech/roll/2026-11-30/doc-inkannmn3610630.shtml",
-          "canonical_url": "https://finance.sina.com.cn/tech/roll/2026-11-30/doc-inkannmn3610630.shtml",
-          "title": "蓄势聚能阔步行 11月全国各地经济社会发展观察",
-          "summary": "",
-          "source": "finance.sina.com.cn",
-          "source_type": "gdelt",
-          "published_at": "2026-11-30T01:45:00+00:00",
-          "fetched_at": "2026-11-30T22:33:35.638396+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_77840e6079126462ad7b",
-          "url": "http://news.china.com.cn/2026-11/30/content_118793693.shtml",
-          "canonical_url": "https://news.china.com.cn/2026-11/30/content_118793693.shtml",
-          "title": "稳中求进每月看丨蓄势聚能阔步行 11月全国各地经济社会发展观察",
-          "summary": "",
-          "source": "news.china.com.cn",
-          "source_type": "gdelt",
-          "published_at": "2026-11-29T19:30:00+00:00",
-          "fetched_at": "2026-11-30T22:33:35.638480+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_ff8386705f06021f797f",
-          "url": "https://finance.eastmoney.com/a/202611293942531038.html",
-          "canonical_url": "https://finance.eastmoney.com/a/202611293942531038.html",
-          "title": "稳中求进每月看｜蓄势聚能阔步行 11月全国各地经济社会发展观察 _ 东方财富网",
-          "summary": "",
-          "source": "finance.eastmoney.com",
-          "source_type": "gdelt",
-          "published_at": "2026-11-29T16:30:00+00:00",
-          "fetched_at": "2026-11-30T22:33:35.638655+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_d4653288c48ed86254de",
-      "title": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?",
-      "category": "军事安全",
-      "score": 64.0,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 17.0,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 1.0
-      },
-      "first_seen": "2026-11-29T11:29:44+00:00",
-      "last_updated": "2026-11-30T16:23:48+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "NPR World"
-      ],
-      "regions": [
-        "Middle East",
-        "North America"
-      ],
-      "keywords": [
-        "troops",
-        "saudi",
-        "pakistan",
-        "send",
-        "arabia",
-        "defenses",
-        "houthi",
-        "attacks"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、NPR World等来源的2篇报道，当前关注的军事安全事件为“Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Will Pakistan",
-          "Saudi Arabia",
-          "Yemen",
-          "Pakistan",
-          "Houthi"
-        ],
-        "latest_progress": [
-          "11月30日 16:23 UTC，Al Jazeera报道：“Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?”。",
-          "11月29日 11:29 UTC，NPR World报道：“Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_5a5d0142b5b114817617",
-          "url": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss",
-          "title": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?",
-          "summary": "Pakistan says its troops will defend Saudi territory, but questions remain over their role and mandate.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-11-30T16:23:48+00:00",
-          "fetched_at": "2026-11-30T22:33:37.018184+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_544fd5bdeae19a460a17",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-          "canonical_url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-          "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-11-29T11:29:44+00:00",
-          "fetched_at": "2026-11-30T22:33:36.821794+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_dfba1bde9570cd16c45e",
-      "title": "MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post",
-      "category": "军事安全",
-      "score": 63.5,
+      "score": 63.8,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 18.4,
+        "recency": 18.7,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-11-30T17:32:01+00:00",
-      "last_updated": "2026-11-30T18:19:46+00:00",
+      "first_seen": "2026-12-01T06:29:40+00:00",
+      "last_updated": "2026-12-01T07:53:19+00:00",
       "source_count": 1,
       "article_count": 2,
       "sources": [
@@ -925,26 +1061,26 @@
         "Middle East"
       ],
       "keywords": [
-        "mep",
-        "rima",
-        "hassan",
-        "glorifying",
-        "terrorism",
-        "social",
-        "media",
-        "post"
+        "six",
+        "killed",
+        "strike",
+        "boat",
+        "caribbean",
+        "people",
+        "military",
+        "drug"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“US military says six killed in strike on alleged drug boat in Caribbean Sea”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "French",
-          "MEP",
-          "Rima Hassan"
+          "US",
+          "Caribbean",
+          "Caribbean Sea"
         ],
         "latest_progress": [
-          "11月30日 18:19 UTC，Al Jazeera报道：“French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’”。",
-          "11月30日 17:32 UTC，Al Jazeera报道：“MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post”。"
+          "12月01日 07:53 UTC，Al Jazeera报道：“US kills six people in strike on suspected ‘narco-vessel’ in Caribbean”。",
+          "12月01日 06:29 UTC，Al Jazeera报道：“US military says six killed in strike on alleged drug boat in Caribbean Sea”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -957,217 +1093,33 @@
       },
       "articles": [
         {
-          "article_id": "art_8a86671701980e1715e8",
-          "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
-          "title": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
-          "summary": "Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel.",
+          "article_id": "art_252cceae68827fb7f89f",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
+          "title": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
+          "summary": "The US military says it killed six people in a strike on a suspected drug trafficking boat in the Caribbean Sea.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-11-30T18:19:46+00:00",
-          "fetched_at": "2026-11-30T22:33:37.016184+00:00",
+          "published_at": "2026-12-01T07:53:19+00:00",
+          "fetched_at": "2026-12-01T11:48:23.292848+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_5c56a33a9560a3eaab0f",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss",
-          "title": "MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post",
-          "summary": "French-Palestinian MEP Rima Hassan has received a six-month suspended sentence",
+          "article_id": "art_99361e2c0ec8e40d1eb4",
+          "url": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss",
+          "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
+          "summary": "Attack brings the number of people killed in such boat strikes since September last year to at least 246.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-11-30T17:32:01+00:00",
-          "fetched_at": "2026-11-30T22:33:37.017267+00:00",
+          "published_at": "2026-12-01T06:29:40+00:00",
+          "fetched_at": "2026-12-01T11:48:23.293426+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_8318909fda38577b9fa0",
-      "title": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks",
-      "category": "国际政治",
-      "score": 63.0,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 18.0,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 1.0
-      },
-      "first_seen": "2026-11-29T11:46:08+00:00",
-      "last_updated": "2026-11-30T17:44:09+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "NPR World"
-      ],
-      "regions": [
-        "Middle East",
-        "North America"
-      ],
-      "keywords": [
-        "netanyahu",
-        "israeli",
-        "leader",
-        "eisenkot",
-        "unity",
-        "government",
-        "talks",
-        "without"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、NPR World等来源的2篇报道，当前关注的国际政治事件为“Israeli opposition leader Bennett ‘visited UAE’ amid government talks”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Israeli",
-          "Bennett",
-          "UAE",
-          "Israel",
-          "Netanyahu",
-          "Eisenkot"
-        ],
-        "latest_progress": [
-          "11月30日 17:44 UTC，Al Jazeera报道：“Israeli opposition leader Bennett ‘visited UAE’ amid government talks”。",
-          "11月29日 11:46 UTC，NPR World报道：“Israel's Netanyahu and Eisenkot end unity government talks without agreement”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_717ee23dd8f30e70698a",
-          "url": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report?traffic_source=rss",
-          "title": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks",
-          "summary": "Together leader Naftali Bennet left Abu Dhabi with understanding UAE could back a unity gov't with Israeli PM Netanyahu.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-11-30T17:44:09+00:00",
-          "fetched_at": "2026-11-30T22:33:37.016947+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_7a6ee68a64d341658850",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
-          "canonical_url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
-          "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
-          "summary": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-11-29T11:46:08+00:00",
-          "fetched_at": "2026-11-30T22:33:36.821610+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_16b49934f17f1d1a2ad0",
-      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "category": "国际政治",
-      "score": 63.0,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 16.5,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-11-30T15:07:00+00:00",
-      "last_updated": "2026-11-30T15:42:06+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "campaign",
-        "libya",
-        "court",
-        "former",
-        "president",
-        "sarkozy",
-        "appeal",
-        "case"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Court rejects Sarkozy appeal in Libya campaign financing case”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Court",
-          "Sarkozy",
-          "Libya",
-          "France",
-          "Appeals"
-        ],
-        "latest_progress": [
-          "11月30日 15:42 UTC，BBC World报道：“Court rejects Sarkozy appeal in Libya campaign financing case”。",
-          "11月30日 15:07 UTC，DW Top Stories报道：“France: Appeals court upholds Sarkozy's 5-year conspiracy jail term”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_604491dfbabdac0e319c",
-          "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_campaign=rss&at_medium=RSS",
-          "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-          "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-11-30T15:42:06+00:00",
-          "fetched_at": "2026-11-30T22:33:35.930052+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg"
-        },
-        {
-          "article_id": "art_c89d74cf997088abb587",
-          "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-top-1022-rdf",
-          "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
-          "summary": "Former President Nicolas Sarkozy has lost an appeal against a 2025 conviction. The case relates to the funding for his 2007 election campaign, some of which was illegally sought from Libya under Moammar Gadhafi.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-11-30T15:07:00+00:00",
-          "fetched_at": "2026-11-30T22:33:36.674526+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
           "image_url": null
         }
       ]
