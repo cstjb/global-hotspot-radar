@@ -1,69 +1,212 @@
 {
-  "generated_at": "2026-12-02T10:51:09.033638+00:00",
+  "generated_at": "2026-12-03T13:24:14.551064+00:00",
   "event_count": 10,
   "run": {
-    "status": "success",
-    "articles_fetched": 182,
-    "articles_unique": 179,
-    "errors": []
+    "status": "partial",
+    "articles_fetched": 139,
+    "articles_unique": 139,
+    "errors": [
+      {
+        "source": "GDELT: (conflict OR election OR economy OR technolog",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
+      }
+    ]
   },
   "events": [
     {
-      "event_id": "evt_8a86bbc148c4e3e9eda1",
-      "title": "N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi",
-      "category": "国际政治",
-      "score": 84.5,
+      "event_id": "evt_18b4f2cb2db8ffc8ff0a",
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "category": "科技AI",
+      "score": 78.2,
       "score_breakdown": {
         "coverage": 17.9,
-        "source_diversity": 14.4,
+        "source_diversity": 10.8,
         "region_diversity": 7.5,
-        "recency": 21.6,
-        "credibility": 9.7,
-        "impact": 11.0,
-        "velocity": 2.3
+        "recency": 20.8,
+        "credibility": 9.5,
+        "impact": 9.8,
+        "velocity": 2.0
       },
-      "first_seen": "2026-12-01T01:47:24+00:00",
-      "last_updated": "2026-12-02T10:22:26+00:00",
-      "source_count": 4,
+      "first_seen": "2026-12-01T22:30:00+00:00",
+      "last_updated": "2026-12-03T12:00:00+00:00",
+      "source_count": 3,
       "article_count": 5,
       "sources": [
         "Al Jazeera",
+        "BBC World",
+        "rts.ch"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East",
+        "Switzerland"
+      ],
+      "keywords": [
+        "huang",
+        "jensen",
+        "nvidia",
+        "senate",
+        "china",
+        "hearing",
+        "face",
+        "know"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、rts.ch等来源的5篇报道，当前关注的科技AI事件为“What we've learned and what we still don't know as Jensen Huang appears for public hearing”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
+        "participants": [
+          "Nvidia",
+          "CEO",
+          "Jensen Huang",
+          "US",
+          "Senate",
+          "China",
+          "Suspected China",
+          "Alice Huang"
+        ],
+        "latest_progress": [
+          "12月03日 12:00 UTC，Al Jazeera报道：“Live: Nvidia CEO Jensen Huang to face US Senate hearing over China ties”。",
+          "12月03日 10:18 UTC，BBC World报道：“Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker”。",
+          "12月03日 09:48 UTC，BBC World报道：“What we've learned and what we still don't know as Jensen Huang appears for public hearing”。"
+        ],
+        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
+        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
+        "watch_indicators": [
+          "产品与模型实际能力",
+          "监管与出口限制",
+          "企业资本开支和商业化数据"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_d6b9625db8ca4db5a2f1",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss",
+          "title": "Live: Nvidia CEO Jensen Huang to face US Senate hearing over China ties",
+          "summary": "The CEO will be grilled by both Republican and Democratic members of the Senate Banking Committee.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-03T12:00:00+00:00",
+          "fetched_at": "2026-12-03T13:24:13.320037+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_afe571a8980661f65cbb",
+          "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_campaign=rss&at_medium=RSS",
+          "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+          "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-03T10:18:30+00:00",
+          "fetched_at": "2026-12-03T13:24:12.577041+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "article_id": "art_30c18379487d46005477",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_campaign=rss&at_medium=RSS",
+          "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+          "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-03T09:48:56+00:00",
+          "fetched_at": "2026-12-03T13:24:12.579044+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa1/live/afee4db0-eea9-11f1-82d5-51079f518ba6.jpg"
+        },
+        {
+          "article_id": "art_2be611c47bef80b52698",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake?traffic_source=rss",
+          "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+          "summary": "Jensen Huang faces Senate questioning over China chip sales, US national security and the AI race.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-03T08:49:53+00:00",
+          "fetched_at": "2026-12-03T13:24:13.321069+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_d48cdf8243b07f783238",
+          "url": "https://www.rts.ch/info/monde/2026/article/nvidia-jensen-huang-tente-de-rassurer-le-congres-americain-29434784.html",
+          "canonical_url": "https://www.rts.ch/info/monde/2026/article/nvidia-jensen-huang-tente-de-rassurer-le-congres-americain-29434784.html",
+          "title": "Nvidia : Jensen Huang tente de rassurer le Congrès américain",
+          "summary": "",
+          "source": "rts.ch",
+          "source_type": "gdelt",
+          "published_at": "2026-12-01T22:30:00+00:00",
+          "fetched_at": "2026-12-03T13:24:12.298374+00:00",
+          "language": "French",
+          "region": "Switzerland",
+          "source_weight": 0.75,
+          "image_url": "https://img.rts.ch/articles/2026/image/3cd1b272-29434787.image"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_f675760a0d9faf33643a",
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "category": "国际政治",
+      "score": 70.6,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 18.6,
+        "credibility": 9.7,
+        "impact": 11.0,
+        "velocity": 1.6
+      },
+      "first_seen": "2026-12-02T05:04:02+00:00",
+      "last_updated": "2026-12-03T09:20:00+00:00",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
         "BBC World",
         "DW Top Stories",
         "NPR World"
       ],
       "regions": [
         "Europe",
-        "Middle East",
         "North America"
       ],
       "keywords": [
         "north",
-        "kim",
         "china",
-        "ties",
-        "korea's",
-        "beijing",
+        "kim",
+        "korea",
         "closer",
-        "korea"
+        "visit",
+        "jong",
+        "first"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的5篇报道，当前关注的国际政治事件为“N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的3篇报道，当前关注的国际政治事件为“North Korea and China pledged closer ties in Kim's first state visit”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
+          "Kim Jong Un",
           "China",
           "North Korea",
           "Xi",
-          "Kim",
-          "Kim Jong Un",
-          "Korea",
-          "Xi North Korea",
-          "Beijing"
+          "Kim"
         ],
         "latest_progress": [
+          "12月03日 09:20 UTC，DW Top Stories报道：“Kim Jong Un signals focus on economic development during China visit”。",
           "12月02日 10:22 UTC，NPR World报道：“China and North Korea draw closer as Xi and Kim agree to deepen cooperation”。",
-          "12月02日 09:53 UTC，DW Top Stories报道：“North Korea's Kim Jong Un seeks stronger strategic ties with China”。",
-          "12月02日 06:22 UTC，Al Jazeera报道：“N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi”。"
+          "12月02日 05:04 UTC，BBC World报道：“North Korea and China pledged closer ties in Kim's first state visit”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -76,6 +219,21 @@
       },
       "articles": [
         {
+          "article_id": "art_f5951a1f89a0fab1458c",
+          "url": "https://www.dw.com/en/kim-jong-un-signals-focus-on-economic-development-during-china-visit/a-80126194?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/kim-jong-un-signals-focus-on-economic-development-during-china-visit/a-80126194?maca=en-rss-en-top-1022-rdf",
+          "title": "Kim Jong Un signals focus on economic development during China visit",
+          "summary": "After meeting Xi Jinping in Beijing, North Korea's leader turned his attention to China's urban development and infrastructure in Tianjin.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-03T09:20:00+00:00",
+          "fetched_at": "2026-12-03T13:24:12.739093+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
           "article_id": "art_569253c33424f9fdf0fb",
           "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
           "canonical_url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
@@ -84,40 +242,10 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-02T10:22:26+00:00",
-          "fetched_at": "2026-12-02T10:51:07.059753+00:00",
+          "fetched_at": "2026-12-03T13:24:13.029128+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_6488e9b25fb437b0261f",
-          "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-seeks-stronger-strategic-ties-with-china/a-80113986?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/north-korea-s-kim-jong-un-seeks-stronger-strategic-ties-with-china/a-80113986?maca=en-rss-en-top-1022-rdf",
-          "title": "North Korea's Kim Jong Un seeks stronger strategic ties with China",
-          "summary": "Kim's rare state visit to Beijing highlights North Korea's focus on its most important ally and comes amid speculations of backchannel diplomacy with the US.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-02T09:53:00+00:00",
-          "fetched_at": "2026-12-02T10:51:06.946749+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_e8afc0749fabcb01deb3",
-          "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss",
-          "title": "N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi",
-          "summary": "Kim Jong Un, who is on his first state visit to Beijing, says his primary strategic task is developing ties with China.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-02T06:22:45+00:00",
-          "fetched_at": "2026-12-02T10:51:07.176214+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
           "image_url": null
         },
         {
@@ -129,346 +257,62 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-02T05:04:02+00:00",
-          "fetched_at": "2026-12-02T10:51:06.490162+00:00",
+          "fetched_at": "2026-12-03T13:24:12.578210+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg"
-        },
-        {
-          "article_id": "art_dbd91fe41200930727f6",
-          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-          "canonical_url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-          "title": "Xi gives North Korea's Kim lavish welcome in Beijing, pledges closer ties",
-          "summary": "China has long been North Korea's main diplomatic backer and economic pipeline. But there have been questions about the countries' ties in recent years as Kim has shifted his foreign policy focus to Russia.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-01T01:47:24+00:00",
-          "fetched_at": "2026-12-02T10:51:07.060677+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_25d75661f842d098a0ad",
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "category": "社会突发",
-      "score": 81.2,
-      "score_breakdown": {
-        "coverage": 17.9,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 21.0,
-        "credibility": 9.8,
-        "impact": 11.7,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-01T23:42:00+00:00",
-      "last_updated": "2026-12-02T09:41:06+00:00",
-      "source_count": 3,
-      "article_count": 5,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "buffett",
-        "warren",
-        "investing",
-        "died",
-        "fortune",
-        "investor",
-        "away",
-        "age"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的5篇报道，当前关注的社会突发事件为“Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
-        "participants": [
-          "What",
-          "Warren Buffett",
-          "Obama",
-          "Clinton",
-          "How Warren Buffett",
-          "Oracle",
-          "Omaha",
-          "Legendary"
-        ],
-        "latest_progress": [
-          "12月02日 09:41 UTC，Al Jazeera报道：“What happens to Warren Buffett’s $160bn fortune after his death?”。",
-          "12月02日 09:37 UTC，BBC World报道：“Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96”。",
-          "12月02日 04:49 UTC，BBC World报道：“Watch: How Warren Buffett became a billionaire through investing”。"
-        ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
-        "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_ac9059c66cb0daaed6d5",
-          "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss",
-          "title": "What happens to Warren Buffett’s $160bn fortune after his death?",
-          "summary": "Warren Buffett has died at 96, leaving a fortune to be distributed by his three children to family foundations by 2034.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-02T09:41:06+00:00",
-          "fetched_at": "2026-12-02T10:51:07.174205+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_b39c3fa391498ce2d0c3",
-          "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_campaign=rss&at_medium=RSS",
-          "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-          "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-02T09:37:40+00:00",
-          "fetched_at": "2026-12-02T10:51:06.489475+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9846/live/40ef9b60-ee38-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "article_id": "art_f26e5c7e60fbbd04d293",
-          "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_campaign=rss&at_medium=RSS",
-          "title": "Watch: How Warren Buffett became a billionaire through investing",
-          "summary": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-02T04:49:26+00:00",
-          "fetched_at": "2026-12-02T10:51:06.491984+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e1a/live/1bd32770-ee0b-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "article_id": "art_da5f91b8cdbbd7f4a9b0",
-          "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-top-1022-rdf",
-          "title": "Warren Buffett: Oracle of Omaha dies",
-          "summary": "US business magnate Warren Buffett was one of the world's most successful investors. His fans loved him for his inspiring quotes and fondly called him the \"Oracle of Omaha.\" Buffett died at the age of 96.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-02T00:26:00+00:00",
-          "fetched_at": "2026-12-02T10:51:06.948106+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_3cb05cc0d81f81099ef1",
-          "url": "https://www.dw.com/en/legendary-investor-warren-buffett-dead-at-96/a-80112756?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/legendary-investor-warren-buffett-dead-at-96/a-80112756?maca=en-rss-en-top-1022-rdf",
-          "title": "Legendary investor Warren Buffett dead at 96",
-          "summary": "Warren Buffett, the US investing titan who appealed to the masses, has passed away at the age of 96. Buffett retired as Berkshire Hathaway CEO at the end of 2025, after six decades at the helm.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-01T23:42:00+00:00",
-          "fetched_at": "2026-12-02T10:51:06.948226+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_71d77d5486c911d053f2",
-      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-      "category": "科技AI",
-      "score": 76.2,
-      "score_breakdown": {
-        "coverage": 16.1,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 19.7,
-        "credibility": 9.9,
-        "impact": 9.8,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-02T04:14:00+00:00",
-      "last_updated": "2026-12-02T08:10:37+00:00",
-      "source_count": 3,
-      "article_count": 4,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "huang",
-        "lawmakers",
-        "jensen",
-        "nvidia",
-        "ceo",
-        "china",
-        "spy",
-        "grilled"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的4篇报道，当前关注的科技AI事件为“Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
-        "participants": [
-          "US",
-          "Jensen Huang",
-          "Republicans",
-          "Huang",
-          "China",
-          "Nvidia",
-          "CEO"
-        ],
-        "latest_progress": [
-          "12月02日 08:10 UTC，Al Jazeera报道：“US lawmakers hit out at Jensen Huang over alleged spy links”。",
-          "12月02日 04:45 UTC，BBC World报道：“Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal”。",
-          "12月02日 04:36 UTC，Al Jazeera报道：“US lawmakers react to Jensen Huang closed-door testimony”。"
-        ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
-        "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_639df3540b141fb21c76",
-          "url": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss",
-          "title": "US lawmakers hit out at Jensen Huang over alleged spy links",
-          "summary": "US lawmakers said Huang showed 'wilful blindness' to the risks regarding chip technology and national security.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-02T08:10:37+00:00",
-          "fetched_at": "2026-12-02T10:51:07.175005+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_30d6ad40a339b74213f2",
-          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_campaign=rss&at_medium=RSS",
-          "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-          "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-02T04:45:43+00:00",
-          "fetched_at": "2026-12-02T10:51:06.490602+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg"
-        },
-        {
-          "article_id": "art_8065850f957b4ccd3e35",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony?traffic_source=rss",
-          "title": "US lawmakers react to Jensen Huang closed-door testimony",
-          "summary": "Nvidia CEO Jensen Huang has been grilled by US lawmakers in an 11-hour long closed-door session on Capitol Hill.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-02T04:36:14+00:00",
-          "fetched_at": "2026-12-02T10:51:07.177402+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_664c2a9b662e105c894b",
-          "url": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-top-1022-rdf",
-          "title": "Nvidia CEO Jensen Huang grilled by US lawmakers over China links",
-          "summary": "Jensen Huang, the recently reinstated CEO of Nvidia, faced nearly 12 hours of questioning over allegations involving a suspected Chinese spy and the diversion of advanced AI chips to China.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-02T04:14:00+00:00",
-          "fetched_at": "2026-12-02T10:51:06.947842+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_c6081b2c5a5b23eff5c3",
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "event_id": "evt_4c8ebdb243928491c6b2",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
       "category": "军事安全",
-      "score": 73.2,
+      "score": 69.0,
       "score_breakdown": {
-        "coverage": 16.1,
+        "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 18.3,
-        "credibility": 10.0,
+        "recency": 20.5,
+        "credibility": 9.8,
         "impact": 13.0,
-        "velocity": 3.6
+        "velocity": 2.5
       },
-      "first_seen": "2026-12-01T13:46:27+00:00",
-      "last_updated": "2026-12-02T06:28:31+00:00",
+      "first_seen": "2026-12-02T23:41:16+00:00",
+      "last_updated": "2026-12-03T11:44:42+00:00",
       "source_count": 2,
-      "article_count": 4,
+      "article_count": 2,
       "sources": [
-        "Al Jazeera",
-        "BBC World"
+        "BBC World",
+        "NPR World"
       ],
       "regions": [
         "Europe",
-        "Middle East"
+        "North America"
       ],
       "keywords": [
-        "israeli",
-        "west",
-        "bank",
-        "churches",
-        "two",
-        "extremists",
-        "set",
-        "fire"
+        "rubio",
+        "war",
+        "nato",
+        "could",
+        "warns",
+        "ukraine",
+        "spreading",
+        "other"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的4篇报道，当前关注的军事安全事件为“Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、NPR World等来源的2篇报道，当前关注的军事安全事件为“Rubio warns Ukraine war risks spreading into other countries”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Israeli",
-          "West Bank",
-          "West Bank Inside",
-          "US"
+          "Marco Rubio",
+          "Russia",
+          "Ukraine",
+          "Rubio"
         ],
         "latest_progress": [
-          "12月02日 06:28 UTC，Al Jazeera报道：“Israeli forces launch West Bank settlements operation after church attacks”。",
-          "12月02日 05:52 UTC，Al Jazeera报道：“Israeli landfill closure fuels environmental crisis in occupied West Bank”。",
-          "12月01日 19:05 UTC，BBC World报道：“Inside a West Bank church set on fire by Israeli extremists”。"
+          "12月03日 11:44 UTC，NPR World报道：“Marco Rubio says Russia-Ukraine war could spill into other countries”。",
+          "12月02日 23:41 UTC，BBC World报道：“Rubio warns Ukraine war risks spreading into other countries”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -481,206 +325,143 @@
       },
       "articles": [
         {
-          "article_id": "art_fcd3394a39a2d709dc92",
-          "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
-          "title": "Israeli forces launch West Bank settlements operation after church attacks",
-          "summary": "The operation targeting 'flashpoints of violence' comes a day after Israeli settlers attacked two Christian churches.",
-          "source": "Al Jazeera",
+          "article_id": "art_4f3ad1339b4d489734d8",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+          "canonical_url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+          "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+          "summary": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.",
+          "source": "NPR World",
           "source_type": "rss",
-          "published_at": "2026-12-02T06:28:31+00:00",
-          "fetched_at": "2026-12-02T10:51:07.175917+00:00",
+          "published_at": "2026-12-03T11:44:42+00:00",
+          "fetched_at": "2026-12-03T13:24:13.028669+00:00",
           "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
+          "region": "North America",
+          "source_weight": 0.95,
           "image_url": null
         },
         {
-          "article_id": "art_86f200cfe2d9202ac4de",
-          "url": "https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank?traffic_source=rss",
-          "title": "Israeli landfill closure fuels environmental crisis in occupied West Bank",
-          "summary": "Waste piled up for three weeks across Palestinian towns near Jerusalem, forcing residents to burn or bury rubbish.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-02T05:52:42+00:00",
-          "fetched_at": "2026-12-02T10:51:07.176513+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_4972925adfcd74c82188",
-          "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_campaign=rss&at_medium=RSS",
-          "title": "Inside a West Bank church set on fire by Israeli extremists",
-          "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
+          "article_id": "art_3686c9ae1ffb9ce17586",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_campaign=rss&at_medium=RSS",
+          "title": "Rubio warns Ukraine war risks spreading into other countries",
+          "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-01T19:05:05+00:00",
-          "fetched_at": "2026-12-02T10:51:06.492423+00:00",
+          "published_at": "2026-12-02T23:41:16+00:00",
+          "fetched_at": "2026-12-03T13:24:12.577501+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5dd/live/b50071c0-ee22-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "article_id": "art_ea583c339230d4190eb2",
-          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_campaign=rss&at_medium=RSS",
-          "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-          "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-01T13:46:27+00:00",
-          "fetched_at": "2026-12-02T10:51:06.491679+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_ac6c1de35cf45ac9edc3",
-      "title": "以科技创新铸就先进制造业 _ 广州日报大洋网",
-      "category": "科技AI",
-      "score": 67.3,
+      "event_id": "evt_e8294a474d286cc27bf6",
+      "title": "Scientists alarmed as world crosses 2°C temperature line in November years ahead of schedule",
+      "category": "能源资源",
+      "score": 65.5,
       "score_breakdown": {
-        "coverage": 16.1,
-        "source_diversity": 14.4,
-        "region_diversity": 2.5,
-        "recency": 14.3,
-        "credibility": 7.5,
-        "impact": 9.8,
-        "velocity": 2.7
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 16.8,
+        "credibility": 9.5,
+        "impact": 11.0,
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-01T02:30:00+00:00",
-      "last_updated": "2026-12-02T00:30:00+00:00",
-      "source_count": 4,
-      "article_count": 4,
+      "first_seen": "2026-12-03T03:20:00+00:00",
+      "last_updated": "2026-12-03T06:55:46+00:00",
+      "source_count": 2,
+      "article_count": 2,
       "sources": [
-        "163.com",
-        "baijiahao.baidu.com",
-        "news.cyol.com",
-        "news.dayoo.com"
+        "DW Top Stories",
+        "NPR World"
       ],
       "regions": [
-        "China"
+        "Europe",
+        "North America"
       ],
       "keywords": [
-        "以科",
-        "科技",
-        "技创",
-        "创新",
-        "新铸",
-        "铸就",
-        "就先",
-        "先进"
+        "november",
+        "scientists",
+        "temperature",
+        "years",
+        "levels",
+        "expected",
+        "alarmed",
+        "crosses"
       ],
       "analysis": {
-        "what_happened": "据163.com、baijiahao.baidu.com、news.cyol.com、news.dayoo.com等来源的4篇报道，当前关注的科技AI事件为“以科技创新铸就先进制造业 _ 广州日报大洋网”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
+        "what_happened": "据DW Top Stories、NPR World等来源的2篇报道，当前关注的能源资源事件为“Scientists alarmed as world crosses 2°C temperature line in November years ahead of schedule”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "能源与关键资源供需变化会传导至通胀、工业成本和国家安全。",
         "participants": [
-          "163.com",
-          "baijiahao.baidu.com",
-          "news.cyol.com",
-          "news.dayoo.com"
+          "Crazy",
+          "November",
+          "Scientists"
         ],
         "latest_progress": [
-          "12月02日 00:30 UTC，baijiahao.baidu.com报道：“新闻发布厅丨以科技创新激活民营经济新动能”。",
-          "12月01日 06:30 UTC，news.cyol.com报道：“以科技创新铸就先进制造业”。",
-          "12月01日 02:30 UTC，163.com报道：“以科技创新铸就先进制造业”。"
+          "12月03日 06:55 UTC，NPR World报道：“'Crazy' November record heat hit levels not expected until the 2030s”。",
+          "12月03日 03:20 UTC，DW Top Stories报道：“Scientists alarmed as world crosses 2°C temperature line in November years ahead of schedule”。"
         ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
+        "china_impact": "关注进口成本、供应稳定性、战略储备以及新能源产业链影响。",
+        "market_impact": "油气、金属、电力及相关运输和化工资产可能率先反应。",
         "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
+          "产量与库存",
+          "运输设施运行",
+          "现货、期货与运费变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_b832535f10134854a1a1",
-          "url": "https://baijiahao.baidu.com/s?id=1883419718718941883",
-          "canonical_url": "https://baijiahao.baidu.com/s?id=1883419718718941883",
-          "title": "新闻发布厅丨以科技创新激活民营经济新动能",
-          "summary": "",
-          "source": "baijiahao.baidu.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-02T00:30:00+00:00",
-          "fetched_at": "2026-12-02T10:50:35.181292+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
+          "article_id": "art_0223019c0a8e49fca619",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+          "canonical_url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+          "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+          "summary": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-03T06:55:46+00:00",
+          "fetched_at": "2026-12-03T13:24:13.028772+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
           "image_url": null
         },
         {
-          "article_id": "art_f17888b641cd9519ecb1",
-          "url": "http://news.cyol.com/gb/news/articles/2026-12/01/content_mOAPKqfYqR.html",
-          "canonical_url": "https://news.cyol.com/gb/news/articles/2026-12/01/content_mOAPKqfYqR.html",
-          "title": "以科技创新铸就先进制造业",
-          "summary": "",
-          "source": "news.cyol.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-01T06:30:00+00:00",
-          "fetched_at": "2026-12-02T10:50:35.182267+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_876c88b14c169a26e74c",
-          "url": "https://www.163.com/news/article/LD290MGK000189FH.html",
-          "canonical_url": "https://www.163.com/news/article/LD290MGK000189FH.html",
-          "title": "以科技创新铸就先进制造业",
-          "summary": "",
-          "source": "163.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-01T02:30:00+00:00",
-          "fetched_at": "2026-12-02T10:50:35.182104+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_6b57eca8497b9f21890a",
-          "url": "https://news.dayoo.com/china/202612/01/139997_55029252.htm",
-          "canonical_url": "https://news.dayoo.com/china/202612/01/139997_55029252.htm",
-          "title": "以科技创新铸就先进制造业 _ 广州日报大洋网",
-          "summary": "",
-          "source": "news.dayoo.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-01T02:30:00+00:00",
-          "fetched_at": "2026-12-02T10:50:35.182361+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
+          "article_id": "art_ebf406a45473d0463480",
+          "url": "https://www.dw.com/en/scientists-alarmed-as-world-crosses-2°c-temperature-line-in-november-years-ahead-of-schedule/a-80124562?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/scientists-alarmed-as-world-crosses-2°c-temperature-line-in-november-years-ahead-of-schedule/a-80124562?maca=en-rss-en-top-1022-rdf",
+          "title": "Scientists alarmed as world crosses 2°C temperature line in November years ahead of schedule",
+          "summary": "November broke temperature records, with scientists warning that the world is approaching dangerous levels of global warming much sooner than expected.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-03T03:20:00+00:00",
+          "fetched_at": "2026-12-03T13:24:12.739601+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
           "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_8d3e4eff444c80c9ab0c",
-      "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
-      "category": "社会突发",
-      "score": 65.2,
+      "event_id": "evt_e7f1e2249e9d23a31d48",
+      "title": "Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks",
+      "category": "国际政治",
+      "score": 64.4,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 21.4,
+        "recency": 21.2,
         "credibility": 10.0,
-        "impact": 11.7,
+        "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-02T07:42:12+00:00",
-      "last_updated": "2026-12-02T10:10:35+00:00",
+      "first_seen": "2026-12-03T08:23:55+00:00",
+      "last_updated": "2026-12-03T12:31:55+00:00",
       "source_count": 1,
       "article_count": 2,
       "sources": [
@@ -690,62 +471,64 @@
         "Middle East"
       ],
       "keywords": [
-        "storm",
-        "winter",
-        "gaza",
-        "displaced",
-        "tents",
-        "enclave",
-        "facing",
-        "worsening"
+        "eisenkot",
+        "bennett",
+        "talks",
+        "mps",
+        "party",
+        "veto",
+        "six",
+        "israeli"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的社会突发事件为“Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的国际政治事件为“Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Winter",
-          "Gaza",
-          "Enclave"
+          "Bennett",
+          "What",
+          "Eisenkot",
+          "Israel",
+          "Six Israeli"
         ],
         "latest_progress": [
-          "12月02日 10:10 UTC，Al Jazeera报道：“Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak”。",
-          "12月02日 07:42 UTC，Al Jazeera报道：“Gaza storm live: Enclave facing worsening humanitarian situation”。"
+          "12月03日 12:31 UTC，Al Jazeera报道：“Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks”。",
+          "12月03日 08:23 UTC，Al Jazeera报道：“Six Israeli MPs defect from Bennett’s party, enter talks with Eisenkot”。"
         ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_8dd75db14fe842bf287d",
-          "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
-          "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
-          "summary": "Displaced Palestinians face harsh winter with torn tarpaulins as at least 20,000 tents are flooded.",
+          "article_id": "art_6185e553668355f5adfa",
+          "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss",
+          "title": "Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks",
+          "summary": "Bennett's veto leaves Eisenkot with shrinking options to unseat Netanyahu",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-02T10:10:35+00:00",
-          "fetched_at": "2026-12-02T10:51:07.173655+00:00",
+          "published_at": "2026-12-03T12:31:55+00:00",
+          "fetched_at": "2026-12-03T13:24:13.319629+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_58543c573d03ca205346",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
-          "title": "Gaza storm live: Enclave facing worsening humanitarian situation",
-          "summary": "A winter storm deepens Gaza's crisis, leaving displaced families struggling with tents amid relentless war impacts.",
+          "article_id": "art_74652bed0b5a780e6936",
+          "url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss",
+          "title": "Six Israeli MPs defect from Bennett’s party, enter talks with Eisenkot",
+          "summary": "MPs will continue talks with Gadi Eisenkot independently after Bennett threatened to veto a new minority government.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-02T07:42:12+00:00",
-          "fetched_at": "2026-12-02T10:51:07.175158+00:00",
+          "published_at": "2026-12-03T08:23:55+00:00",
+          "fetched_at": "2026-12-03T13:24:13.321419+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -754,55 +537,283 @@
       ]
     },
     {
-      "event_id": "evt_4f552bec1db0785e10bc",
-      "title": "当前中国经济问答①｜前三季度增速4 . 6 % 怎么看 ？_ 广州日报大洋网",
-      "category": "经济金融",
-      "score": 64.0,
+      "event_id": "evt_f56717f825bc4b6340f9",
+      "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+      "category": "军事安全",
+      "score": 62.2,
       "score_breakdown": {
-        "coverage": 16.1,
-        "source_diversity": 14.4,
+        "coverage": 11.0,
+        "source_diversity": 7.2,
         "region_diversity": 2.5,
-        "recency": 6.8,
-        "credibility": 7.5,
+        "recency": 17.7,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 1.0
+      },
+      "first_seen": "2026-12-02T01:54:24+00:00",
+      "last_updated": "2026-12-03T08:14:00+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "russian",
+        "kyiv",
+        "ukraine",
+        "attack",
+        "embassy",
+        "german",
+        "bbc",
+        "scene"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Ukraine",
+          "Germany",
+          "Russian",
+          "Kyiv",
+          "BBC"
+        ],
+        "latest_progress": [
+          "12月03日 08:14 UTC，DW Top Stories报道：“Ukraine: Germany summons Russian ambassador over Kyiv embassy damage”。",
+          "12月02日 01:54 UTC，BBC World报道：“BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_68b18c133bcd672e9fce",
+          "url": "https://www.dw.com/en/ukraine-germany-summons-russian-ambassador-over-kyiv-embassy-damage/live-80126045?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/ukraine-germany-summons-russian-ambassador-over-kyiv-embassy-damage/live-80126045?maca=en-rss-en-top-1022-rdf",
+          "title": "Ukraine: Germany summons Russian ambassador over Kyiv embassy damage",
+          "summary": "A Russian drone crashed near the German Embassy in Kyiv on Wednesday, damaging the building. German Chancellor Friedrich Merz has vowed to continue support for Ukraine. DW has the latest.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-03T08:14:00+00:00",
+          "fetched_at": "2026-12-03T13:24:12.739162+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_a4e4a0ac39c5e6f6f35f",
+          "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_campaign=rss&at_medium=RSS",
+          "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+          "summary": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-02T01:54:24+00:00",
+          "fetched_at": "2026-12-03T13:24:12.578881+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57a/live/a6d8d1b0-edef-11f1-a094-5fdc692f3e33.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_fa11acb443b6c5988ca1",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "category": "军事安全",
+      "score": 60.8,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.8,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-03T10:52:23+00:00",
+      "last_updated": "2026-12-03T10:52:23+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "tech",
+        "security",
+        "companies",
+        "issue",
+        "urgent",
+        "call",
+        "advanced",
+        "threat"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World等来源的1篇报道，当前关注的军事安全事件为“Tech companies issue urgent call for advanced security over AI threat”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Tech",
+          "AI"
+        ],
+        "latest_progress": [
+          "12月03日 10:52 UTC，BBC World报道：“Tech companies issue urgent call for advanced security over AI threat”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_82c8b61dade32f3b863d",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_campaign=rss&at_medium=RSS",
+          "title": "Tech companies issue urgent call for advanced security over AI threat",
+          "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-03T10:52:23+00:00",
+          "fetched_at": "2026-12-03T13:24:12.576689+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88f0/live/fa234780-ef0f-11f1-a094-5fdc692f3e33.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c000e03b1a5b8ecb1299",
+      "title": "Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82",
+      "category": "国际政治",
+      "score": 60.4,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.9,
+        "credibility": 9.5,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-03T13:15:00+00:00",
+      "last_updated": "2026-12-03T13:15:00+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "critic",
+        "zimmermann",
+        "israeli",
+        "historian",
+        "netanyahu",
+        "moshe",
+        "dies",
+        "leading"
+      ],
+      "analysis": {
+        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的国际政治事件为“Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Israeli",
+          "Netanyahu",
+          "Moshe Zimmermann"
+        ],
+        "latest_progress": [
+          "12月03日 13:15 UTC，DW Top Stories报道：“Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_4a2059a9db54fa7890f4",
+          "url": "https://www.dw.com/en/israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies-at-82/a-80127944?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies-at-82/a-80127944?maca=en-rss-en-top-1022-rdf",
+          "title": "Israeli historian and Netanyahu critic Moshe Zimmermann dies at 82",
+          "summary": "A leading interpreter of the German-Jewish experience, Zimmermann was also a vocal critic of Israel's government.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-03T13:15:00+00:00",
+          "fetched_at": "2026-12-03T13:24:12.738464+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_5af3e62b39b0aeb5ec63",
+      "title": "Record-breaking El Nino to last through March 2027",
+      "category": "经济金融",
+      "score": 60.4,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.1,
+        "credibility": 9.5,
         "impact": 11.7,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-01T02:30:00+00:00",
-      "last_updated": "2026-12-01T06:30:00+00:00",
-      "source_count": 4,
-      "article_count": 4,
+      "first_seen": "2026-12-03T12:25:00+00:00",
+      "last_updated": "2026-12-03T12:25:00+00:00",
+      "source_count": 1,
+      "article_count": 1,
       "sources": [
-        "china.qianlong.com",
-        "news.cyol.com",
-        "news.dayoo.com",
-        "news.southcn.com"
+        "DW Top Stories"
       ],
       "regions": [
-        "China"
+        "Europe"
       ],
       "keywords": [
-        "前三",
-        "三季",
-        "季度",
-        "增速",
-        "怎么",
-        "么看",
-        "当前",
-        "前中"
+        "nino",
+        "record-breaking",
+        "last",
+        "through",
+        "march",
+        "year's",
+        "track",
+        "strongest"
       ],
       "analysis": {
-        "what_happened": "据china.qianlong.com、news.cyol.com、news.dayoo.com、news.southcn.com等来源的4篇报道，当前关注的经济金融事件为“当前中国经济问答①｜前三季度增速4 . 6 % 怎么看 ？_ 广州日报大洋网”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的经济金融事件为“Record-breaking El Nino to last through March 2027”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
         "participants": [
-          "china.qianlong.com",
-          "news.cyol.com",
-          "news.dayoo.com",
-          "news.southcn.com"
+          "Record",
+          "El Nino",
+          "March"
         ],
         "latest_progress": [
-          "12月01日 06:30 UTC，news.cyol.com报道：“前三季度增速4 . 6 % 怎么看 ？”。",
-          "12月01日 04:30 UTC，news.southcn.com报道：“前三季度4 . 6 %， 这个增速怎么看 ？”。",
-          "12月01日 03:30 UTC，china.qianlong.com报道：“当前中国经济问答①｜前三季度4 . 6 %， 这个增速怎么看 ？”。"
+          "12月03日 12:25 UTC，DW Top Stories报道：“Record-breaking El Nino to last through March 2027”。"
         ],
         "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
         "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
@@ -815,262 +826,38 @@
       },
       "articles": [
         {
-          "article_id": "art_dec497545210a821a081",
-          "url": "http://news.cyol.com/gb/news/articles/2026-12/01/content_99xp09Ua3x.html",
-          "canonical_url": "https://news.cyol.com/gb/news/articles/2026-12/01/content_99xp09Ua3x.html",
-          "title": "前三季度增速4 . 6 % 怎么看 ？",
-          "summary": "",
-          "source": "news.cyol.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-01T06:30:00+00:00",
-          "fetched_at": "2026-12-02T10:50:35.183314+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_be0b8646b7bd0e7ad5fb",
-          "url": "https://news.southcn.com/node_812903b83a/7ffa782c15.shtml",
-          "canonical_url": "https://news.southcn.com/node_812903b83a/7ffa782c15.shtml",
-          "title": "前三季度4 . 6 %， 这个增速怎么看 ？",
-          "summary": "",
-          "source": "news.southcn.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-01T04:30:00+00:00",
-          "fetched_at": "2026-12-02T10:50:35.183230+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_161afdc0de0d496a9bfd",
-          "url": "https://china.qianlong.com/2026/1201/8757592.shtml",
-          "canonical_url": "https://china.qianlong.com/2026/1201/8757592.shtml",
-          "title": "当前中国经济问答①｜前三季度4 . 6 %， 这个增速怎么看 ？",
-          "summary": "",
-          "source": "china.qianlong.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-01T03:30:00+00:00",
-          "fetched_at": "2026-12-02T10:50:35.182789+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_14518d9fc2b7f3b046b9",
-          "url": "https://news.dayoo.com/china/202612/01/139997_55029256.htm",
-          "canonical_url": "https://news.dayoo.com/china/202612/01/139997_55029256.htm",
-          "title": "当前中国经济问答①｜前三季度增速4 . 6 % 怎么看 ？_ 广州日报大洋网",
-          "summary": "",
-          "source": "news.dayoo.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-01T02:30:00+00:00",
-          "fetched_at": "2026-12-02T10:50:35.183150+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_d29b92beacdf47847f94",
-      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-      "category": "军事安全",
-      "score": 62.6,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.5,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-02T10:18:44+00:00",
-      "last_updated": "2026-12-02T10:18:44+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "BBC World"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "would",
-        "spending",
-        "considering",
-        "arctic",
-        "strategy",
-        "push",
-        "allies",
-        "ramp"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World等来源的1篇报道，当前关注的军事安全事件为“US considering new Arctic strategy that would push allies to ramp up security spending”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "US",
-          "Arctic"
-        ],
-        "latest_progress": [
-          "12月02日 10:18 UTC，BBC World报道：“US considering new Arctic strategy that would push allies to ramp up security spending”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_400f8e36bde47d386b24",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_campaign=rss&at_medium=RSS",
-          "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
-          "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
-          "source": "BBC World",
+          "article_id": "art_3cd2811665920134b8d7",
+          "url": "https://www.dw.com/en/record-breaking-el-nino-to-last-through-march-2027/a-80127028?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/record-breaking-el-nino-to-last-through-march-2027/a-80127028?maca=en-rss-en-top-1022-rdf",
+          "title": "Record-breaking El Nino to last through March 2027",
+          "summary": "This year's El Nino, on track to be the strongest since 1950, takes place in a world where higher temperatures and drought conditions have reshaped people's lives, economy and the planet.",
+          "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-02T10:18:44+00:00",
-          "fetched_at": "2026-12-02T10:51:06.489825+00:00",
+          "published_at": "2026-12-03T12:25:00+00:00",
+          "fetched_at": "2026-12-03T13:24:12.738618+00:00",
           "language": "en",
           "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3373/live/f6406320-edbe-11f1-99a1-253766e7ad8b.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_342d89413216a7f17cd9",
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "category": "军事安全",
-      "score": 61.7,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 10.8,
-        "credibility": 9.7,
-        "impact": 13.0,
-        "velocity": 2.1
-      },
-      "first_seen": "2026-11-30T20:46:16+00:00",
-      "last_updated": "2026-12-01T17:47:29+00:00",
-      "source_count": 2,
-      "article_count": 3,
-      "sources": [
-        "BBC World",
-        "NPR World"
-      ],
-      "regions": [
-        "Europe",
-        "North America"
-      ],
-      "keywords": [
-        "crimes",
-        "lebanon",
-        "against",
-        "humanity",
-        "israel",
-        "committed",
-        "war",
-        "former"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、NPR World等来源的3篇报道，当前关注的军事安全事件为“UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "UN",
-          "Israel",
-          "Hezbollah",
-          "Lebanon",
-          "Lebanon Former Syrian"
-        ],
-        "latest_progress": [
-          "12月01日 17:47 UTC，BBC World报道：“UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict”。",
-          "12月01日 10:38 UTC，NPR World报道：“The U.N. says it believes Israel may have committed crimes against humanity in Lebanon”。",
-          "11月30日 20:46 UTC，NPR World报道：“Former Syrian general wanted for crimes against humanity arrested in Lebanon”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_697e2f2b658fa57fd685",
-          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_campaign=rss&at_medium=RSS",
-          "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-          "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-01T17:47:29+00:00",
-          "fetched_at": "2026-12-02T10:51:06.491537+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg"
-        },
-        {
-          "article_id": "art_c7e345722f645623d118",
-          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
-          "canonical_url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
-          "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-          "summary": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-01T10:38:36+00:00",
-          "fetched_at": "2026-12-02T10:51:07.060248+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_82f293d16a2fe6b9e7bf",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-          "canonical_url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-          "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-          "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-11-30T20:46:16+00:00",
-          "fetched_at": "2026-12-02T10:51:07.060814+00:00",
-          "language": "en",
-          "region": "North America",
           "source_weight": 0.95,
           "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_513a2441e60935738506",
-      "title": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
-      "category": "军事安全",
-      "score": 61.5,
+      "event_id": "evt_53f80fe8fddea76427c5",
+      "title": "Can Iran break the US economic blockade using the regional ECO group?",
+      "category": "经济金融",
+      "score": 59.5,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.5,
+        "recency": 19.7,
         "credibility": 10.0,
-        "impact": 13.0,
+        "impact": 11.7,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-02T09:08:20+00:00",
-      "last_updated": "2026-12-02T09:08:20+00:00",
+      "first_seen": "2026-12-03T10:46:53+00:00",
+      "last_updated": "2026-12-03T10:46:53+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
@@ -1080,45 +867,46 @@
         "Middle East"
       ],
       "keywords": [
-        "russia",
-        "more",
-        "than",
-        "drones",
-        "shot",
-        "down",
-        "massive",
-        "ukrainian"
+        "iran",
+        "economic",
+        "eco",
+        "can",
+        "break",
+        "blockade",
+        "using",
+        "regional"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的经济金融事件为“Can Iran break the US economic blockade using the regional ECO group?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
         "participants": [
-          "Russia",
-          "Ukrainian"
+          "Can Iran",
+          "US",
+          "ECO"
         ],
         "latest_progress": [
-          "12月02日 09:08 UTC，Al Jazeera报道：“Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack”。"
+          "12月03日 10:46 UTC，Al Jazeera报道：“Can Iran break the US economic blockade using the regional ECO group?”。"
         ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
+        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
         "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
+          "央行与财政部门表态",
+          "通胀和就业数据",
+          "利率、汇率与资金流向"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_ecb51b2f4b85ec2cd450",
-          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
-          "title": "Russia says more than 850 drones shot down in ‘massive’ Ukrainian attack",
-          "summary": "At least three people died in the overnight strikes, one of Kyiv's biggest assaults in the nearly five-year war.",
+          "article_id": "art_f913c15973abe3f2008d",
+          "url": "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss",
+          "title": "Can Iran break the US economic blockade using the regional ECO group?",
+          "summary": "Iran eyes stronger economic ties with neighbours via ECO to offset maritime trade disruptions caused by US restrictions.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-02T09:08:20+00:00",
-          "fetched_at": "2026-12-02T10:51:07.174369+00:00",
+          "published_at": "2026-12-03T10:46:53+00:00",
+          "fetched_at": "2026-12-03T13:24:13.320414+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
