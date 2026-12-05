@@ -1,304 +1,36 @@
 {
-  "generated_at": "2026-12-05T09:04:27.334634+00:00",
+  "generated_at": "2026-12-05T17:59:01.487546+00:00",
   "event_count": 10,
   "run": {
-    "status": "success",
-    "articles_fetched": 188,
-    "articles_unique": 186,
-    "errors": []
+    "status": "partial",
+    "articles_fetched": 131,
+    "articles_unique": 131,
+    "errors": [
+      {
+        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
+      }
+    ]
   },
   "events": [
     {
-      "event_id": "evt_6dccf744e87810214f8e",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "category": "科技AI",
-      "score": 89.4,
-      "score_breakdown": {
-        "coverage": 22.0,
-        "source_diversity": 18.0,
-        "region_diversity": 10.0,
-        "recency": 16.8,
-        "credibility": 7.9,
-        "impact": 9.8,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-03T17:17:29+00:00",
-      "last_updated": "2026-12-05T02:34:15+00:00",
-      "source_count": 12,
-      "article_count": 13,
-      "sources": [
-        "BBC World",
-        "breitbart.com",
-        "citizensvoice.com",
-        "dailypress.com",
-        "deccanchronicle.com",
-        "ecr.co.za",
-        "nvdaily.com",
-        "oann.com",
-        "telecom.economictimes.indiatimes.com",
-        "thehindubusinessline.com",
-        "wmur.com",
-        "wwaytv3.com"
-      ],
-      "regions": [
-        "Europe",
-        "India",
-        "South Africa",
-        "United States"
-      ],
-      "keywords": [
-        "huang",
-        "jensen",
-        "nvidia",
-        "senate",
-        "ceo",
-        "china",
-        "chip",
-        "testimony"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、breitbart.com、citizensvoice.com、dailypress.com等来源的13篇报道，当前关注的科技AI事件为“Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
-        "participants": [
-          "Trump",
-          "Jensen Huang",
-          "Nvidia",
-          "CEO",
-          "Congress Nvidia",
-          "Senate",
-          "China Jensen Huang Faces",
-          "Senate Grilling Over Chinese"
-        ],
-        "latest_progress": [
-          "12月05日 02:34 UTC，BBC World报道：“Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress”。",
-          "12月04日 06:30 UTC，ecr.co.za报道：“Nvidia chief pummelled in Senate questioning over affairs , China”。",
-          "12月04日 06:30 UTC，telecom.economictimes.indiatimes.com报道：“Jensen Huang Faces Senate Grilling Over Chinese Affairs and Chip Smuggling , ETTelecom”。"
-        ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
-        "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_31584dcc015cb7d9d4d6",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_campaign=rss&at_medium=RSS",
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-05T02:34:15+00:00",
-          "fetched_at": "2026-12-05T09:04:24.787596+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
-        },
-        {
-          "article_id": "art_cc5a61690007ba7c4651",
-          "url": "https://www.ecr.co.za/news/news/nvidia-chief-pummelled-in-senate-questioning-over-affa/",
-          "canonical_url": "https://www.ecr.co.za/news/news/nvidia-chief-pummelled-in-senate-questioning-over-affa",
-          "title": "Nvidia chief pummelled in Senate questioning over affairs , China",
-          "summary": "",
-          "source": "ecr.co.za",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T06:30:00+00:00",
-          "fetched_at": "2026-12-05T09:04:24.596299+00:00",
-          "language": "English",
-          "region": "South Africa",
-          "source_weight": 0.75,
-          "image_url": "https://turntable.kagiso.io/images/Nvidia_President_and_CEO_Jensen_Huang_is_sworn.width-400.jpg"
-        },
-        {
-          "article_id": "art_bb56625db659c277f778",
-          "url": "https://telecom.economictimes.indiatimes.com/news/devices/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/136437966",
-          "canonical_url": "https://telecom.economictimes.indiatimes.com/news/devices/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/136437966",
-          "title": "Jensen Huang Faces Senate Grilling Over Chinese Affairs and Chip Smuggling , ETTelecom",
-          "summary": "",
-          "source": "telecom.economictimes.indiatimes.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T06:30:00+00:00",
-          "fetched_at": "2026-12-05T09:04:24.596833+00:00",
-          "language": "English",
-          "region": "India",
-          "source_weight": 0.75,
-          "image_url": "https://etimg.etb2bimg.com/thumb/msid-136437966,imgsize-60680,width-1200,height=627,overlay-ettelecom,resizemode-75/devices/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing.jpg"
-        },
-        {
-          "article_id": "art_39a5d7d1cd842c81f7f7",
-          "url": "https://www.wmur.com/article/jensen-huang-testimony-fact-check/74605452",
-          "canonical_url": "https://www.wmur.com/article/jensen-huang-testimony-fact-check/74605452",
-          "title": "Jensen Huang testimony : Comparing his comments now and then",
-          "summary": "",
-          "source": "wmur.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T03:30:00+00:00",
-          "fetched_at": "2026-12-05T09:04:24.597366+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://kubrick.htvapps.com/htv-prod/images/0ea15d5b-0250-4502-9444-78706b25a6a5.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.0577xh"
-        },
-        {
-          "article_id": "art_e838130a127179c4ebd8",
-          "url": "https://www.wwaytv3.com/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/",
-          "canonical_url": "https://www.wwaytv3.com/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing",
-          "title": "Jensen Huang faces bruising questions over affairs , chip smuggling at contentious Senate hearing",
-          "summary": "",
-          "source": "wwaytv3.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T02:30:00+00:00",
-          "fetched_at": "2026-12-05T09:04:24.596904+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://wpcdn.us-east-1.vip.tn-cloud.net/www.wwaytv3.com/content/uploads/2026/12/s/o/mgn-1280x720-61203p00-gvkjm.jpg"
-        },
-        {
-          "article_id": "art_a3f4a02efbbf240c676c",
-          "url": "https://www.deccanchronicle.com/world/americas/us-senator-questions-nvidia-ceo-over-alice-huangs-china-links-2010652",
-          "canonical_url": "https://www.deccanchronicle.com/world/americas/us-senator-questions-nvidia-ceo-over-alice-huangs-china-links-2010652",
-          "title": "US Senator Questions Nvidia CEO Over Alice Huang China Links",
-          "summary": "",
-          "source": "deccanchronicle.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T02:30:00+00:00",
-          "fetched_at": "2026-12-05T09:04:24.597294+00:00",
-          "language": "English",
-          "region": "India",
-          "source_weight": 0.75,
-          "image_url": "https://www.deccanchronicle.com/h-upload/2026/12/04/2122001-aa-8728274.jpg"
-        },
-        {
-          "article_id": "art_069f60a8a7a90e4dc6b3",
-          "url": "https://www.breitbart.com/politics/2026/12/03/trump-defends-nvidia-ceo-jensen-huang-as-babe-ruth-of-chip-industry-calls-out-warren-blumenthal-warnock/",
-          "canonical_url": "https://www.breitbart.com/politics/2026/12/03/trump-defends-nvidia-ceo-jensen-huang-as-babe-ruth-of-chip-industry-calls-out-warren-blumenthal-warnock",
-          "title": "Trump Defends Nvidia CEO Jensen Huang as Babe Ruth of Chip Industry",
-          "summary": "",
-          "source": "breitbart.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T02:30:00+00:00",
-          "fetched_at": "2026-12-05T09:04:24.597329+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://media.breitbart.com/media/2026/12/GettyImages2297774940-640x335.jpg"
-        },
-        {
-          "article_id": "art_22b88e240e4772a6f2bb",
-          "url": "https://www.dailypress.com/2026/12/03/ai-embattled-nvidia-ceo-jensen-huang-senate/",
-          "canonical_url": "https://www.dailypress.com/2026/12/03/ai-embattled-nvidia-ceo-jensen-huang-senate",
-          "title": "Tech industry analysts and experts left unimpressed by Nvidia CEO Jensen Huang testimony to Senate committee – Daily Press",
-          "summary": "",
-          "source": "dailypress.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T02:30:00+00:00",
-          "fetched_at": "2026-12-05T09:04:24.597549+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://www.dailypress.com/wp-content/uploads/2026/12/AP26337550027511_24e313.jpg"
-        },
-        {
-          "article_id": "art_e354f3030dfb1790c122",
-          "url": "https://www.thehindubusinessline.com/news/world/nvidia-ceo-jensen-huang-says-alice-huang-affair-ended-by-early-2026-trump-called-twice-after-exit/article71775637.ece",
-          "canonical_url": "https://www.thehindubusinessline.com/news/world/nvidia-ceo-jensen-huang-says-alice-huang-affair-ended-by-early-2026-trump-called-twice-after-exit/article71775637.ece",
-          "title": "Nvidia Jensen Huang acknowledges personal mistakes , defends US export compliance",
-          "summary": "",
-          "source": "thehindubusinessline.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T01:30:00+00:00",
-          "fetched_at": "2026-12-05T09:04:24.597258+00:00",
-          "language": "English",
-          "region": "India",
-          "source_weight": 0.75,
-          "image_url": "https://bl-i.thgim.com/public/incoming/1f2395/article71775650.ece/alternates/LANDSCAPE_1200/2026-12-03T182255Z_344140358_RC2I0PAEQ3N1_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG"
-        },
-        {
-          "article_id": "art_0e4671814ec6c5318acf",
-          "url": "https://www.citizensvoice.com/2026/12/03/ai-embattled-nvidia-ceo-jensen-huang-senate/",
-          "canonical_url": "https://www.citizensvoice.com/2026/12/03/ai-embattled-nvidia-ceo-jensen-huang-senate",
-          "title": "Tech industry analysts and experts left unimpressed by Nvidia CEO Jensen Huang testimony to Senate committee – Wilkes - Barre Citizen Voice",
-          "summary": "",
-          "source": "citizensvoice.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T01:30:00+00:00",
-          "fetched_at": "2026-12-05T09:04:24.597477+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://www.citizensvoice.com/wp-content/uploads/2026/12/AP26337550027511_24e313.jpg"
-        },
-        {
-          "article_id": "art_af59e25db4bad198cc6c",
-          "url": "https://www.nvdaily.com/associated_press_national/the-latest-senators-batter-nvidia-ceo-jensen-huang-in-bipartisan-hearing-on-ties-to-china/article_621bc059-95f0-5fff-ba90-eb4b296d3047.html",
-          "canonical_url": "https://www.nvdaily.com/associated_press_national/the-latest-senators-batter-nvidia-ceo-jensen-huang-in-bipartisan-hearing-on-ties-to-china/article_621bc059-95f0-5fff-ba90-eb4b296d3047.html",
-          "title": "The Latest : Senators batter Nvidia CEO Jensen Huang in bipartisan hearing on ties to China",
-          "summary": "",
-          "source": "nvdaily.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-03T23:30:00+00:00",
-          "fetched_at": "2026-12-05T09:04:24.598054+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://bloximages.newyork1.vip.townnews.com/nvdaily.com/content/tncms/assets/v3/editorial/f/65/f6567cf5-c5e5-50a1-8122-d95e9cbe55a4/6b103b9fc591c.image.jpg?crop=1763%2C926%2C0%2C124"
-        },
-        {
-          "article_id": "art_0df86c44ebe3d5e4baf2",
-          "url": "https://www.oann.com/newsroom/nvidias-jensen-huang-acknowledges-likely-chip-smuggling-to-china-in-senate-testimony/",
-          "canonical_url": "https://www.oann.com/newsroom/nvidias-jensen-huang-acknowledges-likely-chip-smuggling-to-china-in-senate-testimony",
-          "title": "Nvidia Jensen Huang acknowledges likely chip smuggling to China in Senate testimony",
-          "summary": "",
-          "source": "oann.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-03T21:30:00+00:00",
-          "fetched_at": "2026-12-05T09:04:24.596449+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://www.oann.com/wp-content/uploads/2026/12/GettyImages-2307458723.webp"
-        },
-        {
-          "article_id": "art_b050999715219a45d2b1",
-          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_campaign=rss&at_medium=RSS",
-          "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-          "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-03T17:17:29+00:00",
-          "fetched_at": "2026-12-05T09:04:24.788443+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_d8c8db43a84fe8a9fb7e",
-      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+      "event_id": "evt_9918c0fa4338b8c2c841",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "category": "军事安全",
-      "score": 83.3,
+      "score": 73.8,
       "score_breakdown": {
-        "coverage": 17.9,
+        "coverage": 13.9,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 21.6,
-        "credibility": 9.9,
+        "recency": 17.5,
+        "credibility": 9.8,
         "impact": 13.0,
-        "velocity": 5.0
+        "velocity": 3.8
       },
-      "first_seen": "2026-12-05T00:00:00+00:00",
-      "last_updated": "2026-12-05T08:40:39+00:00",
+      "first_seen": "2026-12-05T00:33:00+00:00",
+      "last_updated": "2026-12-05T12:28:39+00:00",
       "source_count": 3,
-      "article_count": 5,
+      "article_count": 3,
       "sources": [
         "Al Jazeera",
         "BBC World",
@@ -311,29 +43,27 @@
       "keywords": [
         "f-16",
         "jet",
-        "hormuz",
         "near",
-        "pilot",
-        "downed",
+        "hormuz",
         "fighter",
-        "strait"
+        "down",
+        "strait",
+        "plane"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的5篇报道，当前关注的军事安全事件为“Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Pilot rescued after US fighter jet downed in Strait of Hormuz”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
           "Pilot",
           "US",
           "Strait",
-          "Hormuz Trump",
           "Hormuz",
-          "Hormuz Iran",
-          "Tehran"
+          "What"
         ],
         "latest_progress": [
-          "12月05日 08:40 UTC，BBC World报道：“Pilot rescued after US fighter jet downed in Strait of Hormuz”。",
-          "12月05日 04:16 UTC，Al Jazeera报道：“Trump says US F-16 pilot rescued after crash near Strait of Hormuz”。",
-          "12月05日 02:14 UTC，Al Jazeera报道：“Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’”。"
+          "12月05日 12:28 UTC，BBC World报道：“Pilot rescued after US fighter jet downed in Strait of Hormuz”。",
+          "12月05日 11:29 UTC，Al Jazeera报道：“US F-16 aircraft downed near Hormuz: What happened and how?”。",
+          "12月05日 00:33 UTC，DW Top Stories报道：“US F-16 fighter jet goes down near Strait of Hormuz”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -353,38 +83,23 @@
           "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-05T08:40:39+00:00",
-          "fetched_at": "2026-12-05T09:04:24.786798+00:00",
+          "published_at": "2026-12-05T12:28:39+00:00",
+          "fetched_at": "2026-12-05T17:58:59.832678+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
         },
         {
-          "article_id": "art_5dfc01102302858f447e",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-          "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-          "summary": "US President Trump confirmed an F-16 pilot was safely rescued after the fighter jet crashed off the coast of Oman.",
+          "article_id": "art_8b3b391cdecb6fd1ed89",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+          "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+          "summary": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-05T04:16:28+00:00",
-          "fetched_at": "2026-12-05T09:04:25.481396+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_75da6d0d808b4ddb1a93",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-          "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-          "summary": "Iran says the US fighter jet was downed by friendly fire from another F-16.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-05T02:14:48+00:00",
-          "fetched_at": "2026-12-05T09:04:25.481733+00:00",
+          "published_at": "2026-12-05T11:29:30+00:00",
+          "fetched_at": "2026-12-05T17:59:00.574636+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -399,83 +114,153 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-05T00:33:00+00:00",
-          "fetched_at": "2026-12-05T09:04:25.008785+00:00",
+          "fetched_at": "2026-12-05T17:59:00.172428+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_ba4332bcabc8138bd8f6",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-          "title": "Iran war live: Tehran claims another US F-16 downed US jet near Hormuz",
-          "summary": "Iran's military command says data from its air defence systems shows another US F-16 shot down US jet near Hormuz.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-05T00:00:00+00:00",
-          "fetched_at": "2026-12-05T09:04:25.481861+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
           "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_598c2051e3a25db9f321",
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "category": "国际政治",
-      "score": 81.0,
+      "event_id": "evt_18611da3e9402f3e97a7",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "category": "军事安全",
+      "score": 71.9,
       "score_breakdown": {
-        "coverage": 16.1,
-        "source_diversity": 14.4,
-        "region_diversity": 7.5,
-        "recency": 17.1,
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 21.4,
         "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 5.0
+        "impact": 13.0,
+        "velocity": 4.6
       },
-      "first_seen": "2026-12-04T17:38:00+00:00",
-      "last_updated": "2026-12-05T03:04:37+00:00",
-      "source_count": 4,
-      "article_count": 4,
+      "first_seen": "2026-12-05T10:43:08+00:00",
+      "last_updated": "2026-12-05T17:18:22+00:00",
+      "source_count": 2,
+      "article_count": 2,
       "sources": [
-        "Al Jazeera",
         "BBC World",
-        "DW Top Stories",
         "NPR World"
       ],
       "regions": [
         "Europe",
-        "Middle East",
         "North America"
       ],
       "keywords": [
-        "havana",
-        "leaflets",
-        "cuban",
-        "free",
-        "cuba",
-        "plane",
-        "freedom",
-        "planes"
+        "balochistan",
+        "attack",
+        "held",
+        "hostage",
+        "official",
+        "killed",
+        "mine",
+        "camp"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的4篇报道，当前关注的国际政治事件为“Cuba condemns plane dropping leaflets for 'violation' of its airspace”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据BBC World、NPR World等来源的2篇报道，当前关注的军事安全事件为“Three foreigners among eight killed in militant attack on Pakistan mine”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Pilot",
-          "Cuban",
-          "Cuba",
-          "Planes",
-          "Havana",
-          "Plane"
+          "Pakistan",
+          "Pakistani",
+          "Balochistan"
         ],
         "latest_progress": [
-          "12月05日 03:04 UTC，Al Jazeera报道：“Pilot films anti-government leaflet drop stunt over Cuban capital”。",
-          "12月04日 20:54 UTC，BBC World报道：“Cuba condemns plane dropping leaflets for 'violation' of its airspace”。",
-          "12月04日 17:45 UTC，NPR World报道：“Planes drop leaflets over Havana calling for free Cuban elections”。"
+          "12月05日 17:18 UTC，BBC World报道：“Three foreigners among eight killed in militant attack on Pakistan mine”。",
+          "12月05日 10:43 UTC，NPR World报道：“Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_47eaafe27ae380494d7f",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_campaign=rss&at_medium=RSS",
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-05T17:18:22+00:00",
+          "fetched_at": "2026-12-05T17:58:59.832488+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+        },
+        {
+          "article_id": "art_9e43cbe2ab8298c6a85b",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+          "canonical_url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+          "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+          "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-05T10:43:08+00:00",
+          "fetched_at": "2026-12-05T17:59:00.388635+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_24e761000f4435b0b47d",
+      "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+      "category": "国际政治",
+      "score": 70.1,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 21.2,
+        "credibility": 9.8,
+        "impact": 11.0,
+        "velocity": 4.9
+      },
+      "first_seen": "2026-12-05T10:56:00+00:00",
+      "last_updated": "2026-12-05T17:04:52+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "barrow",
+        "third",
+        "term",
+        "election",
+        "polls",
+        "adama",
+        "seeking",
+        "gambia's"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Polls close in The Gambia as Adama Barrow seeks third term”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Polls",
+          "The Gambia",
+          "Adama Barrow",
+          "Barrow",
+          "Gambia"
+        ],
+        "latest_progress": [
+          "12月05日 17:04 UTC，Al Jazeera报道：“Polls close in The Gambia as Adama Barrow seeks third term”。",
+          "12月05日 10:56 UTC，DW Top Stories报道：“Barrow seeking third term in Gambia's presidential election”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -488,520 +273,55 @@
       },
       "articles": [
         {
-          "article_id": "art_8122640e6b4c708e664d",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss",
-          "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
-          "summary": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
+          "article_id": "art_94634e28de07dd39f511",
+          "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+          "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+          "summary": "Economic hardship and stalled democratic reforms weigh on voters.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-05T03:04:37+00:00",
-          "fetched_at": "2026-12-05T09:04:25.481605+00:00",
+          "published_at": "2026-12-05T17:04:52+00:00",
+          "fetched_at": "2026-12-05T17:59:00.573191+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_85aa2ab8795f6b1e60aa",
-          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_campaign=rss&at_medium=RSS",
-          "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-          "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-04T20:54:46+00:00",
-          "fetched_at": "2026-12-05T09:04:24.787660+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg"
-        },
-        {
-          "article_id": "art_b5403c22ce1a209892ae",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-          "canonical_url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-          "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-          "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-04T17:45:22+00:00",
-          "fetched_at": "2026-12-05T09:04:25.280880+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_f580b257ae168378b621",
-          "url": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361?maca=en-rss-en-top-1022-rdf",
-          "title": "Cuba: Plane drops 'independence' leaflets over Havana",
-          "summary": "The pamphlets, entitled \"The Declaration of Independence of the Cuban People,\" called for freedom of expression, religious freedom and a free press. Shortly after, a military jet flew over Havana.",
+          "article_id": "art_4f0d96bb0fefdd6107f1",
+          "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-top-1022-rdf",
+          "title": "Barrow seeking third term in Gambia's presidential election",
+          "summary": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable electricity supply.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-04T17:38:00+00:00",
-          "fetched_at": "2026-12-05T09:04:25.009277+00:00",
+          "published_at": "2026-12-05T10:56:00+00:00",
+          "fetched_at": "2026-12-05T17:59:00.172010+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_80cdbf1ed6a95853fef4",
-      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-      "category": "军事安全",
-      "score": 77.7,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 20.2,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-05T05:25:10+00:00",
-      "last_updated": "2026-12-05T06:59:57+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "waltz",
-        "mike",
-        "white",
-        "house",
-        "press",
-        "secretary",
-        "trump",
-        "ambassador"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“US Ambassador to UN Mike Waltz named as new White House press secretary”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Trump",
-          "UN",
-          "Mike Waltz",
-          "White House",
-          "US",
-          "Ambassador"
-        ],
-        "latest_progress": [
-          "12月05日 06:59 UTC，Al Jazeera报道：“Trump names UN envoy Mike Waltz as White House press secretary”。",
-          "12月05日 06:25 UTC，DW Top Stories报道：“US: Trump appoints UN ambassador Mike Waltz as press secretary”。",
-          "12月05日 05:25 UTC，BBC World报道：“US Ambassador to UN Mike Waltz named as new White House press secretary”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_be819338ab799e52c58d",
-          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
-          "title": "Trump names UN envoy Mike Waltz as White House press secretary",
-          "summary": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-05T06:59:57+00:00",
-          "fetched_at": "2026-12-05T09:04:25.480866+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_40a0900873019543b505",
-          "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-top-1022-rdf",
-          "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
-          "summary": "Mike Waltz, the former national security adviser, has been named as new White House spokesperson. The US president called it \"one of the most prestigious positions, anywhere in the World.\"",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-05T06:25:00+00:00",
-          "fetched_at": "2026-12-05T09:04:25.008621+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_04a95932ffa1e44ca99e",
-          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_campaign=rss&at_medium=RSS",
-          "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-          "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-05T05:25:10+00:00",
-          "fetched_at": "2026-12-05T09:04:24.786720+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_fb1a37f8750ded237227",
-      "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
-      "category": "能源资源",
-      "score": 73.4,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 21.4,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-05T03:10:28+00:00",
-      "last_updated": "2026-12-05T08:27:25+00:00",
-      "source_count": 2,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "pakistan",
-        "hostages",
-        "take",
-        "mining",
-        "project",
-        "foreign",
-        "mine",
-        "balochistan"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的3篇报道，当前关注的能源资源事件为“Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "能源与关键资源供需变化会传导至通胀、工业成本和国家安全。",
-        "participants": [
-          "Baloch",
-          "Reko Diq",
-          "Pakistan Pakistan",
-          "Militants",
-          "Armed",
-          "Pakistan",
-          "Barrick"
-        ],
-        "latest_progress": [
-          "12月05日 08:27 UTC，Al Jazeera报道：“Baloch separatists take hostages from Reko Diq copper mine in Pakistan”。",
-          "12月05日 04:04 UTC，DW Top Stories报道：“Pakistan: Militants storm mining project and take foreign hostages”。",
-          "12月05日 03:10 UTC，Al Jazeera报道：“Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine”。"
-        ],
-        "china_impact": "关注进口成本、供应稳定性、战略储备以及新能源产业链影响。",
-        "market_impact": "油气、金属、电力及相关运输和化工资产可能率先反应。",
-        "watch_indicators": [
-          "产量与库存",
-          "运输设施运行",
-          "现货、期货与运费变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_2e9ae7caad424fc1a717",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
-          "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
-          "summary": ": At least 30 miners have reportedly been taken hostage from the Reko Diq mining project in Pakistan’s Balochistan.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-05T08:27:25+00:00",
-          "fetched_at": "2026-12-05T09:04:25.480185+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_0ca0a36bcd0d91d9ac4a",
-          "url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-top-1022-rdf",
-          "title": "Pakistan: Militants storm mining project and take foreign hostages",
-          "summary": "At least two Australians are among the hostages seized at a mining project in Pakistan, while two other captives appear to be South African.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-05T04:04:00+00:00",
-          "fetched_at": "2026-12-05T09:04:25.008677+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_9d726e826a077b338442",
-          "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
-          "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
-          "summary": "The separatist Balochistan Liberation Front (BLF) claims responsibility for the attack.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-05T03:10:28+00:00",
-          "fetched_at": "2026-12-05T09:04:25.481533+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_16b1c3d9f5f818fb99ab",
-      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
-      "category": "社会突发",
-      "score": 67.2,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 14.5,
-        "credibility": 9.8,
-        "impact": 11.7,
-        "velocity": 1.5
-      },
-      "first_seen": "2026-12-03T16:26:47+00:00",
-      "last_updated": "2026-12-04T23:02:12+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "boat",
-        "migrants",
-        "people",
-        "dead",
-        "senegal",
-        "migrant",
-        "tunisia",
-        "attempting"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的社会突发事件为“Four children among 23 migrants found dead after boat sinks off Tunisia”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
-        "participants": [
-          "Four",
-          "Tunisia Tunisia",
-          "At",
-          "What",
-          "Senegal"
-        ],
-        "latest_progress": [
-          "12月04日 23:02 UTC，Al Jazeera报道：“Four children among 23 migrants found dead after boat sinks off Tunisia”。",
-          "12月04日 23:02 UTC，DW Top Stories报道：“Tunisia: At least 23 people dead after migrant boat capsizes”。",
-          "12月03日 16:26 UTC，BBC World报道：“What we know about the Senegal migrant boat tragedy”。"
-        ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
-        "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_22c37e7937228af9d120",
-          "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
-          "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
-          "summary": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-04T23:02:12+00:00",
-          "fetched_at": "2026-12-05T09:04:25.482051+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_c792a368f43d4b6d8175",
-          "url": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-top-1022-rdf",
-          "title": "Tunisia: At least 23 people dead after migrant boat capsizes",
-          "summary": "Local authorities said the people were migrants from countries in sub-Saharan Africa who were attempting to reach Italy. Four children were among the dead.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-04T23:02:00+00:00",
-          "fetched_at": "2026-12-05T09:04:25.008946+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_3afdad2b4cc53215c2d6",
-          "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_campaign=rss&at_medium=RSS",
-          "title": "What we know about the Senegal migrant boat tragedy",
-          "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-03T16:26:47+00:00",
-          "fetched_at": "2026-12-05T09:04:24.789058+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc10/live/336f42e0-ef39-11f1-99a1-253766e7ad8b.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_4ed49c184849ce0fd51a",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "category": "军事安全",
-      "score": 66.1,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 15.1,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 4.7
-      },
-      "first_seen": "2026-12-04T14:19:25+00:00",
-      "last_updated": "2026-12-04T23:59:00+00:00",
-      "source_count": 2,
-      "article_count": 3,
-      "sources": [
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "nuclear",
-        "russian",
-        "research",
-        "killed",
-        "facility",
-        "officials",
-        "say",
-        "accident"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Five killed in explosion at Russian nuclear centre, officials say”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Russia",
-          "What",
-          "Five",
-          "Russian"
-        ],
-        "latest_progress": [
-          "12月04日 23:59 UTC，DW Top Stories报道：“Russia: What really happened at the nuclear research center blast?”。",
-          "12月04日 18:19 UTC，BBC World报道：“Five killed in explosion at Russian nuclear centre, officials say”。",
-          "12月04日 14:19 UTC，BBC World报道：“What we know about deadly accident at Russian nuclear centre”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_b5117ad92d390c12f8de",
-          "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-top-1022-rdf",
-          "title": "Russia: What really happened at the nuclear research center blast?",
-          "summary": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-04T23:59:00+00:00",
-          "fetched_at": "2026-12-05T09:04:25.008841+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_d0195ff37fa811060843",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_campaign=rss&at_medium=RSS",
-          "title": "Five killed in explosion at Russian nuclear centre, officials say",
-          "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-04T18:19:52+00:00",
-          "fetched_at": "2026-12-05T09:04:24.787389+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "article_id": "art_65d1ecc71afadd0b2e18",
-          "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_campaign=rss&at_medium=RSS",
-          "title": "What we know about deadly accident at Russian nuclear centre",
-          "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-04T14:19:25+00:00",
-          "fetched_at": "2026-12-05T09:04:24.788126+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg"
         }
       ]
     },
     {
       "event_id": "evt_4ac092a02677de20fb79",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
       "category": "军事安全",
-      "score": 64.8,
+      "score": 68.3,
       "score_breakdown": {
-        "coverage": 11.0,
+        "coverage": 13.9,
         "source_diversity": 7.2,
         "region_diversity": 2.5,
-        "recency": 16.4,
+        "recency": 19.6,
         "credibility": 9.8,
         "impact": 13.0,
-        "velocity": 4.9
+        "velocity": 2.3
       },
       "first_seen": "2026-12-04T19:54:00+00:00",
-      "last_updated": "2026-12-05T02:00:24+00:00",
+      "last_updated": "2026-12-05T15:11:37+00:00",
       "source_count": 2,
-      "article_count": 2,
+      "article_count": 3,
       "sources": [
         "BBC World",
         "DW Top Stories"
@@ -1010,26 +330,29 @@
         "Europe"
       ],
       "keywords": [
+        "firing",
+        "squad",
         "court",
         "execution",
         "supreme",
-        "halt",
-        "nidal",
-        "firing",
-        "squad",
-        "fort"
+        "fort",
+        "hood",
+        "nidal"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“US Supreme Court will not stop Fort Hood attacker's execution”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "US",
-          "Supreme Court",
           "Fort Hood",
+          "Supreme Court",
+          "There",
+          "The Americans",
+          "US",
           "Nidal Hasan"
         ],
         "latest_progress": [
-          "12月05日 02:00 UTC，BBC World报道：“US Supreme Court will not stop Fort Hood attacker's execution”。",
+          "12月05日 15:11 UTC，BBC World报道：“Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay”。",
+          "12月05日 08:54 UTC，BBC World报道：“'There's no way to prepare': The Americans who have witnessed firing squad executions”。",
           "12月04日 19:54 UTC，DW Top Stories报道：“US Supreme Court refuses to halt Nidal Hasan's firing squad execution”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
@@ -1046,16 +369,31 @@
           "article_id": "art_d93079ce5e85c6c3dbd2",
           "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
           "canonical_url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_campaign=rss&at_medium=RSS",
-          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-          "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+          "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+          "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-05T02:00:24+00:00",
-          "fetched_at": "2026-12-05T09:04:24.787323+00:00",
+          "published_at": "2026-12-05T15:11:37+00:00",
+          "fetched_at": "2026-12-05T17:58:59.833087+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08b9/live/5f07ea80-f045-11f1-bd18-4187ecd1a42d.jpg"
+        },
+        {
+          "article_id": "art_c7ae8281ac39a3e3d721",
+          "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_campaign=rss&at_medium=RSS",
+          "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+          "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-05T08:54:40+00:00",
+          "fetched_at": "2026-12-05T17:58:59.832953+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png"
         },
         {
           "article_id": "art_31fbf301f41260eb1cbc",
@@ -1066,7 +404,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-04T19:54:00+00:00",
-          "fetched_at": "2026-12-05T09:04:25.009059+00:00",
+          "fetched_at": "2026-12-05T17:59:00.172697+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -1075,21 +413,297 @@
       ]
     },
     {
-      "event_id": "evt_7e3548bb630a3bcd8077",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "event_id": "evt_37ba4459b636fa671c35",
+      "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+      "category": "科技AI",
+      "score": 67.2,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 19.5,
+        "credibility": 9.8,
+        "impact": 9.8,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-05T13:45:00+00:00",
+      "last_updated": "2026-12-05T15:01:59+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "act",
+        "spy",
+        "chief",
+        "head",
+        "mi6",
+        "blaise",
+        "metreweli",
+        "contain"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的科技AI事件为“UK spy chief urges leaders to ‘act now’ to contain risks posed by AI”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
+        "participants": [
+          "UK",
+          "AI",
+          "Act"
+        ],
+        "latest_progress": [
+          "12月05日 15:01 UTC，Al Jazeera报道：“UK spy chief urges leaders to ‘act now’ to contain risks posed by AI”。",
+          "12月05日 13:45 UTC，DW Top Stories报道：“'Act now' on AI weapons threat, warns UK spy chief”。"
+        ],
+        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
+        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
+        "watch_indicators": [
+          "产品与模型实际能力",
+          "监管与出口限制",
+          "企业资本开支和商业化数据"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_623238e619f44fd2fd54",
+          "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
+          "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
+          "summary": "Head of MI6, Blaise Metreweli, says that only a global effort can contain the dangers at stake.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-05T15:01:59+00:00",
+          "fetched_at": "2026-12-05T17:59:00.573762+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_1a025c4b8b98b010ce01",
+          "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-top-1022-rdf",
+          "title": "'Act now' on AI weapons threat, warns UK spy chief",
+          "summary": "The head of MI6, Blaise Metreweli, told a security forum in Qatar that the world should expect a \"period of broad, complex cyber disruption ahead.\"",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-05T13:45:00+00:00",
+          "fetched_at": "2026-12-05T17:59:00.171835+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1122c862ccd8bdf9ce57",
+      "title": "Five killed, foreign nationals seized: Can Pakistan protect its mines?",
+      "category": "能源资源",
+      "score": 64.9,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 17.1,
+        "credibility": 9.8,
+        "impact": 11.0,
+        "velocity": 3.8
+      },
+      "first_seen": "2026-12-05T04:04:00+00:00",
+      "last_updated": "2026-12-05T11:55:42+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "pakistan",
+        "mining",
+        "project",
+        "foreign",
+        "hostages",
+        "two",
+        "seized",
+        "militants"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的能源资源事件为“Five killed, foreign nationals seized: Can Pakistan protect its mines?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "能源与关键资源供需变化会传导至通胀、工业成本和国家安全。",
+        "participants": [
+          "Five",
+          "Can Pakistan",
+          "Pakistan",
+          "Militants"
+        ],
+        "latest_progress": [
+          "12月05日 11:55 UTC，Al Jazeera报道：“Five killed, foreign nationals seized: Can Pakistan protect its mines?”。",
+          "12月05日 04:04 UTC，DW Top Stories报道：“Pakistan: Militants storm mining project and take foreign hostages”。"
+        ],
+        "china_impact": "关注进口成本、供应稳定性、战略储备以及新能源产业链影响。",
+        "market_impact": "油气、金属、电力及相关运输和化工资产可能率先反应。",
+        "watch_indicators": [
+          "产量与库存",
+          "运输设施运行",
+          "现货、期货与运费变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_a537067b32aaeca8caf4",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+          "title": "Five killed, foreign nationals seized: Can Pakistan protect its mines?",
+          "summary": "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-05T11:55:42+00:00",
+          "fetched_at": "2026-12-05T17:59:00.574499+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_0ca0a36bcd0d91d9ac4a",
+          "url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-top-1022-rdf",
+          "title": "Pakistan: Militants storm mining project and take foreign hostages",
+          "summary": "At least two Australians are among the hostages seized at a mining project in Pakistan, while two other captives appear to be South African.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-05T04:04:00+00:00",
+          "fetched_at": "2026-12-05T17:59:00.172329+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_17c777bbd9784ccbacab",
+      "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
       "category": "军事安全",
-      "score": 64.4,
+      "score": 64.6,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 17.7,
+        "credibility": 9.5,
+        "impact": 13.0,
+        "velocity": 1.2
+      },
+      "first_seen": "2026-12-04T11:40:42+00:00",
+      "last_updated": "2026-12-05T12:46:00+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "DW Top Stories",
+        "NPR World"
+      ],
+      "regions": [
+        "Europe",
+        "North America"
+      ],
+      "keywords": [
+        "war",
+        "could",
+        "senators",
+        "expand",
+        "recent",
+        "killed",
+        "ukraine",
+        "attacks"
+      ],
+      "analysis": {
+        "what_happened": "据DW Top Stories、NPR World等来源的2篇报道，当前关注的军事安全事件为“Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Ukraine",
+          "Recent",
+          "Russia",
+          "EU",
+          "Senators",
+          "Nvidia",
+          "And",
+          "Gulf"
+        ],
+        "latest_progress": [
+          "12月05日 12:46 UTC，DW Top Stories报道：“Ukraine: Recent attacks by Russia could amount to war crimes, EU says”。",
+          "12月04日 11:40 UTC，NPR World报道：“Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_1871139f1b846f942029",
+          "url": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-top-1022-rdf",
+          "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
+          "summary": "Russia's attacks on Ukrainian civilian targets could amount to war crimes, the EU's top diplomat said. Meanwhile, Russia has seen 1.6 million troops killed or injured since invading Ukraine, according to UK intelligence.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-05T12:46:00+00:00",
+          "fetched_at": "2026-12-05T17:59:00.171901+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_87be3c35af338e4c1569",
+          "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+          "canonical_url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+          "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+          "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-04T11:40:42+00:00",
+          "fetched_at": "2026-12-05T17:59:00.388903+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_bddba72f4bf6894dd140",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "category": "军事安全",
+      "score": 64.3,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 2.5,
-        "recency": 17.7,
+        "recency": 15.8,
         "credibility": 9.8,
         "impact": 13.0,
-        "velocity": 3.3
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-04T18:42:00+00:00",
-      "last_updated": "2026-12-05T03:48:08+00:00",
+      "first_seen": "2026-12-05T06:25:00+00:00",
+      "last_updated": "2026-12-05T10:04:08+00:00",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -1100,26 +714,31 @@
         "Europe"
       ],
       "keywords": [
-        "adviser",
-        "john",
-        "bolton",
-        "ex-trump",
-        "prison",
-        "trump's",
-        "national",
-        "security"
+        "waltz",
+        "mike",
+        "press",
+        "secretary",
+        "white",
+        "house",
+        "trump",
+        "appoints"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Ex-Trump adviser John Bolton jailed for mishandling classified material”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Ex",
+          "From",
+          "Signalgate",
+          "White House",
+          "Who",
           "Trump",
-          "John Bolton"
+          "Mike Waltz",
+          "US",
+          "UN"
         ],
         "latest_progress": [
-          "12月05日 03:48 UTC，BBC World报道：“Ex-Trump adviser John Bolton jailed for mishandling classified material”。",
-          "12月04日 18:42 UTC，DW Top Stories报道：“Ex-Trump adviser John Bolton receives 6-month prison sentence”。"
+          "12月05日 10:04 UTC，BBC World报道：“From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?”。",
+          "12月05日 06:25 UTC，DW Top Stories报道：“US: Trump appoints UN ambassador Mike Waltz as press secretary”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -1132,30 +751,30 @@
       },
       "articles": [
         {
-          "article_id": "art_e557d880d02160b83e73",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_campaign=rss&at_medium=RSS",
-          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-          "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+          "article_id": "art_11b334b005044f5f553e",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_campaign=rss&at_medium=RSS",
+          "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+          "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-05T03:48:08+00:00",
-          "fetched_at": "2026-12-05T09:04:24.786868+00:00",
+          "published_at": "2026-12-05T10:04:08+00:00",
+          "fetched_at": "2026-12-05T17:58:59.832599+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"
         },
         {
-          "article_id": "art_f39b05cebd2d06a12c1c",
-          "url": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-top-1022-rdf",
-          "title": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
-          "summary": "John Bolton, one of President Donald Trump's national security advisers during his first term, has been sentenced to six months in prison.",
+          "article_id": "art_40a0900873019543b505",
+          "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-top-1022-rdf",
+          "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+          "summary": "Mike Waltz, the former national security adviser, has been named as new White House spokesperson. The US president called it \"one of the most prestigious positions, anywhere in the World.\"",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-04T18:42:00+00:00",
-          "fetched_at": "2026-12-05T09:04:25.009114+00:00",
+          "published_at": "2026-12-05T06:25:00+00:00",
+          "fetched_at": "2026-12-05T17:59:00.172278+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -1164,51 +783,48 @@
       ]
     },
     {
-      "event_id": "evt_6526ecfc71e4ea496ad4",
-      "title": "Germany news: Wadephul urges Pakistan, China to help end Ukraine war",
+      "event_id": "evt_838293f554d1e8bca72c",
+      "title": "Armed men kill at least 30 in village attacks in central Nigeria",
       "category": "军事安全",
       "score": 62.0,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 21.5,
-        "credibility": 9.5,
+        "recency": 21.0,
+        "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-05T08:31:00+00:00",
-      "last_updated": "2026-12-05T08:31:00+00:00",
+      "first_seen": "2026-12-05T16:51:11+00:00",
+      "last_updated": "2026-12-05T16:51:11+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
-        "DW Top Stories"
+        "Al Jazeera"
       ],
       "regions": [
-        "Europe"
+        "Middle East"
       ],
       "keywords": [
-        "germany",
-        "wadephul",
-        "pakistan",
-        "china",
-        "help",
-        "end",
-        "ukraine",
-        "war"
+        "armed",
+        "men",
+        "kill",
+        "least",
+        "village",
+        "attacks",
+        "central",
+        "nigeria"
       ],
       "analysis": {
-        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的军事安全事件为“Germany news: Wadephul urges Pakistan, China to help end Ukraine war”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Armed men kill at least 30 in village attacks in central Nigeria”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Germany",
-          "Wadephul",
-          "Pakistan",
-          "China",
-          "Ukraine"
+          "Armed",
+          "Nigeria"
         ],
         "latest_progress": [
-          "12月05日 08:31 UTC，DW Top Stories报道：“Germany news: Wadephul urges Pakistan, China to help end Ukraine war”。"
+          "12月05日 16:51 UTC，Al Jazeera报道：“Armed men kill at least 30 in village attacks in central Nigeria”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -1221,18 +837,90 @@
       },
       "articles": [
         {
-          "article_id": "art_cee84a47ece2403734bd",
-          "url": "https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-top-1022-rdf",
-          "title": "Germany news: Wadephul urges Pakistan, China to help end Ukraine war",
-          "summary": "Ahead of an Asia trip, Foreign Minister Wadephul has called on Pakistan and China to help end Russia's war on Ukraine. Ralph Siegel, who co-wrote the song that gave Germany its first Eurovision win, has died. Follow DW.",
-          "source": "DW Top Stories",
+          "article_id": "art_8e33af754395540a9632",
+          "url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+          "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+          "summary": "Thousands reportedly flee their homes as renewed violence in Plateau State raises security concerns ahead of elections.",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-05T08:31:00+00:00",
-          "fetched_at": "2026-12-05T09:04:25.008412+00:00",
+          "published_at": "2026-12-05T16:51:11+00:00",
+          "fetched_at": "2026-12-05T17:59:00.573350+00:00",
           "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c1efcdff341869cc7ea5",
+      "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+      "category": "军事安全",
+      "score": 60.7,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.7,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-05T15:20:01+00:00",
+      "last_updated": "2026-12-05T15:20:01+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "iran",
+        "araghchi",
+        "war",
+        "goals",
+        "failed",
+        "urges",
+        "negotiated",
+        "solution"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Iran’s Araghchi says US war goals have failed, urges negotiated solution”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Iran",
+          "Araghchi",
+          "US"
+        ],
+        "latest_progress": [
+          "12月05日 15:20 UTC，Al Jazeera报道：“Iran’s Araghchi says US war goals have failed, urges negotiated solution”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_27d27282cdd80a69b25b",
+          "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+          "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+          "summary": "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-05T15:20:01+00:00",
+          "fetched_at": "2026-12-05T17:59:00.573631+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
         }
       ]
