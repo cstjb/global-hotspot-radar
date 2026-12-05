@@ -1,327 +1,43 @@
 {
-  "generated_at": "2026-12-04T17:57:47.424818+00:00",
+  "generated_at": "2026-12-05T00:58:32.406832+00:00",
   "event_count": 10,
   "run": {
     "status": "partial",
-    "articles_fetched": 141,
-    "articles_unique": 141,
+    "articles_fetched": 93,
+    "articles_unique": 93,
     "errors": [
       {
         "source": "GDELT: (conflict OR election OR economy OR technolog",
         "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
+      },
+      {
+        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
       }
     ]
   },
   "events": [
     {
-      "event_id": "evt_6dccf744e87810214f8e",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "category": "科技AI",
-      "score": 93.4,
-      "score_breakdown": {
-        "coverage": 22.0,
-        "source_diversity": 18.0,
-        "region_diversity": 10.0,
-        "recency": 20.4,
-        "credibility": 8.2,
-        "impact": 9.8,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-03T17:17:29+00:00",
-      "last_updated": "2026-12-04T16:09:39+00:00",
-      "source_count": 12,
-      "article_count": 14,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "breitbart.com",
-        "citizensvoice.com",
-        "dailypress.com",
-        "deccanchronicle.com",
-        "ecr.co.za",
-        "oann.com",
-        "telecom.economictimes.indiatimes.com",
-        "thehindubusinessline.com",
-        "wmur.com",
-        "wwaytv3.com"
-      ],
-      "regions": [
-        "Europe",
-        "India",
-        "Middle East",
-        "South Africa",
-        "United States"
-      ],
-      "keywords": [
-        "huang",
-        "jensen",
-        "nvidia",
-        "senate",
-        "ceo",
-        "chip",
-        "china",
-        "hearing"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、breitbart.com、citizensvoice.com等来源的14篇报道，当前关注的科技AI事件为“Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
-        "participants": [
-          "Trump",
-          "Jensen Huang",
-          "Nvidia",
-          "CEO",
-          "Congress Trump",
-          "Senate",
-          "China Jensen Huang Faces",
-          "Senate Grilling Over Chinese"
-        ],
-        "latest_progress": [
-          "12月04日 16:09 UTC，BBC World报道：“Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress”。",
-          "12月04日 15:44 UTC，Al Jazeera报道：“Trump defends Jensen Huang after Senate grilling”。",
-          "12月04日 06:30 UTC，ecr.co.za报道：“Nvidia chief pummelled in Senate questioning over affairs , China”。"
-        ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
-        "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_31584dcc015cb7d9d4d6",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_campaign=rss&at_medium=RSS",
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-04T16:09:39+00:00",
-          "fetched_at": "2026-12-04T17:57:45.091893+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
-        },
-        {
-          "article_id": "art_342b3a1fca16b2e2f199",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
-          "title": "Trump defends Jensen Huang after Senate grilling",
-          "summary": "US President Donald Trump praised Nvidia CEO Jensen Huang, calling him the \"Babe Ruth\" of the chip industry.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-04T15:44:36+00:00",
-          "fetched_at": "2026-12-04T17:57:45.891318+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_cc5a61690007ba7c4651",
-          "url": "https://www.ecr.co.za/news/news/nvidia-chief-pummelled-in-senate-questioning-over-affa/",
-          "canonical_url": "https://www.ecr.co.za/news/news/nvidia-chief-pummelled-in-senate-questioning-over-affa",
-          "title": "Nvidia chief pummelled in Senate questioning over affairs , China",
-          "summary": "",
-          "source": "ecr.co.za",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T06:30:00+00:00",
-          "fetched_at": "2026-12-04T17:57:44.809766+00:00",
-          "language": "English",
-          "region": "South Africa",
-          "source_weight": 0.75,
-          "image_url": "https://turntable.kagiso.io/images/Nvidia_President_and_CEO_Jensen_Huang_is_sworn.width-400.jpg"
-        },
-        {
-          "article_id": "art_bb56625db659c277f778",
-          "url": "https://telecom.economictimes.indiatimes.com/news/devices/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/136437966",
-          "canonical_url": "https://telecom.economictimes.indiatimes.com/news/devices/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/136437966",
-          "title": "Jensen Huang Faces Senate Grilling Over Chinese Affairs and Chip Smuggling , ETTelecom",
-          "summary": "",
-          "source": "telecom.economictimes.indiatimes.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T06:30:00+00:00",
-          "fetched_at": "2026-12-04T17:57:44.811465+00:00",
-          "language": "English",
-          "region": "India",
-          "source_weight": 0.75,
-          "image_url": "https://etimg.etb2bimg.com/thumb/msid-136437966,imgsize-60680,width-1200,height=627,overlay-ettelecom,resizemode-75/devices/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing.jpg"
-        },
-        {
-          "article_id": "art_39a5d7d1cd842c81f7f7",
-          "url": "https://www.wmur.com/article/jensen-huang-testimony-fact-check/74605452",
-          "canonical_url": "https://www.wmur.com/article/jensen-huang-testimony-fact-check/74605452",
-          "title": "Jensen Huang testimony : Comparing his comments now and then",
-          "summary": "",
-          "source": "wmur.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T03:30:00+00:00",
-          "fetched_at": "2026-12-04T17:57:44.812694+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://kubrick.htvapps.com/htv-prod/images/0ea15d5b-0250-4502-9444-78706b25a6a5.jpg?crop=1.00xw%3A0.846xh%3B0%2C0.0577xh"
-        },
-        {
-          "article_id": "art_e838130a127179c4ebd8",
-          "url": "https://www.wwaytv3.com/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing/",
-          "canonical_url": "https://www.wwaytv3.com/jensen-huang-faces-bruising-questions-over-affairs-chip-smuggling-at-contentious-senate-hearing",
-          "title": "Jensen Huang faces bruising questions over affairs , chip smuggling at contentious Senate hearing",
-          "summary": "",
-          "source": "wwaytv3.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T02:30:00+00:00",
-          "fetched_at": "2026-12-04T17:57:44.811634+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://wpcdn.us-east-1.vip.tn-cloud.net/www.wwaytv3.com/content/uploads/2026/12/s/o/mgn-1280x720-61203p00-gvkjm.jpg"
-        },
-        {
-          "article_id": "art_a3f4a02efbbf240c676c",
-          "url": "https://www.deccanchronicle.com/world/americas/us-senator-questions-nvidia-ceo-over-alice-huangs-china-links-2010652",
-          "canonical_url": "https://www.deccanchronicle.com/world/americas/us-senator-questions-nvidia-ceo-over-alice-huangs-china-links-2010652",
-          "title": "US Senator Questions Nvidia CEO Over Alice Huang China Links",
-          "summary": "",
-          "source": "deccanchronicle.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T02:30:00+00:00",
-          "fetched_at": "2026-12-04T17:57:44.812530+00:00",
-          "language": "English",
-          "region": "India",
-          "source_weight": 0.75,
-          "image_url": "https://www.deccanchronicle.com/h-upload/2026/12/04/2122001-aa-8728274.jpg"
-        },
-        {
-          "article_id": "art_069f60a8a7a90e4dc6b3",
-          "url": "https://www.breitbart.com/politics/2026/12/03/trump-defends-nvidia-ceo-jensen-huang-as-babe-ruth-of-chip-industry-calls-out-warren-blumenthal-warnock/",
-          "canonical_url": "https://www.breitbart.com/politics/2026/12/03/trump-defends-nvidia-ceo-jensen-huang-as-babe-ruth-of-chip-industry-calls-out-warren-blumenthal-warnock",
-          "title": "Trump Defends Nvidia CEO Jensen Huang as Babe Ruth of Chip Industry",
-          "summary": "",
-          "source": "breitbart.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T02:30:00+00:00",
-          "fetched_at": "2026-12-04T17:57:44.812614+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://media.breitbart.com/media/2026/12/GettyImages2297774940-640x335.jpg"
-        },
-        {
-          "article_id": "art_22b88e240e4772a6f2bb",
-          "url": "https://www.dailypress.com/2026/12/03/ai-embattled-nvidia-ceo-jensen-huang-senate/",
-          "canonical_url": "https://www.dailypress.com/2026/12/03/ai-embattled-nvidia-ceo-jensen-huang-senate",
-          "title": "Tech industry analysts and experts left unimpressed by Nvidia CEO Jensen Huang testimony to Senate committee – Daily Press",
-          "summary": "",
-          "source": "dailypress.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T02:30:00+00:00",
-          "fetched_at": "2026-12-04T17:57:44.813421+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://www.dailypress.com/wp-content/uploads/2026/12/AP26337550027511_24e313.jpg"
-        },
-        {
-          "article_id": "art_e354f3030dfb1790c122",
-          "url": "https://www.thehindubusinessline.com/news/world/nvidia-ceo-jensen-huang-says-alice-huang-affair-ended-by-early-2026-trump-called-twice-after-exit/article71775637.ece",
-          "canonical_url": "https://www.thehindubusinessline.com/news/world/nvidia-ceo-jensen-huang-says-alice-huang-affair-ended-by-early-2026-trump-called-twice-after-exit/article71775637.ece",
-          "title": "Nvidia Jensen Huang acknowledges personal mistakes , defends US export compliance",
-          "summary": "",
-          "source": "thehindubusinessline.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T01:30:00+00:00",
-          "fetched_at": "2026-12-04T17:57:44.812447+00:00",
-          "language": "English",
-          "region": "India",
-          "source_weight": 0.75,
-          "image_url": "https://bl-i.thgim.com/public/incoming/1f2395/article71775650.ece/alternates/LANDSCAPE_1200/2026-12-03T182255Z_344140358_RC2I0PAEQ3N1_RTRMADP_3_NVIDIA-CEO-CONGRESS.JPG"
-        },
-        {
-          "article_id": "art_0e4671814ec6c5318acf",
-          "url": "https://www.citizensvoice.com/2026/12/03/ai-embattled-nvidia-ceo-jensen-huang-senate/",
-          "canonical_url": "https://www.citizensvoice.com/2026/12/03/ai-embattled-nvidia-ceo-jensen-huang-senate",
-          "title": "Tech industry analysts and experts left unimpressed by Nvidia CEO Jensen Huang testimony to Senate committee – Wilkes - Barre Citizen Voice",
-          "summary": "",
-          "source": "citizensvoice.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-04T01:30:00+00:00",
-          "fetched_at": "2026-12-04T17:57:44.813165+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://www.citizensvoice.com/wp-content/uploads/2026/12/AP26337550027511_24e313.jpg"
-        },
-        {
-          "article_id": "art_bf28c1b0b3ea733b5ecf",
-          "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_campaign=rss&at_medium=RSS",
-          "title": "What we learned from Jensen Huang's tense Senate hearing",
-          "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-03T22:57:43+00:00",
-          "fetched_at": "2026-12-04T17:57:45.095738+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88b4/live/7d6232d0-ef6c-11f1-99a1-253766e7ad8b.jpg"
-        },
-        {
-          "article_id": "art_0df86c44ebe3d5e4baf2",
-          "url": "https://www.oann.com/newsroom/nvidias-jensen-huang-acknowledges-likely-chip-smuggling-to-china-in-senate-testimony/",
-          "canonical_url": "https://www.oann.com/newsroom/nvidias-jensen-huang-acknowledges-likely-chip-smuggling-to-china-in-senate-testimony",
-          "title": "Nvidia Jensen Huang acknowledges likely chip smuggling to China in Senate testimony",
-          "summary": "",
-          "source": "oann.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-03T21:30:00+00:00",
-          "fetched_at": "2026-12-04T17:57:44.810450+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://www.oann.com/wp-content/uploads/2026/12/GettyImages-2307458723.webp"
-        },
-        {
-          "article_id": "art_b050999715219a45d2b1",
-          "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_campaign=rss&at_medium=RSS",
-          "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-          "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-03T17:17:29+00:00",
-          "fetched_at": "2026-12-04T17:57:45.095595+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_3c5ed50d5337704e4a8f",
-      "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
+      "event_id": "evt_598c2051e3a25db9f321",
+      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
       "category": "国际政治",
-      "score": 79.7,
+      "score": 82.9,
       "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
+        "coverage": 16.1,
+        "source_diversity": 14.4,
         "region_diversity": 7.5,
-        "recency": 21.8,
-        "credibility": 9.7,
+        "recency": 19.1,
+        "credibility": 9.8,
         "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-04T17:14:47+00:00",
-      "last_updated": "2026-12-04T17:45:22+00:00",
-      "source_count": 3,
-      "article_count": 3,
+      "first_seen": "2026-12-04T17:38:00+00:00",
+      "last_updated": "2026-12-04T21:31:42+00:00",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
         "Al Jazeera",
+        "BBC World",
         "DW Top Stories",
         "NPR World"
       ],
@@ -332,29 +48,30 @@
       ],
       "keywords": [
         "havana",
-        "free",
         "leaflets",
-        "elections",
         "cuban",
-        "jet",
-        "drops",
-        "cuba"
+        "free",
+        "planes",
+        "cuba",
+        "plane",
+        "freedom"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories、NPR World等来源的3篇报道，当前关注的国际政治事件为“Jet drops leaflets over Havana that call for free elections in Cuba”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的4篇报道，当前关注的国际政治事件为“Cuba condemns plane dropping leaflets for 'violation' of its airspace”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Planes",
+          "Mystery",
           "Havana",
-          "Cuban",
+          "What",
           "Cuba",
-          "Plane",
-          "Havana Jet"
+          "Planes",
+          "Cuban",
+          "Plane"
         ],
         "latest_progress": [
-          "12月04日 17:45 UTC，NPR World报道：“Planes drop leaflets over Havana calling for free Cuban elections”。",
-          "12月04日 17:38 UTC，DW Top Stories报道：“Cuba: Plane drops 'independence' leaflets over Havana”。",
-          "12月04日 17:14 UTC，Al Jazeera报道：“Jet drops leaflets over Havana that call for free elections in Cuba”。"
+          "12月04日 21:31 UTC，Al Jazeera报道：“Mystery planes over Havana: What happened and why is Cuba concerned?”。",
+          "12月04日 20:54 UTC，BBC World报道：“Cuba condemns plane dropping leaflets for 'violation' of its airspace”。",
+          "12月04日 17:45 UTC，NPR World报道：“Planes drop leaflets over Havana calling for free Cuban elections”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -367,6 +84,36 @@
       },
       "articles": [
         {
+          "article_id": "art_413b92520440f097ba02",
+          "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
+          "title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
+          "summary": "Witnesses describe small planes over Havana distributing demands for liberties as Cuban leadership condemns the action.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-04T21:31:42+00:00",
+          "fetched_at": "2026-12-05T00:58:31.496496+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_85aa2ab8795f6b1e60aa",
+          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_campaign=rss&at_medium=RSS",
+          "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+          "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-04T20:54:46+00:00",
+          "fetched_at": "2026-12-05T00:58:30.847717+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg"
+        },
+        {
           "article_id": "art_b5403c22ce1a209892ae",
           "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
           "canonical_url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
@@ -375,7 +122,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-04T17:45:22+00:00",
-          "fetched_at": "2026-12-04T17:57:45.704170+00:00",
+          "fetched_at": "2026-12-05T00:58:31.367337+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -390,49 +137,35 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-04T17:38:00+00:00",
-          "fetched_at": "2026-12-04T17:57:45.467915+00:00",
+          "fetched_at": "2026-12-05T00:58:31.173454+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_5ba87b5880c20848a8db",
-          "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
-          "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
-          "summary": "President Miguel Diaz-Canal decried the incident as 'escalating aggression against Cuba'.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-04T17:14:47+00:00",
-          "fetched_at": "2026-12-04T17:57:45.890171+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
           "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_96c8ae30117023ff768a",
-      "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
+      "event_id": "evt_78a02c1205dae483ce26",
+      "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
       "category": "军事安全",
-      "score": 72.5,
+      "score": 82.6,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
+        "coverage": 17.9,
+        "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 21.6,
+        "recency": 21.1,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-04T12:38:40+00:00",
-      "last_updated": "2026-12-04T17:30:00+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-04T12:17:00+00:00",
+      "last_updated": "2026-12-04T23:59:00+00:00",
+      "source_count": 3,
+      "article_count": 5,
       "sources": [
         "Al Jazeera",
+        "BBC World",
         "DW Top Stories"
       ],
       "regions": [
@@ -440,28 +173,30 @@
         "Middle East"
       ],
       "keywords": [
-        "hezbollah",
-        "lebanese",
-        "protests",
-        "iran-backed",
-        "grenade",
-        "attack",
-        "injures",
-        "soldiers"
+        "nuclear",
+        "russian",
+        "research",
+        "killed",
+        "sarov",
+        "facility",
+        "explosion",
+        "five"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Grenade attack injures Lebanese soldiers amid Hezbollah protests”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的5篇报道，当前关注的军事安全事件为“What is Sarov, and why is it central to Russia’s nuclear weapons programme?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Protests",
-          "Lebanon",
-          "Hezbollah",
-          "Grenade",
-          "Lebanese"
+          "Russia",
+          "What",
+          "Sarov",
+          "Five",
+          "Russian",
+          "Explosion"
         ],
         "latest_progress": [
-          "12月04日 17:30 UTC，DW Top Stories报道：“Protests, clashes in Lebanon as Hezbollah calls 'day of rage'”。",
-          "12月04日 12:38 UTC，Al Jazeera报道：“Grenade attack injures Lebanese soldiers amid Hezbollah protests”。"
+          "12月04日 23:59 UTC，DW Top Stories报道：“Russia: What really happened at the nuclear research center blast?”。",
+          "12月04日 18:47 UTC，Al Jazeera报道：“What is Sarov, and why is it central to Russia’s nuclear weapons programme?”。",
+          "12月04日 18:19 UTC，BBC World报道：“Five killed in explosion at Russian nuclear centre, officials say”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -474,96 +209,35 @@
       },
       "articles": [
         {
-          "article_id": "art_ec03107e6311955f51e1",
-          "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-top-1022-rdf",
-          "title": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
-          "summary": "Iran-backed Hezbollah is upset after explosives were seized and members arrested. Protesters gathered outside mosques across the country, while police and demonstrators clashed in the south of Beirut, a Hezbollah hub.",
+          "article_id": "art_b5117ad92d390c12f8de",
+          "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-top-1022-rdf",
+          "title": "Russia: What really happened at the nuclear research center blast?",
+          "summary": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-04T17:30:00+00:00",
-          "fetched_at": "2026-12-04T17:57:45.468062+00:00",
+          "published_at": "2026-12-04T23:59:00+00:00",
+          "fetched_at": "2026-12-05T00:58:31.172840+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
         },
         {
-          "article_id": "art_b074a8b9dc9acbc6bb2d",
-          "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
-          "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
-          "summary": "Incident is the latest in a series as confrontation grows between Iran-backed Hezbollah and Lebanese army.",
+          "article_id": "art_82971062e8883fd61389",
+          "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
+          "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+          "summary": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-04T12:38:40+00:00",
-          "fetched_at": "2026-12-04T17:57:45.892693+00:00",
+          "published_at": "2026-12-04T18:47:22+00:00",
+          "fetched_at": "2026-12-05T00:58:31.497974+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_78a02c1205dae483ce26",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "category": "军事安全",
-      "score": 71.4,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 20.0,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-04T12:17:00+00:00",
-      "last_updated": "2026-12-04T15:41:38+00:00",
-      "source_count": 2,
-      "article_count": 3,
-      "sources": [
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "russian",
-        "nuclear",
-        "research",
-        "five",
-        "killed",
-        "officials",
-        "explosion",
-        "people"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Five killed in explosion at Russian nuclear centre, officials say”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Five",
-          "Russian",
-          "What",
-          "Explosion"
-        ],
-        "latest_progress": [
-          "12月04日 15:41 UTC，BBC World报道：“Five killed in explosion at Russian nuclear centre, officials say”。",
-          "12月04日 14:19 UTC，BBC World报道：“What we know about deadly accident at Russian nuclear centre”。",
-          "12月04日 12:17 UTC，DW Top Stories报道：“Explosion at Russian nuclear research center kills 5 employees”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
+        },
         {
           "article_id": "art_d0195ff37fa811060843",
           "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
@@ -572,8 +246,8 @@
           "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-04T15:41:38+00:00",
-          "fetched_at": "2026-12-04T17:57:45.091688+00:00",
+          "published_at": "2026-12-04T18:19:52+00:00",
+          "fetched_at": "2026-12-05T00:58:30.846946+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -588,7 +262,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-04T14:19:25+00:00",
-          "fetched_at": "2026-12-04T17:57:45.095437+00:00",
+          "fetched_at": "2026-12-05T00:58:30.849445+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -603,7 +277,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-04T12:17:00+00:00",
-          "fetched_at": "2026-12-04T17:57:45.469328+00:00",
+          "fetched_at": "2026-12-05T00:58:31.174153+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -612,56 +286,377 @@
       ]
     },
     {
-      "event_id": "evt_2ca6bacddb47cabbc598",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "category": "国际政治",
-      "score": 70.7,
+      "event_id": "evt_7e3548bb630a3bcd8077",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "category": "军事安全",
+      "score": 77.3,
       "score_breakdown": {
         "coverage": 13.9,
-        "source_diversity": 7.2,
+        "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 21.6,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 2.0
+        "recency": 19.8,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-03T18:48:17+00:00",
-      "last_updated": "2026-12-04T17:30:48+00:00",
-      "source_count": 2,
+      "first_seen": "2026-12-04T18:42:00+00:00",
+      "last_updated": "2026-12-04T22:26:29+00:00",
+      "source_count": 3,
       "article_count": 3,
       "sources": [
         "Al Jazeera",
-        "BBC World"
+        "BBC World",
+        "DW Top Stories"
       ],
       "regions": [
         "Europe",
         "Middle East"
       ],
       "keywords": [
-        "call",
-        "fake",
-        "russia",
-        "france",
-        "ambassadors",
-        "burnham-macron",
-        "between",
-        "french"
+        "adviser",
+        "john",
+        "bolton",
+        "prison",
+        "sentenced",
+        "six",
+        "months",
+        "ex-trump"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的3篇报道，当前关注的国际政治事件为“Russia's claims of Burnham-Macron call 'a new low', say UK and France”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Ex-Trump adviser John Bolton jailed for mishandling classified material”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Russia",
-          "Burnham",
-          "Macron",
-          "UK",
-          "France",
-          "Why"
+          "Ex",
+          "Trump",
+          "John Bolton"
         ],
         "latest_progress": [
-          "12月04日 17:30 UTC，BBC World报道：“Russia's claims of Burnham-Macron call 'a new low', say UK and France”。",
-          "12月04日 13:40 UTC，Al Jazeera报道：“UK, France ambassadors summoned by Russia after ‘fake’ call”。",
-          "12月03日 18:48 UTC，BBC World报道：“Why is Russia making a big deal over a fake Burnham-Macron call?”。"
+          "12月04日 22:26 UTC，BBC World报道：“Ex-Trump adviser John Bolton jailed for mishandling classified material”。",
+          "12月04日 21:35 UTC，Al Jazeera报道：“Ex-Trump adviser John Bolton sentenced to six months in prison”。",
+          "12月04日 18:42 UTC，DW Top Stories报道：“Ex-Trump adviser John Bolton receives 6-month prison sentence”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_e557d880d02160b83e73",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_campaign=rss&at_medium=RSS",
+          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-04T22:26:29+00:00",
+          "fetched_at": "2026-12-05T00:58:30.847218+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b0b/live/6dbf5800-f037-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "article_id": "art_3856c1f74bb3d2f5ddea",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+          "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+          "summary": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-04T21:35:44+00:00",
+          "fetched_at": "2026-12-05T00:58:31.496304+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_f39b05cebd2d06a12c1c",
+          "url": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-top-1022-rdf",
+          "title": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
+          "summary": "John Bolton, one of President Donald Trump's national security advisers during his first term, has been sentenced to six months in prison.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-04T18:42:00+00:00",
+          "fetched_at": "2026-12-05T00:58:31.173245+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_4ac092a02677de20fb79",
+      "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+      "category": "军事安全",
+      "score": 76.2,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 18.7,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-04T19:54:00+00:00",
+      "last_updated": "2026-12-04T21:00:52+00:00",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "court",
+        "execution",
+        "supreme",
+        "hasan",
+        "nidal",
+        "firing",
+        "squad",
+        "fort"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Nidal Hasan execution to proceed after US Supreme Court denies appeal”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "US",
+          "Supreme Court",
+          "Fort Hood",
+          "Nidal Hasan"
+        ],
+        "latest_progress": [
+          "12月04日 21:00 UTC，BBC World报道：“US Supreme Court will not stop Fort Hood attacker's execution”。",
+          "12月04日 20:29 UTC，Al Jazeera报道：“Nidal Hasan execution to proceed after US Supreme Court denies appeal”。",
+          "12月04日 19:54 UTC，DW Top Stories报道：“US Supreme Court refuses to halt Nidal Hasan's firing squad execution”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_d93079ce5e85c6c3dbd2",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_campaign=rss&at_medium=RSS",
+          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+          "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-04T21:00:52+00:00",
+          "fetched_at": "2026-12-05T00:58:30.848508+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92d8/live/e32709f0-eeaf-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "article_id": "art_33ae6cd684a14c435b81",
+          "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+          "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+          "summary": "Hasan is scheduled to be executed by firing squad after lawyers argued he still had the right to seek a review of case.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-04T20:29:29+00:00",
+          "fetched_at": "2026-12-05T00:58:31.497385+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_31fbf301f41260eb1cbc",
+          "url": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-top-1022-rdf",
+          "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
+          "summary": "A federal appeals court overturned a ruling pausing the execution of the ex-Army major convicted of killing 13 people at Fort Hood in 2009. Hasan appealed to the US Supreme Court for a temporary stay but did not succeed.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-04T19:54:00+00:00",
+          "fetched_at": "2026-12-05T00:58:31.173175+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_16b1c3d9f5f818fb99ab",
+      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+      "category": "社会突发",
+      "score": 73.0,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 20.3,
+        "credibility": 9.8,
+        "impact": 11.7,
+        "velocity": 1.5
+      },
+      "first_seen": "2026-12-03T16:26:47+00:00",
+      "last_updated": "2026-12-04T23:02:12+00:00",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "boat",
+        "migrants",
+        "people",
+        "dead",
+        "senegal",
+        "migrant",
+        "tunisia",
+        "attempting"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的社会突发事件为“Four children among 23 migrants found dead after boat sinks off Tunisia”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "participants": [
+          "Four",
+          "Tunisia Tunisia",
+          "At",
+          "What",
+          "Senegal"
+        ],
+        "latest_progress": [
+          "12月04日 23:02 UTC，Al Jazeera报道：“Four children among 23 migrants found dead after boat sinks off Tunisia”。",
+          "12月04日 23:02 UTC，DW Top Stories报道：“Tunisia: At least 23 people dead after migrant boat capsizes”。",
+          "12月03日 16:26 UTC，BBC World报道：“What we know about the Senegal migrant boat tragedy”。"
+        ],
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "watch_indicators": [
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_22c37e7937228af9d120",
+          "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+          "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+          "summary": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-04T23:02:12+00:00",
+          "fetched_at": "2026-12-05T00:58:31.496111+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_c792a368f43d4b6d8175",
+          "url": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-top-1022-rdf",
+          "title": "Tunisia: At least 23 people dead after migrant boat capsizes",
+          "summary": "Local authorities said the people were migrants from countries in sub-Saharan Africa who were attempting to reach Italy. Four children were among the dead.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-04T23:02:00+00:00",
+          "fetched_at": "2026-12-05T00:58:31.173009+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_3afdad2b4cc53215c2d6",
+          "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_campaign=rss&at_medium=RSS",
+          "title": "What we know about the Senegal migrant boat tragedy",
+          "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-03T16:26:47+00:00",
+          "fetched_at": "2026-12-05T00:58:30.850122+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc10/live/336f42e0-ef39-11f1-99a1-253766e7ad8b.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_250fbc155d5ccf661bbf",
+      "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+      "category": "国际政治",
+      "score": 67.7,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 18.7,
+        "credibility": 9.8,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-04T17:30:00+00:00",
+      "last_updated": "2026-12-04T21:04:24+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "hezbollah",
+        "lebanon",
+        "protests",
+        "clashes",
+        "calls",
+        "day",
+        "rage'",
+        "iran-backed"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Is Hezbollah losing its ability to get what it wants in Lebanon?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Is Hezbollah",
+          "Lebanon",
+          "Protests",
+          "Hezbollah"
+        ],
+        "latest_progress": [
+          "12月04日 21:04 UTC，Al Jazeera报道：“Is Hezbollah losing its ability to get what it wants in Lebanon?”。",
+          "12月04日 17:30 UTC，DW Top Stories报道：“Protests, clashes in Lebanon as Hezbollah calls 'day of rage'”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -674,68 +669,147 @@
       },
       "articles": [
         {
-          "article_id": "art_19e9f8e9983c8948ab63",
-          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_campaign=rss&at_medium=RSS",
-          "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-          "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-04T17:30:48+00:00",
-          "fetched_at": "2026-12-04T17:57:45.092220+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg"
-        },
-        {
-          "article_id": "art_883da66982fcf5459211",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss",
-          "title": "UK, France ambassadors summoned by Russia after ‘fake’ call",
-          "summary": "Russia summons UK and French ambassadors over an alleged plot to seize Russian territory that both countries call fake.",
+          "article_id": "art_1e7cec0603040d2c8dd8",
+          "url": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss",
+          "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+          "summary": "The government’s willingness to challenge Hezbollah is growing, but enforcing its decisions remains a test.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-04T13:40:23+00:00",
-          "fetched_at": "2026-12-04T17:57:45.892113+00:00",
+          "published_at": "2026-12-04T21:04:24+00:00",
+          "fetched_at": "2026-12-05T00:58:31.496959+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_8dc76ee04e5261c4fb7a",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_campaign=rss&at_medium=RSS",
-          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-          "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
-          "source": "BBC World",
+          "article_id": "art_ec03107e6311955f51e1",
+          "url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/protests-clashes-in-lebanon-as-hezbollah-calls-day-of-rage/a-80144708?maca=en-rss-en-top-1022-rdf",
+          "title": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'",
+          "summary": "Iran-backed Hezbollah is upset after explosives were seized and members arrested. Protesters gathered outside mosques across the country, while police and demonstrators clashed in the south of Beirut, a Hezbollah hub.",
+          "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-03T18:48:17+00:00",
-          "fetched_at": "2026-12-04T17:57:45.096053+00:00",
+          "published_at": "2026-12-04T17:30:00+00:00",
+          "fetched_at": "2026-12-05T00:58:31.173523+00:00",
           "language": "en",
           "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d280/live/f6a83770-ef44-11f1-ac9e-c777e43aa98b.png"
+          "source_weight": 0.95,
+          "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_058050afb9b7305f464c",
-      "title": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-      "category": "经济金融",
-      "score": 69.8,
+      "event_id": "evt_890e27775911135711bd",
+      "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+      "category": "国际政治",
+      "score": 67.1,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 19.9,
-        "credibility": 10.0,
-        "impact": 11.7,
+        "recency": 18.1,
+        "credibility": 9.8,
+        "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-04T14:59:42+00:00",
-      "last_updated": "2026-12-04T15:30:01+00:00",
+      "first_seen": "2026-12-04T20:03:00+00:00",
+      "last_updated": "2026-12-04T20:19:52+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "lagarde",
+        "christine",
+        "head",
+        "ecb",
+        "wef",
+        "economic",
+        "forum",
+        "elected"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Outgoing ECB President Lagarde picked to head World Economic Forum”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Outgoing",
+          "ECB",
+          "President Lagarde",
+          "World Economic Forum Christine",
+          "Lagarde",
+          "WEF",
+          "Davos"
+        ],
+        "latest_progress": [
+          "12月04日 20:19 UTC，Al Jazeera报道：“Outgoing ECB President Lagarde picked to head World Economic Forum”。",
+          "12月04日 20:03 UTC，DW Top Stories报道：“Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_acaa1c8fd8daf132e8bf",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
+          "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+          "summary": "Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-04T20:19:52+00:00",
+          "fetched_at": "2026-12-05T00:58:31.497551+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_53d2137d638e44cda885",
+          "url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/christine-lagarde-elected-to-head-wef-in-davos-as-ecb-stint-wraps-up/a-80146521?maca=en-rss-en-top-1022-rdf",
+          "title": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+          "summary": "The World Economic Forum has announced Christine Lagarde as its choice to head the group, if her current employer, the ECB, agrees. The lawyer-turned-politician has often ranked among the world's most powerful women.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-04T20:03:00+00:00",
+          "fetched_at": "2026-12-05T00:58:31.173093+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_b59e5c6ccfec1579fce4",
+      "title": "As the number of billionaires rises, how are they spending their wealth?",
+      "category": "经济金融",
+      "score": 65.1,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 18.7,
+        "credibility": 10.0,
+        "impact": 11.7,
+        "velocity": 1.6
+      },
+      "first_seen": "2026-12-04T01:51:56+00:00",
+      "last_updated": "2026-12-04T21:00:56+00:00",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -747,27 +821,25 @@
         "Middle East"
       ],
       "keywords": [
-        "jobs",
-        "november",
-        "rate",
-        "expected",
-        "economy",
-        "job",
-        "market",
-        "surprise"
+        "billionaires",
+        "number",
+        "wealth",
+        "hits",
+        "record",
+        "high",
+        "banking",
+        "giant"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的经济金融事件为“US job market shrinks unexpectedly as economy loses 6,000 jobs in November”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的经济金融事件为“As the number of billionaires rises, how are they spending their wealth?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
         "participants": [
-          "US",
-          "November Surprise",
-          "November",
-          "Fed"
+          "As",
+          "Number"
         ],
         "latest_progress": [
-          "12月04日 15:30 UTC，Al Jazeera报道：“US job market shrinks unexpectedly as economy loses 6,000 jobs in November”。",
-          "12月04日 14:59 UTC，BBC World报道：“Surprise 6,000 fall in US jobs in November ahead of Fed rate decision”。"
+          "12月04日 21:00 UTC，Al Jazeera报道：“As the number of billionaires rises, how are they spending their wealth?”。",
+          "12月04日 01:51 UTC，BBC World报道：“Number of billionaires hits record high, banking giant says”。"
         ],
         "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
         "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
@@ -780,34 +852,34 @@
       },
       "articles": [
         {
-          "article_id": "art_f04a6dcea72faf15c7b7",
-          "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss",
-          "title": "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
-          "summary": "Unemployment rate holds at 4 percent, but job market struggles with slower than expected growth.",
+          "article_id": "art_96d5b56ab91c8efb6787",
+          "url": "https://www.aljazeera.com/news/2026/12/4/as-the-number-of-billionaires-rises-how-are-they-spending-their-wealth?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/4/as-the-number-of-billionaires-rises-how-are-they-spending-their-wealth?traffic_source=rss",
+          "title": "As the number of billionaires rises, how are they spending their wealth?",
+          "summary": "A survey of billionaires finds growing interest in stocks and less appetite for art",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-04T15:30:01+00:00",
-          "fetched_at": "2026-12-04T17:57:45.891624+00:00",
+          "published_at": "2026-12-04T21:00:56+00:00",
+          "fetched_at": "2026-12-05T00:58:31.497131+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_c2bb20cfdcfee0e32cd1",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_campaign=rss&at_medium=RSS",
-          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-          "summary": "Economists had expected the economy to add 90,000 in the month.",
+          "article_id": "art_09fb35027fc6871dd75f",
+          "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_campaign=rss&at_medium=RSS",
+          "title": "Number of billionaires hits record high, banking giant says",
+          "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-04T14:59:42+00:00",
-          "fetched_at": "2026-12-04T17:57:45.092985+00:00",
+          "published_at": "2026-12-04T01:51:56+00:00",
+          "fetched_at": "2026-12-05T00:58:30.847987+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f82/live/18b24860-efcc-11f1-99b6-a35a62fa4264.jpg"
         }
       ]
     },
@@ -815,12 +887,12 @@
       "event_id": "evt_d064ce331b209955c226",
       "title": "How deadly riots in Indonesia's Papua region unfolded",
       "category": "军事安全",
-      "score": 68.7,
+      "score": 63.6,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 2.5,
-        "recency": 20.3,
+        "recency": 15.1,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
@@ -877,7 +949,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-04T16:00:32+00:00",
-          "fetched_at": "2026-12-04T17:57:45.095155+00:00",
+          "fetched_at": "2026-12-05T00:58:30.849274+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -892,7 +964,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-04T11:11:00+00:00",
-          "fetched_at": "2026-12-04T17:57:45.469447+00:00",
+          "fetched_at": "2026-12-05T00:58:31.174220+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -901,256 +973,111 @@
       ]
     },
     {
-      "event_id": "evt_0eae76d2b7de71994d83",
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "category": "军事安全",
-      "score": 65.4,
+      "event_id": "evt_2ca6bacddb47cabbc598",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "category": "国际政治",
+      "score": 63.2,
       "score_breakdown": {
-        "coverage": 11.0,
+        "coverage": 13.9,
         "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 17.5,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 1.7
-      },
-      "first_seen": "2026-12-03T19:10:57+00:00",
-      "last_updated": "2026-12-04T12:27:00+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "BBC World"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "killed",
-        "saudi",
-        "syrian",
-        "naval",
-        "syria",
-        "houthis",
-        "they",
-        "bodies"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的军事安全事件为“Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Bodies",
-          "Syrian",
-          "Saudi Arabia",
-          "Damascus Naval",
-          "Saudi",
-          "Syria",
-          "Houthis"
-        ],
-        "latest_progress": [
-          "12月04日 12:27 UTC，Al Jazeera报道：“Bodies of Syrian officers killed in Saudi Arabia return to Damascus”。",
-          "12月03日 19:10 UTC，BBC World报道：“Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_e18e43d5d4d0a8dc41dc",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return?traffic_source=rss",
-          "title": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
-          "summary": "The bodies of four Syrian military officers, including the commander of the naval forces, have returned to Syria.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-04T12:27:00+00:00",
-          "fetched_at": "2026-12-04T17:57:45.892868+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_f8eba47cd56996cb8f8a",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_campaign=rss&at_medium=RSS",
-          "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-          "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-03T19:10:57+00:00",
-          "fetched_at": "2026-12-04T17:57:45.094282+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd73/live/433764a0-ef4d-11f1-8981-7532b4bad465.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_fa11acb443b6c5988ca1",
-      "title": "Tech giants sound alarm over AI threat to encryption: What you need to know",
-      "category": "科技AI",
-      "score": 62.5,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 18.2,
-        "credibility": 10.0,
-        "impact": 9.8,
-        "velocity": 1.3
-      },
-      "first_seen": "2026-12-03T14:55:41+00:00",
-      "last_updated": "2026-12-04T13:23:17+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "BBC World"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "tech",
-        "companies",
-        "security",
-        "threat",
-        "encryption",
-        "issue",
-        "urgent",
-        "call"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的科技AI事件为“Tech giants sound alarm over AI threat to encryption: What you need to know”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
-        "participants": [
-          "Tech",
-          "AI",
-          "What"
-        ],
-        "latest_progress": [
-          "12月04日 13:23 UTC，Al Jazeera报道：“Tech giants sound alarm over AI threat to encryption: What you need to know”。",
-          "12月03日 14:55 UTC，BBC World报道：“Tech companies issue urgent call for advanced security over AI threat”。"
-        ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
-        "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_be87a935db5d6a30ee15",
-          "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know?traffic_source=rss",
-          "title": "Tech giants sound alarm over AI threat to encryption: What you need to know",
-          "summary": "Tech companies warn organisations to adopt 'post-quantum cryptography' to protect against cyber threats.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-04T13:23:17+00:00",
-          "fetched_at": "2026-12-04T17:57:45.892408+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_82c8b61dade32f3b863d",
-          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_campaign=rss&at_medium=RSS",
-          "title": "Tech companies issue urgent call for advanced security over AI threat",
-          "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-03T14:55:41+00:00",
-          "fetched_at": "2026-12-04T17:57:45.094873+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_59f09d6963fe8f6f4094",
-      "title": "NSA releases unprecedented alert about cyber security",
-      "category": "军事安全",
-      "score": 61.9,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.9,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
+        "recency": 16.9,
+        "credibility": 9.8,
+        "impact": 11.0,
+        "velocity": 1.9
       },
-      "first_seen": "2026-12-04T16:44:09+00:00",
-      "last_updated": "2026-12-04T16:44:09+00:00",
-      "source_count": 1,
-      "article_count": 1,
+      "first_seen": "2026-12-03T18:48:17+00:00",
+      "last_updated": "2026-12-04T18:34:47+00:00",
+      "source_count": 2,
+      "article_count": 3,
       "sources": [
-        "Al Jazeera"
+        "BBC World",
+        "DW Top Stories"
       ],
       "regions": [
-        "Middle East"
+        "Europe"
       ],
       "keywords": [
-        "nsa",
-        "releases",
-        "unprecedented",
-        "alert",
-        "about",
-        "cyber",
-        "security",
-        "issued"
+        "call",
+        "france",
+        "transcript",
+        "between",
+        "fake",
+        "burnham-macron",
+        "dismissed",
+        "prime"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“NSA releases unprecedented alert about cyber security”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "what_happened": "据BBC World、DW Top Stories等来源的3篇报道，当前关注的国际政治事件为“Russia's claims of Burnham-Macron call 'a new low', say UK and France”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "NSA"
+          "Russia",
+          "Burnham",
+          "Macron",
+          "UK",
+          "France Ukraine",
+          "France",
+          "Why"
         ],
         "latest_progress": [
-          "12月04日 16:44 UTC，Al Jazeera报道：“NSA releases unprecedented alert about cyber security”。"
+          "12月04日 18:34 UTC，BBC World报道：“Russia's claims of Burnham-Macron call 'a new low', say UK and France”。",
+          "12月04日 18:02 UTC，DW Top Stories报道：“Ukraine: UK, France dismiss call transcript as 'nonsense'”。",
+          "12月03日 18:48 UTC，BBC World报道：“Why is Russia making a big deal over a fake Burnham-Macron call?”。"
         ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_df1f0f0a0313ed42b365",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
-          "title": "NSA releases unprecedented alert about cyber security",
-          "summary": "The US NSA has issued a rare warning to national security-linked companies to upgrade their encryption systems NOW.",
-          "source": "Al Jazeera",
+          "article_id": "art_19e9f8e9983c8948ab63",
+          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_campaign=rss&at_medium=RSS",
+          "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+          "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+          "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-04T16:44:09+00:00",
-          "fetched_at": "2026-12-04T17:57:45.890499+00:00",
+          "published_at": "2026-12-04T18:34:47+00:00",
+          "fetched_at": "2026-12-05T00:58:30.847421+00:00",
           "language": "en",
-          "region": "Middle East",
+          "region": "Europe",
           "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg"
+        },
+        {
+          "article_id": "art_3fa34aaabbd5b14217fa",
+          "url": "https://www.dw.com/en/ukraine-uk-france-dismiss-call-transcript-as-nonsense/live-80140321?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/ukraine-uk-france-dismiss-call-transcript-as-nonsense/live-80140321?maca=en-rss-en-top-1022-rdf",
+          "title": "Ukraine: UK, France dismiss call transcript as 'nonsense'",
+          "summary": "As Ukraine's allies meet in Paris, Britain and France have dismissed an apparent transcript of an alleged call between Prime Minister Andy Burnham and President Emmanuel Macron as a Russian \"smoke screen.\"",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-04T18:02:00+00:00",
+          "fetched_at": "2026-12-05T00:58:31.173382+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
           "image_url": null
+        },
+        {
+          "article_id": "art_8dc76ee04e5261c4fb7a",
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_campaign=rss&at_medium=RSS",
+          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+          "summary": "The UK and France dismissed it as fake, but the Kremlin reacts angrily to a transcript, purporting to be a conversation between UK Prime Minister Andy Burnham and French President Emmanuel Macron.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-03T18:48:17+00:00",
+          "fetched_at": "2026-12-05T00:58:30.849883+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d280/live/f6a83770-ef44-11f1-ac9e-c777e43aa98b.png"
         }
       ]
     }
