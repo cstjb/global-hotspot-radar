@@ -1,310 +1,148 @@
 {
-  "generated_at": "2026-12-09T05:43:41.225027+00:00",
+  "generated_at": "2026-12-09T20:57:31.768349+00:00",
   "event_count": 10,
   "run": {
-    "status": "success",
-    "articles_fetched": 187,
-    "articles_unique": 185,
-    "errors": []
+    "status": "partial",
+    "articles_fetched": 92,
+    "articles_unique": 92,
+    "errors": [
+      {
+        "source": "GDELT: (conflict OR election OR economy OR technolog",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
+      },
+      {
+        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
+      }
+    ]
   },
   "events": [
     {
-      "event_id": "evt_62e378c240537b30701e",
-      "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
-      "category": "科技AI",
-      "score": 75.4,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 7.5,
-        "recency": 19.7,
-        "credibility": 9.2,
-        "impact": 9.8,
-        "velocity": 4.6
-      },
-      "first_seen": "2026-12-08T17:15:00+00:00",
-      "last_updated": "2026-12-09T03:01:04+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "cretalive.gr"
-      ],
-      "regions": [
-        "Europe",
-        "Greece",
-        "Middle East"
-      ],
-      "keywords": [
-        "microsoft",
-        "warns",
-        "executive",
-        "sos",
-        "borrowed",
-        "time",
-        "safety",
-        "president"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、cretalive.gr等来源的3篇报道，当前关注的科技AI事件为“AI is ‘slipping beyond our control’, top Microsoft executive warns”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
-        "participants": [
-          "AI",
-          "Microsoft",
-          "SOS"
-        ],
-        "latest_progress": [
-          "12月09日 03:01 UTC，Al Jazeera报道：“AI is ‘slipping beyond our control’, top Microsoft executive warns”。",
-          "12月08日 17:47 UTC，BBC World报道：“World on borrowed time with AI safety, Microsoft warns”。",
-          "12月08日 17:15 UTC，cretalive.gr报道：“SOS από τον πρόεδρο της Microsoft : « Η AI ξεφεύγει από τον έλεγχό μας »”。"
-        ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
-        "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_4747969faf3b68613fb6",
-          "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
-          "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
-          "summary": "Microsoft's second-ranking executive calls for ‘bolder approach’ to AI regulation, ‘comprehensive’ federal legislation.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-09T03:01:04+00:00",
-          "fetched_at": "2026-12-09T05:43:39.415491+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_a283a8730840e3338b14",
-          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_campaign=rss&at_medium=RSS",
-          "title": "World on borrowed time with AI safety, Microsoft warns",
-          "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-08T17:47:05+00:00",
-          "fetched_at": "2026-12-09T05:43:38.672340+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg"
-        },
-        {
-          "article_id": "art_af5dcdbd15710e716a1b",
-          "url": "https://www.cretalive.gr/kosmos/sos-apo-ton-proedro-tis-microsoft-i-ai-xefeygei-apo-ton-elegho-mas",
-          "canonical_url": "https://www.cretalive.gr/kosmos/sos-apo-ton-proedro-tis-microsoft-i-ai-xefeygei-apo-ton-elegho-mas",
-          "title": "SOS από τον πρόεδρο της Microsoft : « Η AI ξεφεύγει από τον έλεγχό μας »",
-          "summary": "",
-          "source": "cretalive.gr",
-          "source_type": "gdelt",
-          "published_at": "2026-12-08T17:15:00+00:00",
-          "fetched_at": "2026-12-09T05:43:38.442089+00:00",
-          "language": "Greek",
-          "region": "Greece",
-          "source_weight": 0.75,
-          "image_url": "https://www.cretalive.gr/sites/default/files/2026-12/brad-smith-microsoft.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_4d214b78a4b135952475",
-      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-      "category": "军事安全",
-      "score": 74.7,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 20.8,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-09T00:00:00+00:00",
-      "last_updated": "2026-12-09T04:21:00+00:00",
-      "source_count": 2,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "tower",
-        "riyadh",
-        "saudi",
-        "kingdom",
-        "houthis",
-        "iran",
-        "sanctions",
-        "attack"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Houthis",
-          "Saudi Arabia",
-          "Kingdom Tower",
-          "Houthi",
-          "Riyadh",
-          "Iran",
-          "US"
-        ],
-        "latest_progress": [
-          "12月09日 04:21 UTC，DW Top Stories报道：“Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported”。",
-          "12月09日 02:02 UTC，Al Jazeera报道：“Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13”。",
-          "12月09日 00:00 UTC，Al Jazeera报道：“Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_f1a0b59d732a2451e526",
-          "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-top-1022-rdf",
-          "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
-          "summary": "The Kingdom Tower has become the latest target in a series of Houthi attacks on key Saudi Arabian infrastructure.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-09T04:21:00+00:00",
-          "fetched_at": "2026-12-09T05:43:38.738316+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_a15b334486ce3d844cda",
-          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-          "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-          "summary": "The Houthis warned people to evacuate Kingdom Tower, calling it a 'legitimate target' ahead of Riyadh strike.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-09T02:02:32+00:00",
-          "fetched_at": "2026-12-09T05:43:39.415963+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_953e469b41eaefa013cc",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
-          "title": "Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower",
-          "summary": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-09T00:00:00+00:00",
-          "fetched_at": "2026-12-09T05:43:39.417638+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_488a0775d44f3af9ff41",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "category": "军事安全",
-      "score": 72.2,
+      "event_id": "evt_614f3d84f72ed3555bbe",
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "category": "国际政治",
+      "score": 83.2,
       "score_breakdown": {
         "coverage": 17.9,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 12.9,
-        "credibility": 9.6,
-        "impact": 13.0,
-        "velocity": 3.0
+        "source_diversity": 14.4,
+        "region_diversity": 7.5,
+        "recency": 20.1,
+        "credibility": 9.7,
+        "impact": 11.0,
+        "velocity": 2.5
       },
-      "first_seen": "2026-12-07T15:38:13+00:00",
-      "last_updated": "2026-12-08T16:56:50+00:00",
-      "source_count": 3,
+      "first_seen": "2026-12-08T12:29:28+00:00",
+      "last_updated": "2026-12-09T18:48:59+00:00",
+      "source_count": 4,
       "article_count": 5,
       "sources": [
+        "Al Jazeera",
         "BBC World",
         "DW Top Stories",
         "NPR World"
       ],
       "regions": [
         "Europe",
+        "Middle East",
         "North America"
       ],
       "keywords": [
-        "first",
-        "state",
-        "germany's",
         "far-right",
-        "ulrich",
-        "siegmund",
         "afd",
-        "since"
+        "state",
+        "saxony-anhalt",
+        "german",
+        "first",
+        "since",
+        "germany's"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的5篇报道，当前关注的军事安全事件为“Far right takes power in German state for first time since World War Two”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的5篇报道，当前关注的国际政治事件为“Germany's Merz heavily criticised as far-right AfD takes charge in eastern state”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
+          "Why",
+          "Germany",
+          "Saxony",
+          "Anhalt",
+          "Merz",
           "Far",
           "German",
-          "World War Two",
-          "Nazi",
-          "Germany",
-          "WWII",
-          "Who",
-          "Ulrich Siegmund"
+          "Nazi"
         ],
         "latest_progress": [
-          "12月08日 16:56 UTC，BBC World报道：“Far right takes power in German state for first time since World War Two”。",
-          "12月08日 12:29 UTC，NPR World报道：“A far-right party will lead a German state for the first time since the Nazi era”。",
-          "12月08日 12:07 UTC，DW Top Stories报道：“Germany's AfD becomes first far-right party to lead a state since WWII”。"
+          "12月09日 18:48 UTC，Al Jazeera报道：“Why has the far-right won power in Germany?”。",
+          "12月09日 16:42 UTC，DW Top Stories报道：“AfD government in Saxony-Anhalt: How far-right is it?”。",
+          "12月09日 15:45 UTC，BBC World报道：“Germany's Merz heavily criticised as far-right AfD takes charge in eastern state”。"
         ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_67898bb2132651d6716e",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_campaign=rss&at_medium=RSS",
-          "title": "Far right takes power in German state for first time since World War Two",
-          "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+          "article_id": "art_2316b25dbdf78f916110",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
+          "title": "Why has the far-right won power in Germany?",
+          "summary": "AfD to govern eastern state after voters reject centrist parties.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-09T18:48:59+00:00",
+          "fetched_at": "2026-12-09T20:57:31.000162+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_d1371d05440a6950adef",
+          "url": "https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-top-1022-rdf",
+          "title": "AfD government in Saxony-Anhalt: How far-right is it?",
+          "summary": "The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new state ministers have neo-Nazi backgrounds or stand accused of having had ties to far-right extremist groups in the past.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-09T16:42:00+00:00",
+          "fetched_at": "2026-12-09T20:57:30.527510+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_13b4ca916f828c0447f7",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_campaign=rss&at_medium=RSS",
+          "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+          "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-08T16:56:50+00:00",
-          "fetched_at": "2026-12-09T05:43:38.672522+00:00",
+          "published_at": "2026-12-09T15:45:58+00:00",
+          "fetched_at": "2026-12-09T20:57:29.822573+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0aef/live/f6c7b3b0-f3e1-11f1-a5f1-83ee899864b6.jpg"
+        },
+        {
+          "article_id": "art_8144dbe900d78d6d7c54",
+          "url": "https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/far-right-afd-threatens-to-cut-funding-for-modern-thinking-culture/a-78071511?maca=en-rss-en-top-1022-rdf",
+          "title": "Far-right AfD threatens to cut funding for 'modern-thinking' culture",
+          "summary": "The AfD has become the first far-right party to lead a German state since WWII. Their cultural program targets, among others, Bauhaus, Holocaust remembrance culture and diversity in theater.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-09T09:22:00+00:00",
+          "fetched_at": "2026-12-09T20:57:30.528133+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
         },
         {
           "article_id": "art_c2c51929d682c45f4b5b",
@@ -315,52 +153,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-08T12:29:28+00:00",
-          "fetched_at": "2026-12-09T05:43:39.007791+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_78eb2de50a875ebf78cc",
-          "url": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-top-1022-rdf",
-          "title": "Germany's AfD becomes first far-right party to lead a state since WWII",
-          "summary": "In the second round of voting, Ulrich Siegmund became Germany's first far-right state premier since the Nazis were defeated in 1945. Follow DW.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-08T12:07:00+00:00",
-          "fetched_at": "2026-12-09T05:43:38.739988+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_48a17177a3b5aa630b03",
-          "url": "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-top-1022-rdf",
-          "title": "Who is Ulrich Siegmund, Germany's first AfD premier?",
-          "summary": "From salesman to state premier: Ulrich Siegmund has become the first Alternative for Germany (AfD) politician to gain real political power. In Saxony-Anhalt, he will now set out to change the course of the state.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-08T11:35:00+00:00",
-          "fetched_at": "2026-12-09T05:43:38.740112+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_841bd590aba86bbec094",
-          "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-          "canonical_url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-          "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-07T15:38:13+00:00",
-          "fetched_at": "2026-12-09T05:43:39.008236+00:00",
+          "fetched_at": "2026-12-09T20:57:30.815985+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -369,142 +162,142 @@
       ]
     },
     {
-      "event_id": "evt_d92c72e63128138a535b",
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-      "category": "科技AI",
-      "score": 64.1,
+      "event_id": "evt_8d56eb41e8273abc7718",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "category": "国际政治",
+      "score": 67.6,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 16.1,
-        "credibility": 10.0,
-        "impact": 9.8,
+        "region_diversity": 2.5,
+        "recency": 21.1,
+        "credibility": 9.8,
+        "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-08T18:58:15+00:00",
-      "last_updated": "2026-12-08T22:18:21+00:00",
+      "first_seen": "2026-12-09T18:53:01+00:00",
+      "last_updated": "2026-12-09T19:54:00+00:00",
       "source_count": 2,
       "article_count": 2,
       "sources": [
-        "Al Jazeera",
-        "BBC World"
+        "BBC World",
+        "DW Top Stories"
       ],
       "regions": [
-        "Europe",
-        "Middle East"
+        "Europe"
       ],
       "keywords": [
-        "nvidia",
-        "megaspeed",
-        "china",
-        "chips",
-        "divert",
-        "executive",
-        "linked",
-        "charged"
+        "deal",
+        "eisenkot",
+        "vote",
+        "ultra-orthodox",
+        "party",
+        "israel's",
+        "expands",
+        "coalition"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的科技AI事件为“Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
+        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Who",
-          "CEO",
-          "Nvidia",
-          "AI",
-          "China",
-          "Executive",
-          "Megaspeed"
+          "Israel",
+          "Eisenkot",
+          "Orthodox"
         ],
         "latest_progress": [
-          "12月08日 22:18 UTC，Al Jazeera报道：“Who’s the CEO allegedly working to divert Nvidia AI chips to China?”。",
-          "12月08日 18:58 UTC，BBC World报道：“Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China”。"
+          "12月09日 19:54 UTC，DW Top Stories报道：“Israel: Eisenkot strikes deal with ultra-Orthodox party”。",
+          "12月09日 18:53 UTC，BBC World报道：“Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party”。"
         ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_3ab55a5a20ca48f4d276",
-          "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
-          "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
-          "summary": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China.",
-          "source": "Al Jazeera",
+          "article_id": "art_b53cfa16905c0204ac5f",
+          "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-top-1022-rdf",
+          "title": "Israel: Eisenkot strikes deal with ultra-Orthodox party",
+          "summary": "Gadi Eisenkot's chances of forming a minority government received a boost on Wednesday when he reached a deal with United Torah Judaism. But reported compromises on military service exemptions could upset supporters.",
+          "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-08T22:18:21+00:00",
-          "fetched_at": "2026-12-09T05:43:39.418530+00:00",
+          "published_at": "2026-12-09T19:54:00+00:00",
+          "fetched_at": "2026-12-09T20:57:30.527234+00:00",
           "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
+          "region": "Europe",
+          "source_weight": 0.95,
           "image_url": null
         },
         {
-          "article_id": "art_d8b8ade0c9a317641bc1",
-          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_campaign=rss&at_medium=RSS",
-          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+          "article_id": "art_4874f0a6f01f56161042",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_campaign=rss&at_medium=RSS",
+          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-08T18:58:15+00:00",
-          "fetched_at": "2026-12-09T05:43:38.672679+00:00",
+          "published_at": "2026-12-09T18:53:01+00:00",
+          "fetched_at": "2026-12-09T20:57:29.822192+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_b42a4a7225445eb3835f",
-      "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
+      "event_id": "evt_1a8baf7bc624dbea701a",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
       "category": "军事安全",
-      "score": 62.2,
+      "score": 65.2,
       "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.1,
-        "credibility": 10.0,
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 14.3,
+        "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-09T04:45:03+00:00",
-      "last_updated": "2026-12-09T04:45:03+00:00",
-      "source_count": 1,
-      "article_count": 1,
+      "first_seen": "2026-12-09T08:40:12+00:00",
+      "last_updated": "2026-12-09T10:33:42+00:00",
+      "source_count": 2,
+      "article_count": 2,
       "sources": [
-        "Al Jazeera"
+        "BBC World",
+        "NPR World"
       ],
       "regions": [
-        "Middle East"
+        "Europe",
+        "North America"
       ],
       "keywords": [
-        "china",
-        "set",
-        "unveil",
-        "kill",
-        "switch",
-        "case",
-        "trade",
-        "war"
+        "houthi",
+        "saudi",
+        "iran-backed",
+        "rebels",
+        "strike",
+        "skyscraper",
+        "attack",
+        "injuring"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“EU set to unveil ‘kill switch’ in case of trade war with China”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、NPR World等来源的2篇报道，当前关注的军事安全事件为“Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "EU",
-          "China"
+          "Houthi",
+          "Riyadh",
+          "Saudi",
+          "Iran"
         ],
         "latest_progress": [
-          "12月09日 04:45 UTC，Al Jazeera报道：“EU set to unveil ‘kill switch’ in case of trade war with China”。"
+          "12月09日 10:33 UTC，BBC World报道：“Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say”。",
+          "12月09日 08:40 UTC，NPR World报道：“Iran-backed Houthi rebels strike skyscraper in Saudi capital”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -517,38 +310,53 @@
       },
       "articles": [
         {
-          "article_id": "art_aa8615c29ee2695c3c5a",
-          "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
-          "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
-          "summary": "Brussels readies faster import bans and supply chain rules to cut reliance on China.",
-          "source": "Al Jazeera",
+          "article_id": "art_2c5090405db27c7aff97",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_campaign=rss&at_medium=RSS",
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+          "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-09T04:45:03+00:00",
-          "fetched_at": "2026-12-09T05:43:39.415131+00:00",
+          "published_at": "2026-12-09T10:33:42+00:00",
+          "fetched_at": "2026-12-09T20:57:29.822791+00:00",
           "language": "en",
-          "region": "Middle East",
+          "region": "Europe",
           "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "article_id": "art_c99120f9bee1ea8f0e55",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+          "canonical_url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+          "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+          "summary": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-09T08:40:12+00:00",
+          "fetched_at": "2026-12-09T20:57:30.815408+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
           "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_c1e4765db1c749999639",
-      "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
-      "category": "能源资源",
-      "score": 62.0,
+      "event_id": "evt_4eb5dec0e97813571168",
+      "title": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
+      "category": "国际政治",
+      "score": 63.9,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 18.9,
+        "recency": 20.8,
         "credibility": 10.0,
         "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-09T01:54:20+00:00",
-      "last_updated": "2026-12-09T02:02:52+00:00",
+      "first_seen": "2026-12-09T18:52:51+00:00",
+      "last_updated": "2026-12-09T19:33:19+00:00",
       "source_count": 1,
       "article_count": 2,
       "sources": [
@@ -558,27 +366,116 @@
         "Middle East"
       ],
       "keywords": [
-        "economic",
-        "treasury",
-        "iran",
-        "bessent",
-        "collapse",
-        "acceleration",
-        "phase",
-        "secretary"
+        "trump",
+        "rubio",
+        "remarks",
+        "president",
+        "zelenskyy",
+        "backs",
+        "troop",
+        "ukraine"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的能源资源事件为“An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的国际政治事件为“Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Rubio",
+          "Zelenskyy",
+          "US",
+          "Trump",
+          "Ukraine",
+          "Makes"
+        ],
+        "latest_progress": [
+          "12月09日 19:33 UTC，Al Jazeera报道：“Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks”。",
+          "12月09日 18:52 UTC，Al Jazeera报道：“Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_cbb5d2b3875d5ee571e0",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
+          "title": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
+          "summary": "US Secretary of State Marco Rubio has called Ukrainian President Zelenskyy’s criticism of Trump 'ungreatful'.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-09T19:33:19+00:00",
+          "fetched_at": "2026-12-09T20:57:30.999880+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_a36ea05a733fe7e797e9",
+          "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss",
+          "title": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
+          "summary": "The top US diplomat doubles down on remarks by President Donald Trump as the country veers towards a shutdown.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-09T18:52:51+00:00",
+          "fetched_at": "2026-12-09T20:57:31.000096+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e14526ef5fa1f809d404",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "category": "能源资源",
+      "score": 62.2,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 2.5,
+        "recency": 15.7,
+        "credibility": 9.8,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-09T10:19:00+00:00",
+      "last_updated": "2026-12-09T12:49:43+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "public",
+        "flu",
+        "iran",
+        "shortages",
+        "outbreak",
+        "shutdown",
+        "gas",
+        "shuts"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的能源资源事件为“Iran in public shutdown over flu outbreak and gas shortages”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "能源与关键资源供需变化会传导至通胀、工业成本和国家安全。",
         "participants": [
-          "US",
-          "Treasury",
-          "Bessent",
           "Iran"
         ],
         "latest_progress": [
-          "12月09日 02:02 UTC，Al Jazeera报道：“An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions”。",
-          "12月09日 01:54 UTC，Al Jazeera报道：“US says Iran’s economic collapse in ‘acceleration phase’”。"
+          "12月09日 12:49 UTC，BBC World报道：“Iran in public shutdown over flu outbreak and gas shortages”。",
+          "12月09日 10:19 UTC，DW Top Stories报道：“Iran shuts down public facilities over fuel shortages, flu outbreak”。"
         ],
         "china_impact": "关注进口成本、供应稳定性、战略储备以及新能源产业链影响。",
         "market_impact": "油气、金属、电力及相关运输和化工资产可能率先反应。",
@@ -591,278 +488,30 @@
       },
       "articles": [
         {
-          "article_id": "art_c5486dd5c780a0d2c39c",
-          "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
-          "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
-          "summary": "The Treasury Department targets shipping companies, individuals and two tankers as part of Operation Economic Outcast.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-09T02:02:52+00:00",
-          "fetched_at": "2026-12-09T05:43:39.415799+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_27afbe05807393963d39",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
-          "title": "US says Iran’s economic collapse in ‘acceleration phase’",
-          "summary": "US Treasury Secretary Scott Bessent says the world can live without Iranian oil.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-09T01:54:20+00:00",
-          "fetched_at": "2026-12-09T05:43:39.416307+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_970af224ab3e6424f659",
-      "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
-      "category": "社会突发",
-      "score": 60.2,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 16.4,
-        "credibility": 10.0,
-        "impact": 11.7,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-08T21:27:41+00:00",
-      "last_updated": "2026-12-08T22:38:48+00:00",
-      "source_count": 1,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "chinese",
-        "beijing",
-        "residents",
-        "nyc",
-        "subway",
-        "killing",
-        "immigrant",
-        "beaten"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的社会突发事件为“National Guard patrols added to NYC subway after Chinese man fatally beaten”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
-        "participants": [
-          "National Guard",
-          "NYC",
-          "Chinese",
-          "Beijing"
-        ],
-        "latest_progress": [
-          "12月08日 22:38 UTC，Al Jazeera报道：“National Guard patrols added to NYC subway after Chinese man fatally beaten”。",
-          "12月08日 21:27 UTC，Al Jazeera报道：“Beijing residents react to NYC subway killing of Chinese immigrant”。"
-        ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
-        "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_387f5d32afbf6d0ba39d",
-          "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
-          "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
-          "summary": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-08T22:38:48+00:00",
-          "fetched_at": "2026-12-09T05:43:39.418229+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_6b1ad7e82a6425dbb57a",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-          "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
-          "summary": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-08T21:27:41+00:00",
-          "fetched_at": "2026-12-09T05:43:39.418676+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_32b744d7ab89f3f19d76",
-      "title": "Protests hit Canada over bill to speed major projects",
-      "category": "国际政治",
-      "score": 59.9,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 20.8,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-09T04:25:18+00:00",
-      "last_updated": "2026-12-09T04:25:18+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "protests",
-        "hit",
-        "canada",
-        "bill",
-        "speed",
-        "major",
-        "projects",
-        "prime"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“Protests hit Canada over bill to speed major projects”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Protests",
-          "Canada"
-        ],
-        "latest_progress": [
-          "12月09日 04:25 UTC，Al Jazeera报道：“Protests hit Canada over bill to speed major projects”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_ecd64c7f1dede8159ce3",
-          "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss",
-          "title": "Protests hit Canada over bill to speed major projects",
-          "summary": "Prime Minister Carney says legislation is essential to improve Canada's economic sovereignty against US tariffs.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-09T04:25:18+00:00",
-          "fetched_at": "2026-12-09T05:43:39.415322+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_ca6ad1b7b09e05256ddf",
-      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-      "category": "社会突发",
-      "score": 59.9,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 12.8,
-        "credibility": 9.8,
-        "impact": 11.7,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-08T12:10:00+00:00",
-      "last_updated": "2026-12-08T16:42:33+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "gesese",
-        "ethiopian",
-        "athlete",
-        "husband",
-        "suspect",
-        "frehiwot",
-        "dies",
-        "named"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的社会突发事件为“Ethiopian athlete Frehiwot Gesese found killed at home”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
-        "participants": [
-          "Ethiopian",
-          "Frehiwot Gesese"
-        ],
-        "latest_progress": [
-          "12月08日 16:42 UTC，BBC World报道：“Ethiopian athlete Frehiwot Gesese found killed at home”。",
-          "12月08日 12:10 UTC，DW Top Stories报道：“Ethiopian athlete, 20, dies with husband named as suspect”。"
-        ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
-        "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_b3ffe2b0524af48f3e59",
-          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_campaign=rss&at_medium=RSS",
-          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-          "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+          "article_id": "art_84c5bf8f493ec1d05b82",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_campaign=rss&at_medium=RSS",
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-08T16:42:33+00:00",
-          "fetched_at": "2026-12-09T05:43:38.673649+00:00",
+          "published_at": "2026-12-09T12:49:43+00:00",
+          "fetched_at": "2026-12-09T20:57:29.822395+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8529/live/ed973030-f3d8-11f1-a11e-7d1d67700488.jpg"
         },
         {
-          "article_id": "art_948f52b17b6bee9c935b",
-          "url": "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-top-1022-rdf",
-          "title": "Ethiopian athlete, 20, dies with husband named as suspect",
-          "summary": "Steeplechaser Frehiwot Gesese has died at the age of 20 with her husband a suspect in the case. Gesese's death comes amid increasing concern over the killing of female athletes in East Africa in recent years.",
+          "article_id": "art_604326d39bd65aa34a11",
+          "url": "https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-top-1022-rdf",
+          "title": "Iran shuts down public facilities over fuel shortages, flu outbreak",
+          "summary": "Iranians are facing an unexpected shutdown after authorities announced a public holiday to conserve energy and prevent the spread of the flu.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-08T12:10:00+00:00",
-          "fetched_at": "2026-12-09T05:43:38.739853+00:00",
+          "published_at": "2026-12-09T10:19:00+00:00",
+          "fetched_at": "2026-12-09T20:57:30.528079+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -871,47 +520,264 @@
       ]
     },
     {
-      "event_id": "evt_95a3633021734e164a00",
-      "title": "Nigeria allows states to form own police forces amid rising attacks",
-      "category": "国际政治",
-      "score": 58.9,
+      "event_id": "evt_3cae2390bade9477d30b",
+      "title": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
+      "category": "军事安全",
+      "score": 61.7,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.3,
-        "credibility": 9.5,
-        "impact": 11.0,
+        "recency": 20.7,
+        "credibility": 10.0,
+        "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-09T03:46:00+00:00",
-      "last_updated": "2026-12-09T03:46:00+00:00",
+      "first_seen": "2026-12-09T19:28:05+00:00",
+      "last_updated": "2026-12-09T19:28:05+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
-        "DW Top Stories"
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "west",
+        "bank",
+        "settlement",
+        "israel",
+        "may",
+        "strip",
+        "smotrich",
+        "powers"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Israel may strip Smotrich’s West Bank settlement powers; what’s next?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Israel",
+          "Smotrich",
+          "West Bank"
+        ],
+        "latest_progress": [
+          "12月09日 19:28 UTC，Al Jazeera报道：“Israel may strip Smotrich’s West Bank settlement powers; what’s next?”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_beb97b33399923c43cfb",
+          "url": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
+          "title": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
+          "summary": "If Smotrich's 'settlement administration' is abolished, authority of the occupied West Bank goes to Defence Ministry.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-09T19:28:05+00:00",
+          "fetched_at": "2026-12-09T20:57:30.999956+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d552bbb87db28e410b1a",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "category": "军事安全",
+      "score": 61.7,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.6,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-09T19:25:51+00:00",
+      "last_updated": "2026-12-09T19:25:51+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "BBC World"
       ],
       "regions": [
         "Europe"
       ],
       "keywords": [
-        "police",
-        "forces",
-        "nigeria",
-        "allows",
-        "states",
-        "form",
-        "own",
-        "rising"
+        "zelensky",
+        "rubio",
+        "calls",
+        "ukraine's",
+        "ungrateful'",
+        "questioning",
+        "trump's",
+        "support"
       ],
       "analysis": {
-        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的国际政治事件为“Nigeria allows states to form own police forces amid rising attacks”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据BBC World等来源的1篇报道，当前关注的军事安全事件为“Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Nigeria"
+          "Rubio",
+          "Ukraine",
+          "Zelensky",
+          "Trump"
         ],
         "latest_progress": [
-          "12月09日 03:46 UTC，DW Top Stories报道：“Nigeria allows states to form own police forces amid rising attacks”。"
+          "12月09日 19:25 UTC，BBC World报道：“Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_29c1a96868b240c21c4c",
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_campaign=rss&at_medium=RSS",
+          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+          "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-09T19:25:51+00:00",
+          "fetched_at": "2026-12-09T20:57:29.822308+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_b60db5e94432748eac83",
+      "title": "Nipah virus outbreak kills five people in southern India",
+      "category": "社会突发",
+      "score": 60.7,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.0,
+        "credibility": 10.0,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-09T19:48:54+00:00",
+      "last_updated": "2026-12-09T19:48:54+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "outbreak",
+        "people",
+        "nipah",
+        "virus",
+        "kills",
+        "five",
+        "southern",
+        "india"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的社会突发事件为“Nipah virus outbreak kills five people in southern India”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "participants": [
+          "Nipah",
+          "India"
+        ],
+        "latest_progress": [
+          "12月09日 19:48 UTC，Al Jazeera报道：“Nipah virus outbreak kills five people in southern India”。"
+        ],
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "watch_indicators": [
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_be044984b40918986894",
+          "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+          "title": "Nipah virus outbreak kills five people in southern India",
+          "summary": "Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-09T19:48:54+00:00",
+          "fetched_at": "2026-12-09T20:57:30.999715+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_3cf6788e526adf2aecc0",
+      "title": "US House passes stopgap funding bill as government shutdown looms",
+      "category": "国际政治",
+      "score": 60.3,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.2,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-09T20:02:41+00:00",
+      "last_updated": "2026-12-09T20:02:41+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "funding",
+        "house",
+        "passes",
+        "stopgap",
+        "bill",
+        "government",
+        "shutdown",
+        "looms"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“US House passes stopgap funding bill as government shutdown looms”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "US",
+          "House"
+        ],
+        "latest_progress": [
+          "12月09日 20:02 UTC，Al Jazeera报道：“US House passes stopgap funding bill as government shutdown looms”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -924,18 +790,91 @@
       },
       "articles": [
         {
-          "article_id": "art_2d6b65af3bf647d33c74",
-          "url": "https://www.dw.com/en/nigeria-allows-states-to-form-own-police-forces-amid-rising-attacks/a-80174449?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/nigeria-allows-states-to-form-own-police-forces-amid-rising-attacks/a-80174449?maca=en-rss-en-top-1022-rdf",
-          "title": "Nigeria allows states to form own police forces amid rising attacks",
-          "summary": "Nigerian President Bola Tinubu signed the legislation on Tuesday, saying it would bring law enforcement closer to the people. But critics fear powerful state governments could misuse these new police forces.",
-          "source": "DW Top Stories",
+          "article_id": "art_78e419db003a348544a4",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+          "title": "US House passes stopgap funding bill as government shutdown looms",
+          "summary": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-09T03:46:00+00:00",
-          "fetched_at": "2026-12-09T05:43:38.738462+00:00",
+          "published_at": "2026-12-09T20:02:41+00:00",
+          "fetched_at": "2026-12-09T20:57:30.999619+00:00",
           "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_9414109bedc858963c28",
+      "title": "Lawmakers strip US-Israel integration section from Pentagon funding package",
+      "category": "军事安全",
+      "score": 59.3,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 18.3,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-09T16:30:45+00:00",
+      "last_updated": "2026-12-09T16:30:45+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "us-israel",
+        "lawmakers",
+        "strip",
+        "integration",
+        "section",
+        "pentagon",
+        "funding",
+        "package"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Lawmakers strip US-Israel integration section from Pentagon funding package”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Lawmakers",
+          "US",
+          "Israel",
+          "Pentagon"
+        ],
+        "latest_progress": [
+          "12月09日 16:30 UTC，Al Jazeera报道：“Lawmakers strip US-Israel integration section from Pentagon funding package”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_851121738f0e9837b5c5",
+          "url": "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package?traffic_source=rss",
+          "title": "Lawmakers strip US-Israel integration section from Pentagon funding package",
+          "summary": "Advocates say new bill removes measure to integrate US-Israel military industries, in major victory.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-09T16:30:45+00:00",
+          "fetched_at": "2026-12-09T20:57:31.000971+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
         }
       ]
