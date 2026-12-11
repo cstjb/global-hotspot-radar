@@ -1,40 +1,31 @@
 {
-  "generated_at": "2026-12-10T09:36:23.821939+00:00",
+  "generated_at": "2026-12-11T03:25:31.211404+00:00",
   "event_count": 10,
   "run": {
-    "status": "partial",
-    "articles_fetched": 95,
-    "articles_unique": 95,
-    "errors": [
-      {
-        "source": "GDELT: (conflict OR election OR economy OR technolog",
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
-      },
-      {
-        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
-      }
-    ]
+    "status": "success",
+    "articles_fetched": 192,
+    "articles_unique": 190,
+    "errors": []
   },
   "events": [
     {
-      "event_id": "evt_f6ca483c9d14ec15681a",
-      "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+      "event_id": "evt_2ed14fb4b4a3ec496898",
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
       "category": "国际政治",
-      "score": 74.6,
+      "score": 85.2,
       "score_breakdown": {
-        "coverage": 13.9,
+        "coverage": 22.0,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 19.0,
-        "credibility": 9.8,
+        "recency": 21.4,
+        "credibility": 9.9,
         "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-10T04:04:00+00:00",
-      "last_updated": "2026-12-10T06:07:39+00:00",
+      "first_seen": "2026-12-10T20:21:38+00:00",
+      "last_updated": "2026-12-11T02:45:56+00:00",
       "source_count": 3,
-      "article_count": 3,
+      "article_count": 11,
       "sources": [
         "Al Jazeera",
         "BBC World",
@@ -45,26 +36,32 @@
         "Middle East"
       ],
       "keywords": [
-        "president",
-        "drone",
-        "attack",
-        "killed",
-        "colombia",
-        "terrorist",
-        "woman",
-        "targeted"
+        "eisenkot",
+        "gadi",
+        "prime",
+        "minister",
+        "israel",
+        "netanyahu",
+        "israel's",
+        "former"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的国际政治事件为“Colombian president says his helicopter was targeted in fatal drone attack”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的11篇报道，当前关注的国际政治事件为“Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Colombian",
-          "Colombia"
+          "Netanyahu",
+          "So",
+          "Palestinians",
+          "Israel",
+          "PM",
+          "Eisenkot",
+          "Gadi Eisenkot",
+          "Israel Gadi Eisenkot"
         ],
         "latest_progress": [
-          "12月10日 06:07 UTC，BBC World报道：“Colombian president says his helicopter was targeted in fatal drone attack”。",
-          "12月10日 04:08 UTC，Al Jazeera报道：“Colombia’s president says drone missed him but killed a woman”。",
-          "12月10日 04:04 UTC，DW Top Stories报道：“Colombia president says he was targeted by drone strike”。"
+          "12月11日 02:45 UTC，Al Jazeera报道：“Netanyahu is out. So what’s next for Palestinians?”。",
+          "12月11日 01:19 UTC，Al Jazeera报道：“Israel’s new PM Eisenkot holds first cabinet meeting”。",
+          "12月11日 00:38 UTC，Al Jazeera报道：“World reacts as Gadi Eisenkot prepares to lead Israel”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -77,101 +74,227 @@
       },
       "articles": [
         {
-          "article_id": "art_908ba50f5437218e67d6",
-          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_campaign=rss&at_medium=RSS",
-          "title": "Colombian president says his helicopter was targeted in fatal drone attack",
-          "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-10T06:07:39+00:00",
-          "fetched_at": "2026-12-10T09:36:22.106203+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg"
-        },
-        {
-          "article_id": "art_71752b7feb5df8800016",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
-          "title": "Colombia’s president says drone missed him but killed a woman",
-          "summary": "Colombia’s president says a ‘terrorist’ drone attack missed his helicopter, but killed one woman.",
+          "article_id": "art_bbf4745a671afcd73db2",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
+          "title": "Netanyahu is out. So what’s next for Palestinians?",
+          "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-10T04:08:43+00:00",
-          "fetched_at": "2026-12-10T09:36:22.691231+00:00",
+          "published_at": "2026-12-11T02:45:56+00:00",
+          "fetched_at": "2026-12-11T03:25:29.329390+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_37f70dbb50c60a282c46",
-          "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-top-1022-rdf",
-          "title": "Colombia president says he was targeted by drone strike",
-          "summary": "Colombian President Abelardo De La Espriella called the incident in Pasto a \"terrorist attack,\" with US Secretary of State Marco Rubio expressing his concern. One person was killed and another injured.",
+          "article_id": "art_92b8dc7202ffb8da640d",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
+          "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
+          "summary": "Prime Minister Gadi Eisenkot opened Israel’s 38th government’s first cabinet meeting, pledging service to all Israelis.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-11T01:19:48+00:00",
+          "fetched_at": "2026-12-11T03:25:29.330381+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_db76a091119e63dbfbe0",
+          "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss",
+          "title": "World reacts as Gadi Eisenkot prepares to lead Israel",
+          "summary": "Global leaders welcome new prime minister following Israel's international isolation under Netanyahu.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-11T00:38:41+00:00",
+          "fetched_at": "2026-12-11T03:25:29.330544+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_810822b4cae6f45f7079",
+          "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_campaign=rss&at_medium=RSS",
+          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+          "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-11T00:12:22+00:00",
+          "fetched_at": "2026-12-11T03:25:27.473674+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "article_id": "art_f54c26acd62216238be7",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_campaign=rss&at_medium=RSS",
+          "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+          "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-11T00:11:25+00:00",
+          "fetched_at": "2026-12-11T03:25:27.473464+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/82058aa0-f4e7-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "article_id": "art_8022de603537707a89fa",
+          "url": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-top-1022-rdf",
+          "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+          "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-10T04:04:00+00:00",
-          "fetched_at": "2026-12-10T09:36:22.349627+00:00",
+          "published_at": "2026-12-10T23:28:00+00:00",
+          "fetched_at": "2026-12-11T03:25:29.027893+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_e9b8f194541c0a4b48e4",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+          "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+          "summary": "Yashar party leader Gadi Eisenkot, 66, was officially sworn in as Israel’s 15th prime minister on Thursday.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-10T21:44:43+00:00",
+          "fetched_at": "2026-12-11T03:25:29.331804+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_b74425eedc3e21b17cfb",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+          "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+          "summary": "Opposition leader and former military chief Gadi Eisenkot has become the new prime minister of Israel.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-10T21:08:34+00:00",
+          "fetched_at": "2026-12-11T03:25:29.332243+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_b9838d216718b7803015",
+          "url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-top-1022-rdf",
+          "title": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
+          "summary": "Gadi Eisenkot has been sworn in as Israel's new prime minister. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-10T21:01:00+00:00",
+          "fetched_at": "2026-12-11T03:25:29.028036+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_8122492913a6036d07e7",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+          "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+          "summary": "Gadi Eisenkot, the former IDF chief is Israel’s new prime minister.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-10T20:22:42+00:00",
+          "fetched_at": "2026-12-11T03:25:29.332542+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_6c3464d47a749ef4e96d",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+          "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+          "summary": "Israeli Knesset votes 58-50 to install the ex-military chief's new government, in rebuke of Netanyahu's tenure.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-10T20:21:38+00:00",
+          "fetched_at": "2026-12-11T03:25:29.332754+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_a2a2e34d2353701668b8",
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "event_id": "evt_99b0e21d594da2cb5360",
+      "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
       "category": "科技AI",
-      "score": 73.8,
+      "score": 81.2,
       "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
+        "coverage": 17.9,
+        "source_diversity": 14.4,
         "region_diversity": 5.0,
-        "recency": 19.5,
-        "credibility": 9.8,
+        "recency": 20.6,
+        "credibility": 8.5,
         "impact": 9.8,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-10T02:21:22+00:00",
-      "last_updated": "2026-12-10T06:44:00+00:00",
-      "source_count": 3,
-      "article_count": 3,
+      "first_seen": "2026-12-10T15:00:00+00:00",
+      "last_updated": "2026-12-11T01:50:51+00:00",
+      "source_count": 4,
+      "article_count": 5,
       "sources": [
         "Al Jazeera",
-        "BBC World",
-        "DW Top Stories"
+        "abc7chicago.com",
+        "abc7ny.com",
+        "newschannel5.com"
       ],
       "regions": [
-        "Europe",
-        "Middle East"
+        "Middle East",
+        "United States"
       ],
       "keywords": [
         "nvidia",
+        "ceo",
+        "huang",
         "jensen",
-        "huang's",
-        "cuts",
-        "pay",
-        "warns",
-        "salary",
-        "get"
+        "hearing",
+        "classified",
+        "lawmakers",
+        "china"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的科技AI事件为“Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、abc7chicago.com、abc7ny.com、newschannel5.com等来源的5篇报道，当前关注的科技AI事件为“Nvidia’s Huang announces new safeguards to prevent chip transfers to China”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
         "participants": [
+          "US",
           "Nvidia",
+          "CEO",
+          "Huang",
+          "China Nvidia",
+          "China",
           "Jensen Huang",
-          "China"
+          "House"
         ],
         "latest_progress": [
-          "12月10日 06:44 UTC，DW Top Stories报道：“Nvidia chief Jensen Huang's salary slashed to $1”。",
-          "12月10日 03:59 UTC，BBC World报道：“Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal”。",
-          "12月10日 02:21 UTC，Al Jazeera报道：“Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk”。"
+          "12月11日 01:50 UTC，Al Jazeera报道：“US lawmakers blast Nvidia CEO after classified hearing”。",
+          "12月11日 01:34 UTC，Al Jazeera报道：“Nvidia’s Huang announces new safeguards to prevent chip transfers to China”。",
+          "12月10日 15:00 UTC，newschannel5.com报道：“Nvidia CEO Huang back in congressional hot seat as China controversy deepens”。"
         ],
         "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
         "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
@@ -184,161 +307,402 @@
       },
       "articles": [
         {
-          "article_id": "art_da1a526fed2649f63197",
-          "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-top-1022-rdf",
-          "title": "Nvidia chief Jensen Huang's salary slashed to $1",
-          "summary": "Nvidia drastically reduced Jensen Huang's annual base salary to $1 after reinstating him as CEO. While he will also not get any bonuses until 2028, he will get to testify before US lawmakers again.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-10T06:44:00+00:00",
-          "fetched_at": "2026-12-10T09:36:22.349264+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_7d9595999f43ea9165b0",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_campaign=rss&at_medium=RSS",
-          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-          "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-10T03:59:52+00:00",
-          "fetched_at": "2026-12-10T09:36:22.105420+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "article_id": "art_0a1e2a6e0e0d4c0cd325",
-          "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
-          "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
-          "summary": "Chip giant releases latest quarterly earnings after missing deadline over 'weaknesses' in internal controls.",
+          "article_id": "art_e1aa3a4b01f29f007344",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss",
+          "title": "US lawmakers blast Nvidia CEO after classified hearing",
+          "summary": "US lawmakers react after grilling Nvidia CEO Jensen Huang in a nearly three-hour, closed-door hearing.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-10T02:21:22+00:00",
-          "fetched_at": "2026-12-10T09:36:22.691856+00:00",
+          "published_at": "2026-12-11T01:50:51+00:00",
+          "fetched_at": "2026-12-11T03:25:29.329905+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
+        },
+        {
+          "article_id": "art_3a53bb41806ab74903b0",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
+          "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+          "summary": "Jensen Huang's third appearance before US Congress receives cool reaction from lawmakers.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-11T01:34:40+00:00",
+          "fetched_at": "2026-12-11T03:25:29.330225+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_569961291215349a0553",
+          "url": "https://www.newschannel5.com/politics/congress/nvidia-ceo-huang-back-in-congressional-hot-seat-as-china-controversy-deepens",
+          "canonical_url": "https://www.newschannel5.com/politics/congress/nvidia-ceo-huang-back-in-congressional-hot-seat-as-china-controversy-deepens",
+          "title": "Nvidia CEO Huang back in congressional hot seat as China controversy deepens",
+          "summary": "",
+          "source": "newschannel5.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-10T15:00:00+00:00",
+          "fetched_at": "2026-12-11T03:25:27.399206+00:00",
+          "language": "English",
+          "region": "United States",
+          "source_weight": 0.75,
+          "image_url": "https://ewscripps.brightspotcdn.com/5a/fb/4b77b2924bee98263adfa891dbf9/ap26312766429671.jpg"
+        },
+        {
+          "article_id": "art_327a385c5c930105dd56",
+          "url": "https://abc7chicago.com/story/nvidia-ceo-jensen-huang-returning-house-classified-hearing/20141337/",
+          "canonical_url": "https://abc7chicago.com/story/nvidia-ceo-jensen-huang-returning-house-classified-hearing/20141337",
+          "title": "Nvidia CEO Jensen Huang returning to House for classified hearing",
+          "summary": "",
+          "source": "abc7chicago.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-10T15:00:00+00:00",
+          "fetched_at": "2026-12-11T03:25:27.402044+00:00",
+          "language": "English",
+          "region": "United States",
+          "source_weight": 0.75,
+          "image_url": "https://cdn.abcotvs.com/dip/images/20141414_121026-cc-ap-jensen-huang-img.jpg"
+        },
+        {
+          "article_id": "art_2e14772ce77a78c7d95a",
+          "url": "https://abc7ny.com/story/nvidia-ceo-jensen-huang-returning-house-classified-hearing/20141337/",
+          "canonical_url": "https://abc7ny.com/story/nvidia-ceo-jensen-huang-returning-house-classified-hearing/20141337",
+          "title": "Nvidia CEO Jensen Huang returning to House for classified hearing",
+          "summary": "",
+          "source": "abc7ny.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-10T15:00:00+00:00",
+          "fetched_at": "2026-12-11T03:25:27.402211+00:00",
+          "language": "English",
+          "region": "United States",
+          "source_weight": 0.75,
+          "image_url": "https://cdn.abcotvs.com/dip/images/20141414_121026-cc-ap-jensen-huang-img.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_a88907249a7b349a705c",
-      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-      "category": "国际政治",
-      "score": 69.9,
+      "event_id": "evt_a3e69bc2371aa82ca2ff",
+      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+      "category": "军事安全",
+      "score": 73.3,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
+        "coverage": 13.9,
+        "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 20.6,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 5.0
+        "recency": 17.3,
+        "credibility": 9.7,
+        "impact": 13.0,
+        "velocity": 3.7
       },
-      "first_seen": "2026-12-10T05:49:20+00:00",
-      "last_updated": "2026-12-10T08:04:55+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-10T09:25:00+00:00",
+      "last_updated": "2026-12-10T21:37:53+00:00",
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
-        "Al Jazeera",
-        "BBC World"
+        "BBC World",
+        "DW Top Stories",
+        "NPR World"
       ],
       "regions": [
         "Europe",
-        "Middle East"
+        "North America"
       ],
       "keywords": [
-        "eisenkot",
-        "government",
-        "confidence",
-        "vote",
-        "minority",
-        "set",
-        "israeli",
-        "parliament"
+        "putin",
+        "ukraine",
+        "annual",
+        "conference",
+        "russia's",
+        "questions",
+        "press",
+        "russian"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的国际政治事件为“Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的3篇报道，当前关注的军事安全事件为“Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Eisenkot",
-          "Israeli",
-          "Netanyahu",
-          "PM"
+          "Steve Rosenberg",
+          "Putin",
+          "Ukraine",
+          "Russia"
         ],
         "latest_progress": [
-          "12月10日 08:04 UTC，Al Jazeera报道：“Eisenkot’s minority government set for confidence vote”。",
-          "12月10日 05:49 UTC，BBC World报道：“Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM”。"
+          "12月10日 21:37 UTC，BBC World报道：“Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses”。",
+          "12月10日 13:18 UTC，NPR World报道：“Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference”。",
+          "12月10日 09:25 UTC，DW Top Stories报道：“Russia's Putin responds to questions in annual press conference”。"
         ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
         "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_ea409ad8e63d17054856",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
-          "title": "Eisenkot’s minority government set for confidence vote",
-          "summary": "Eisenkot’s minority government set for confidence vote",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-10T08:04:55+00:00",
-          "fetched_at": "2026-12-10T09:36:22.689396+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_74b3667cd2628e098b36",
-          "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_campaign=rss&at_medium=RSS",
-          "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-          "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+          "article_id": "art_4e844d3644c2025b5bf8",
+          "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_campaign=rss&at_medium=RSS",
+          "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+          "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-10T05:49:20+00:00",
-          "fetched_at": "2026-12-10T09:36:22.105059+00:00",
+          "published_at": "2026-12-10T21:37:53+00:00",
+          "fetched_at": "2026-12-11T03:25:27.478214+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b59d/live/ba00f150-f4e8-11f1-8b27-0d794c29198a.jpg"
+        },
+        {
+          "article_id": "art_411a6f3bd658d10f9b45",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+          "canonical_url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+          "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+          "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-10T13:18:59+00:00",
+          "fetched_at": "2026-12-11T03:25:29.129233+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_b6268bf5b62b4d944a2b",
+          "url": "https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-top-1022-rdf",
+          "title": "Russia's Putin responds to questions in annual press conference",
+          "summary": "Usually an hourslong event, Russian President Vladimir Putin faces questions on a range of domestic and international issues. The annual press conference comes as the invasion of Ukraine drags on toward its fifth year.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-10T09:25:00+00:00",
+          "fetched_at": "2026-12-11T03:25:29.029726+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_04be4fb426b67ead8d50",
-      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-      "category": "国际政治",
-      "score": 64.5,
+      "event_id": "evt_2f688eb2602dca7ff23a",
+      "title": "中央经济工作会议在北京举行 习近平发表重要讲话 _ 大陆 _ 国内新闻 _ 新闻 _ 齐鲁网",
+      "category": "经济金融",
+      "score": 70.3,
       "score_breakdown": {
-        "coverage": 13.9,
+        "coverage": 16.1,
+        "source_diversity": 14.4,
+        "region_diversity": 2.5,
+        "recency": 13.1,
+        "credibility": 7.5,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-10T15:00:00+00:00",
+      "last_updated": "2026-12-10T15:00:00+00:00",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "163.com",
+        "news.dayoo.com",
+        "news.iqilu.com",
+        "stock.jrj.com.cn"
+      ],
+      "regions": [
+        "China"
+      ],
+      "keywords": [
+        "中央",
+        "央经",
+        "经济",
+        "济工",
+        "工作",
+        "作会",
+        "会议",
+        "议在"
+      ],
+      "analysis": {
+        "what_happened": "据163.com、news.dayoo.com、news.iqilu.com、stock.jrj.com.cn等来源的4篇报道，当前关注的经济金融事件为“中央经济工作会议在北京举行 习近平发表重要讲话 _ 大陆 _ 国内新闻 _ 新闻 _ 齐鲁网”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
+        "participants": [
+          "163.com",
+          "news.dayoo.com",
+          "news.iqilu.com",
+          "stock.jrj.com.cn"
+        ],
+        "latest_progress": [
+          "12月10日 15:00 UTC，stock.jrj.com.cn报道：“张奥平 ： 中央经济工作会议释放哪些关键信号 ？”。",
+          "12月10日 15:00 UTC，news.dayoo.com报道：“中央经济工作会议在北京举行 习近平发表重要讲话 _ 广州日报大洋网”。",
+          "12月10日 15:00 UTC，news.iqilu.com报道：“中央经济工作会议在北京举行 习近平发表重要讲话 _ 大陆 _ 国内新闻 _ 新闻 _ 齐鲁网”。"
+        ],
+        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
+        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
+        "watch_indicators": [
+          "央行与财政部门表态",
+          "通胀和就业数据",
+          "利率、汇率与资金流向"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_cedd101d354507b3efb2",
+          "url": "https://stock.jrj.com.cn/2026/12/10215859450155.shtml",
+          "canonical_url": "https://stock.jrj.com.cn/2026/12/10215859450155.shtml",
+          "title": "张奥平 ： 中央经济工作会议释放哪些关键信号 ？",
+          "summary": "",
+          "source": "stock.jrj.com.cn",
+          "source_type": "gdelt",
+          "published_at": "2026-12-10T15:00:00+00:00",
+          "fetched_at": "2026-12-11T03:25:22.627227+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": null
+        },
+        {
+          "article_id": "art_f5c092b2bb141f2e1db3",
+          "url": "https://news.dayoo.com/china/202612/10/139997_55032555.htm",
+          "canonical_url": "https://news.dayoo.com/china/202612/10/139997_55032555.htm",
+          "title": "中央经济工作会议在北京举行 习近平发表重要讲话 _ 广州日报大洋网",
+          "summary": "",
+          "source": "news.dayoo.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-10T15:00:00+00:00",
+          "fetched_at": "2026-12-11T03:25:22.627895+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": null
+        },
+        {
+          "article_id": "art_777c634e03a185cb0ae9",
+          "url": "https://news.iqilu.com/china/gedi/2026/1210/5970176.shtml",
+          "canonical_url": "https://news.iqilu.com/china/gedi/2026/1210/5970176.shtml",
+          "title": "中央经济工作会议在北京举行 习近平发表重要讲话 _ 大陆 _ 国内新闻 _ 新闻 _ 齐鲁网",
+          "summary": "",
+          "source": "news.iqilu.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-10T15:00:00+00:00",
+          "fetched_at": "2026-12-11T03:25:22.627989+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": null
+        },
+        {
+          "article_id": "art_80d0720e9d6af1cef3e3",
+          "url": "https://www.163.com/dy/article/LDQQLTR6055284JB.html",
+          "canonical_url": "https://www.163.com/dy/article/LDQQLTR6055284JB.html",
+          "title": "今年中央经济工作会议 ， 把AI和就业写进同一句话里",
+          "summary": "",
+          "source": "163.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-10T15:00:00+00:00",
+          "fetched_at": "2026-12-11T03:25:22.629746+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_0b297f7b91122f2e6c88",
+      "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+      "category": "军事安全",
+      "score": 61.8,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.8,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-11T02:04:58+00:00",
+      "last_updated": "2026-12-11T02:04:58+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "south",
+        "korea",
+        "agree",
+        "nuclear",
+        "talks",
+        "resume",
+        "submarine",
+        "fuel"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“US, South Korea agree to resume nuclear submarine and fuel talks”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "US",
+          "South Korea"
+        ],
+        "latest_progress": [
+          "12月11日 02:04 UTC，Al Jazeera报道：“US, South Korea agree to resume nuclear submarine and fuel talks”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_bdac4f730ef7fdbcca12",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+          "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+          "summary": "US and South Korea agree to revive stalled nuclear talks, six months after the first round of negotiations in Seoul.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-11T02:04:58+00:00",
+          "fetched_at": "2026-12-11T03:25:29.329748+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_0246bec7cae7a185b321",
+      "title": "What can Germany's far-right AfD do with its new power in east?",
+      "category": "国际政治",
+      "score": 60.3,
+      "score_breakdown": {
+        "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 2.5,
-        "recency": 15.0,
+        "recency": 13.8,
         "credibility": 9.8,
         "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-09T15:45:58+00:00",
-      "last_updated": "2026-12-10T00:26:50+00:00",
+      "first_seen": "2026-12-10T15:11:00+00:00",
+      "last_updated": "2026-12-10T16:12:12+00:00",
       "source_count": 2,
-      "article_count": 3,
+      "article_count": 2,
       "sources": [
         "BBC World",
         "DW Top Stories"
@@ -348,28 +712,26 @@
       ],
       "keywords": [
         "afd",
+        "power",
         "far-right",
-        "saxony-anhalt",
         "germany's",
-        "merz",
-        "state",
-        "accused",
-        "government"
+        "jewish",
+        "voices",
+        "sound",
+        "alarm"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的3篇报道，当前关注的国际政治事件为“Germany's Merz heavily criticised as far-right AfD takes charge in eastern state”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“What can Germany's far-right AfD do with its new power in east?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
           "What",
           "Germany",
-          "Saxony",
-          "Anhalt",
-          "Merz"
+          "Jewish",
+          "German"
         ],
         "latest_progress": [
-          "12月10日 00:26 UTC，BBC World报道：“What can Germany's far-right AfD do with its new power in east?”。",
-          "12月09日 16:42 UTC，DW Top Stories报道：“AfD government in Saxony-Anhalt: How far-right is it?”。",
-          "12月09日 15:45 UTC，BBC World报道：“Germany's Merz heavily criticised as far-right AfD takes charge in eastern state”。"
+          "12月10日 16:12 UTC，BBC World报道：“What can Germany's far-right AfD do with its new power in east?”。",
+          "12月10日 15:11 UTC，DW Top Stories报道：“Jewish voices sound alarm as far-right AfD takes power in German state”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -389,243 +751,46 @@
           "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-10T00:26:50+00:00",
-          "fetched_at": "2026-12-10T09:36:22.109958+00:00",
+          "published_at": "2026-12-10T16:12:12+00:00",
+          "fetched_at": "2026-12-11T03:25:27.478842+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/278e/live/3f9cd330-f3f7-11f1-a443-271e54337b63.jpg"
         },
         {
-          "article_id": "art_d1371d05440a6950adef",
-          "url": "https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-top-1022-rdf",
-          "title": "AfD government in Saxony-Anhalt: How far-right is it?",
-          "summary": "The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new state ministers have neo-Nazi backgrounds or stand accused of having had ties to far-right extremist groups in the past.",
+          "article_id": "art_224237ddddc2c38fc990",
+          "url": "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-german-state/a-80191629?maca=en-rss-en-top-1022-rdf",
+          "title": "Jewish voices sound alarm as far-right AfD takes power in German state",
+          "summary": "Jews in Germany have reacted to the Alternative for Germany's rise to power in Saxony-Anhalt with mounting concern, dwindling confidence and cynicism.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-09T16:42:00+00:00",
-          "fetched_at": "2026-12-10T09:36:22.350486+00:00",
+          "published_at": "2026-12-10T15:11:00+00:00",
+          "fetched_at": "2026-12-11T03:25:29.028550+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
-        },
-        {
-          "article_id": "art_13b4ca916f828c0447f7",
-          "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_campaign=rss&at_medium=RSS",
-          "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-          "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-09T15:45:58+00:00",
-          "fetched_at": "2026-12-10T09:36:22.107814+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0aef/live/f6c7b3b0-f3e1-11f1-a5f1-83ee899864b6.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_d552bbb87db28e410b1a",
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "event_id": "evt_bf16ff4a9e3f833b4942",
+      "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
       "category": "军事安全",
-      "score": 64.2,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 17.1,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 3.7
-      },
-      "first_seen": "2026-12-09T19:25:51+00:00",
-      "last_updated": "2026-12-10T03:30:00+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "rubio",
-        "calls",
-        "zelensky",
-        "ungrateful'",
-        "ukraine",
-        "war",
-        "ukraine's",
-        "questioning"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Ukraine",
-          "Rubio",
-          "Zelenskyy",
-          "US",
-          "Zelensky",
-          "Trump"
-        ],
-        "latest_progress": [
-          "12月10日 03:30 UTC，DW Top Stories报道：“Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US”。",
-          "12月09日 19:25 UTC，BBC World报道：“Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_9c8ebd4acf44aae57db8",
-          "url": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-top-1022-rdf",
-          "title": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
-          "summary": "Washington's top diplomat has told Kyiv to show more gratitude for US aid. Marco Rubio also warned that an end to Russia's war may be a long way off, even as other US negotiators point to progress in talks.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-10T03:30:00+00:00",
-          "fetched_at": "2026-12-10T09:36:22.349764+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_29c1a96868b240c21c4c",
-          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_campaign=rss&at_medium=RSS",
-          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-          "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-09T19:25:51+00:00",
-          "fetched_at": "2026-12-10T09:36:22.105907+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_3d4853529bc4c9f606c9",
-      "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-      "category": "军事安全",
-      "score": 63.7,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 18.7,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 1.5
-      },
-      "first_seen": "2026-12-09T09:31:05+00:00",
-      "last_updated": "2026-12-10T05:46:00+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "russia's",
-        "ukraine",
-        "one",
-        "deadliest",
-        "kaliningrad",
-        "tracing",
-        "victims",
-        "attacks"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Tracing the victims of one of Russia's deadliest attacks on Ukraine”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "How Russia",
-          "Ukraine",
-          "Kaliningrad Tracing",
-          "Russia"
-        ],
-        "latest_progress": [
-          "12月10日 05:46 UTC，DW Top Stories报道：“How Russia's war in Ukraine is changing life in Kaliningrad”。",
-          "12月09日 09:31 UTC，BBC World报道：“Tracing the victims of one of Russia's deadliest attacks on Ukraine”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_0b231d48c285663243dd",
-          "url": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-top-1022-rdf",
-          "title": "How Russia's war in Ukraine is changing life in Kaliningrad",
-          "summary": "Kaliningrad was long thought of as the most \"European\" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-10T05:46:00+00:00",
-          "fetched_at": "2026-12-10T09:36:22.349387+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_381c105f53041608a296",
-          "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_campaign=rss&at_medium=RSS",
-          "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-          "summary": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-09T09:31:05+00:00",
-          "fetched_at": "2026-12-10T09:36:22.109244+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc50/live/7950e570-f33f-11f1-bf02-8d4190b3cf30.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_5a4dc99be543fe27fd42",
-      "title": "Women footballers want better tournament pay, conditions: FIFPRO",
-      "category": "经济金融",
-      "score": 60.6,
+      "score": 60.1,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.9,
+        "recency": 19.1,
         "credibility": 10.0,
-        "impact": 11.7,
+        "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-10T08:22:24+00:00",
-      "last_updated": "2026-12-10T08:22:24+00:00",
+      "first_seen": "2026-12-11T00:00:00+00:00",
+      "last_updated": "2026-12-11T00:00:00+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
@@ -635,45 +800,45 @@
         "Middle East"
       ],
       "keywords": [
-        "women",
-        "footballers",
-        "want",
-        "better",
-        "tournament",
-        "pay",
-        "conditions",
-        "fifpro"
+        "war",
+        "tehran",
+        "closes",
+        "some",
+        "schools",
+        "save",
+        "energy",
+        "shortages"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的经济金融事件为“Women footballers want better tournament pay, conditions: FIFPRO”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Iran war live: Tehran closes some schools to save energy as shortages hit”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Women",
-          "FIFPRO"
+          "Iran",
+          "Tehran"
         ],
         "latest_progress": [
-          "12月10日 08:22 UTC，Al Jazeera报道：“Women footballers want better tournament pay, conditions: FIFPRO”。"
+          "12月11日 00:00 UTC，Al Jazeera报道：“Iran war live: Tehran closes some schools to save energy as shortages hit”。"
         ],
-        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
-        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
         "watch_indicators": [
-          "央行与财政部门表态",
-          "通胀和就业数据",
-          "利率、汇率与资金流向"
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_44b9a2c5265c87ae18a7",
-          "url": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss",
-          "title": "Women footballers want better tournament pay, conditions: FIFPRO",
-          "summary": "Players demand equal prize money at FIFA World Cups and greater financial compensation at regional tournaments.",
+          "article_id": "art_c3800381f7816b559251",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
+          "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+          "summary": "Tehran closes some schools and universities to save energy as shortages worsen during nine months of war with US.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-10T08:22:24+00:00",
-          "fetched_at": "2026-12-10T09:36:22.689056+00:00",
+          "published_at": "2026-12-11T00:00:00+00:00",
+          "fetched_at": "2026-12-11T03:25:29.330874+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -682,48 +847,209 @@
       ]
     },
     {
-      "event_id": "evt_a3e69bc2371aa82ca2ff",
-      "title": "Russia's Putin responds to questions in annual press conference",
-      "category": "国际政治",
-      "score": 60.4,
+      "event_id": "evt_07eaf035e5fdc3515b57",
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "category": "军事安全",
+      "score": 59.7,
       "score_breakdown": {
-        "coverage": 6.9,
+        "coverage": 11.0,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 21.8,
-        "credibility": 9.5,
-        "impact": 11.0,
+        "recency": 14.6,
+        "credibility": 10.0,
+        "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-10T09:25:00+00:00",
-      "last_updated": "2026-12-10T09:25:00+00:00",
+      "first_seen": "2026-12-10T16:46:44+00:00",
+      "last_updated": "2026-12-10T17:31:39+00:00",
       "source_count": 1,
-      "article_count": 1,
+      "article_count": 2,
       "sources": [
-        "DW Top Stories"
+        "BBC World"
       ],
       "regions": [
         "Europe"
       ],
       "keywords": [
-        "putin",
-        "questions",
-        "annual",
-        "press",
-        "conference",
-        "russia's",
-        "responds",
-        "usually"
+        "york",
+        "subway",
+        "crime",
+        "city",
+        "mayor",
+        "much",
+        "there",
+        "death"
       ],
       "analysis": {
-        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的国际政治事件为“Russia's Putin responds to questions in annual press conference”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据BBC World等来源的2篇报道，当前关注的军事安全事件为“New York City Mayor Mamdani apologised for response to subway attack, community leaders say”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Russia",
-          "Putin"
+          "New York City Mayor",
+          "Mamdani",
+          "New York City"
         ],
         "latest_progress": [
-          "12月10日 09:25 UTC，DW Top Stories报道：“Russia's Putin responds to questions in annual press conference”。"
+          "12月10日 17:31 UTC，BBC World报道：“New York City Mayor Mamdani apologised for response to subway attack, community leaders say”。",
+          "12月10日 16:46 UTC，BBC World报道：“How much crime is there on the New York City subway?”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_fac2e79da528fdd805a5",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_campaign=rss&at_medium=RSS",
+          "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+          "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-10T17:31:39+00:00",
+          "fetched_at": "2026-12-11T03:25:27.474781+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "article_id": "art_e88e14133cb74987bb79",
+          "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_campaign=rss&at_medium=RSS",
+          "title": "How much crime is there on the New York City subway?",
+          "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-10T16:46:44+00:00",
+          "fetched_at": "2026-12-11T03:25:27.478368+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb12/live/be3e51e0-f4b1-11f1-a11e-7d1d67700488.png"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_474f042567156aefaafe",
+      "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+      "category": "军事安全",
+      "score": 58.1,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 17.1,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-10T21:23:28+00:00",
+      "last_updated": "2026-12-10T21:23:28+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "ends",
+        "temporary",
+        "status",
+        "legal",
+        "lebanon",
+        "despite",
+        "ongoing",
+        "israeli"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“US ends temporary legal status for Lebanon despite ongoing Israeli invasion”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "US",
+          "Lebanon",
+          "Israeli"
+        ],
+        "latest_progress": [
+          "12月10日 21:23 UTC，Al Jazeera报道：“US ends temporary legal status for Lebanon despite ongoing Israeli invasion”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_7e5f9e775ef3062082d6",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+          "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+          "summary": "Trump administration ends Temporary Protected Status that allowed Lebanese citizens to remain in US amid war.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-10T21:23:28+00:00",
+          "fetched_at": "2026-12-11T03:25:29.332100+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1ba0d416a38ffa048fe6",
+      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+      "category": "国际政治",
+      "score": 57.9,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 18.9,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-10T23:43:05+00:00",
+      "last_updated": "2026-12-10T23:43:05+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "celebrities",
+        "don't",
+        "need",
+        "cowardly",
+        "public",
+        "figures'",
+        "china",
+        "urged"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World等来源的1篇报道，当前关注的国际政治事件为“'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "We",
+          "China",
+          "New York"
+        ],
+        "latest_progress": [
+          "12月10日 23:43 UTC，BBC World报道：“'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -736,181 +1062,19 @@
       },
       "articles": [
         {
-          "article_id": "art_b6268bf5b62b4d944a2b",
-          "url": "https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-top-1022-rdf",
-          "title": "Russia's Putin responds to questions in annual press conference",
-          "summary": "Usually an hourslong event, Russian President Vladimir Putin faces questions on a range of domestic and international issues. The annual press conference comes as the invasion of Ukraine drags on toward its fifth year.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-10T09:25:00+00:00",
-          "fetched_at": "2026-12-10T09:36:22.348862+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_82470b98ed37089362b0",
-      "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
-      "category": "社会突发",
-      "score": 59.6,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 19.8,
-        "credibility": 10.0,
-        "impact": 11.7,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-10T07:06:52+00:00",
-      "last_updated": "2026-12-10T07:06:52+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "least",
-        "paraguay",
-        "dead",
-        "powerful",
-        "storm",
-        "hits",
-        "capital",
-        "people"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的社会突发事件为“At least 12 dead as powerful storm hits Paraguay’s capital”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
-        "participants": [
-          "At",
-          "Paraguay"
-        ],
-        "latest_progress": [
-          "12月10日 07:06 UTC，Al Jazeera报道：“At least 12 dead as powerful storm hits Paraguay’s capital”。"
-        ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
-        "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_a31bd6cd6e3576467db1",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
-          "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
-          "summary": "At least 12 people were killed after violent storms tore through Asuncion, Paraguay leaving most without power.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-10T07:06:52+00:00",
-          "fetched_at": "2026-12-10T09:36:22.689714+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_1a8baf7bc624dbea701a",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "category": "军事安全",
-      "score": 59.4,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 8.4,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-09T08:40:12+00:00",
-      "last_updated": "2026-12-09T10:33:42+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "BBC World",
-        "NPR World"
-      ],
-      "regions": [
-        "Europe",
-        "North America"
-      ],
-      "keywords": [
-        "houthi",
-        "saudi",
-        "iran-backed",
-        "rebels",
-        "strike",
-        "skyscraper",
-        "attack",
-        "injuring"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、NPR World等来源的2篇报道，当前关注的军事安全事件为“Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Houthi",
-          "Riyadh",
-          "Saudi",
-          "Iran"
-        ],
-        "latest_progress": [
-          "12月09日 10:33 UTC，BBC World报道：“Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say”。",
-          "12月09日 08:40 UTC，NPR World报道：“Iran-backed Houthi rebels strike skyscraper in Saudi capital”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_2c5090405db27c7aff97",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_campaign=rss&at_medium=RSS",
-          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-          "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+          "article_id": "art_3c158a31338dc6750166",
+          "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_campaign=rss&at_medium=RSS",
+          "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+          "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-09T10:33:42+00:00",
-          "fetched_at": "2026-12-10T09:36:22.106802+00:00",
+          "published_at": "2026-12-10T23:43:05+00:00",
+          "fetched_at": "2026-12-11T03:25:27.474311+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg"
-        },
-        {
-          "article_id": "art_c99120f9bee1ea8f0e55",
-          "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-          "canonical_url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-          "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-          "summary": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-09T08:40:12+00:00",
-          "fetched_at": "2026-12-10T09:36:22.509481+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd17/live/b8a09d70-f479-11f1-a84a-317f12e8f123.jpg"
         }
       ]
     }
