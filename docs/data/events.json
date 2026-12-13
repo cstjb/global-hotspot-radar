@@ -1,36 +1,173 @@
 {
-  "generated_at": "2026-12-12T11:05:11.211915+00:00",
+  "generated_at": "2026-12-13T02:53:19.960100+00:00",
   "event_count": 10,
   "run": {
-    "status": "partial",
-    "articles_fetched": 135,
-    "articles_unique": 135,
-    "errors": [
-      {
-        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
-      }
-    ]
+    "status": "success",
+    "articles_fetched": 187,
+    "articles_unique": 175,
+    "errors": []
   },
   "events": [
+    {
+      "event_id": "evt_e4af533aa9df4f1eab62",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "category": "产业供应链",
+      "score": 79.7,
+      "score_breakdown": {
+        "coverage": 17.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 21.3,
+        "credibility": 9.8,
+        "impact": 10.4,
+        "velocity": 4.4
+      },
+      "first_seen": "2026-12-12T09:18:01+00:00",
+      "last_updated": "2026-12-13T02:09:38+00:00",
+      "source_count": 3,
+      "article_count": 5,
+      "sources": [
+        "BBC World",
+        "DW Top Stories",
+        "NPR World"
+      ],
+      "regions": [
+        "Europe",
+        "North America"
+      ],
+      "keywords": [
+        "explosives",
+        "factory",
+        "blast",
+        "serbian",
+        "injured",
+        "more",
+        "than",
+        "kills"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的5篇报道，当前关注的产业供应链事件为“'It's a catastrophe': Moment blast rips through Serbia explosives factory”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "生产、物流或贸易规则变化可能造成跨行业交付与成本冲击。",
+        "participants": [
+          "Blast",
+          "Serbia",
+          "Almost",
+          "BBC",
+          "Serbian",
+          "It",
+          "Moment",
+          "Huge"
+        ],
+        "latest_progress": [
+          "12月13日 02:09 UTC，BBC World报道：“Blast at Serbia explosives factory kills 11 and injures more than 1,700”。",
+          "12月12日 17:59 UTC，BBC World报道：“'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast”。",
+          "12月12日 12:41 UTC，DW Top Stories报道：“Blast at Serbian explosives factory kills 11, injures over 1,700”。"
+        ],
+        "china_impact": "关注出口订单、关键零部件供给、航运成本及产业链迁移。",
+        "market_impact": "制造、航运、港口和受影响行业公司的盈利预期可能变化。",
+        "watch_indicators": [
+          "港口和工厂运行率",
+          "交货周期与运价",
+          "企业订单及库存"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_add4c30c9ad5a5b26a6d",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_campaign=rss&at_medium=RSS",
+          "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-13T02:09:38+00:00",
+          "fetched_at": "2026-12-13T02:53:15.078894+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "article_id": "art_de15089178452304502c",
+          "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_campaign=rss&at_medium=RSS",
+          "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+          "summary": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-12T17:59:21+00:00",
+          "fetched_at": "2026-12-13T02:53:15.081154+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d87/live/cf54efb0-f651-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "article_id": "art_5d51612f6dc5fd3c00fc",
+          "url": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-top-1022-rdf",
+          "title": "Blast at Serbian explosives factory kills 11, injures over 1,700",
+          "summary": "An explosion at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, authorities have said. Residents were evacuated from the area as firefighters battled the resulting fires.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-12T12:41:00+00:00",
+          "fetched_at": "2026-12-13T02:53:17.451039+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_c54f330fe93cfe0929f4",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_campaign=rss&at_medium=RSS",
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "summary": "A number of people are dead and hundreds injured, local officials say.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-12T11:33:13+00:00",
+          "fetched_at": "2026-12-13T02:53:15.079052+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c57/live/a1d117d0-f61f-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "article_id": "art_2e2fea1f80d6c5d2012d",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+          "canonical_url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+          "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+          "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,700, damaged houses and forced evacuations.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-12T09:18:01+00:00",
+          "fetched_at": "2026-12-13T02:53:17.762116+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
     {
       "event_id": "evt_05a6d9a7dd12d8e41462",
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "category": "军事安全",
-      "score": 84.9,
+      "score": 76.5,
       "score_breakdown": {
-        "coverage": 19.5,
+        "coverage": 16.1,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 21.7,
+        "recency": 19.2,
         "credibility": 9.9,
         "impact": 13.0,
-        "velocity": 5.0
+        "velocity": 2.6
       },
       "first_seen": "2026-12-12T00:14:00+00:00",
-      "last_updated": "2026-12-12T10:42:58+00:00",
+      "last_updated": "2026-12-12T23:35:36+00:00",
       "source_count": 3,
-      "article_count": 6,
+      "article_count": 4,
       "sources": [
         "Al Jazeera",
         "BBC World",
@@ -45,27 +182,26 @@
         "shooting",
         "mosque",
         "muslim",
-        "targeted",
         "attack",
-        "suspect",
-        "outside"
+        "targeted",
+        "swastika",
+        "suspect"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的6篇报道，当前关注的军事安全事件为“One person killed in 'targeted attack on Muslim community' at Milwaukee mosque”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的4篇报道，当前关注的军事安全事件为“One person killed in 'targeted attack on Muslim community' at Milwaukee mosque”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "David Alston",
-          "US",
+          "Trump",
           "Milwaukee",
-          "Did",
+          "Milwaukee Muslim",
+          "Faiths",
           "Muslim",
-          "What",
           "Gunman"
         ],
         "latest_progress": [
-          "12月12日 10:42 UTC，Al Jazeera报道：“David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’”。",
-          "12月12日 10:40 UTC，Al Jazeera报道：“Milwaukee mosque shooting: Did right-wing rhetoric drive hate?”。",
-          "12月12日 05:23 UTC，Al Jazeera报道：“Muslim leaders respond to Milwaukee shooting”。"
+          "12月12日 23:35 UTC，Al Jazeera报道：“Trump condemns Milwaukee mosque shooting”。",
+          "12月12日 21:41 UTC，Al Jazeera报道：“Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’”。",
+          "12月12日 14:21 UTC，BBC World报道：“One person killed in 'targeted attack on Muslim community' at Milwaukee mosque”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -78,60 +214,30 @@
       },
       "articles": [
         {
-          "article_id": "art_7075067d9be7df19b8d0",
-          "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss",
-          "title": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
-          "summary": "Police officials have called the shooting a 'targeted attack' on the Muslim community in the US state of Wisconsin.",
+          "article_id": "art_52ed1a0fbb5aaff8a0be",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
+          "title": "Trump condemns Milwaukee mosque shooting",
+          "summary": "US President Donald Trump condemned the deadly Milwaukee mosque shooting, describing it as a \"terrible thing\".",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-12T10:42:58+00:00",
-          "fetched_at": "2026-12-12T11:05:09.797415+00:00",
+          "published_at": "2026-12-12T23:35:36+00:00",
+          "fetched_at": "2026-12-13T02:53:17.894996+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_79aea0c138871c954019",
-          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss",
-          "title": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
-          "summary": "Islamophobia has been on the rise in the US in 2026, according to several monitoring groups.",
+          "article_id": "art_6eb39adbcd0b84c5e03a",
+          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
+          "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+          "summary": "Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-12T10:40:43+00:00",
-          "fetched_at": "2026-12-12T11:05:09.797578+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_d0197b8b7ee0ad4a32d8",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
-          "title": "Muslim leaders respond to Milwaukee shooting",
-          "summary": "Leaders of the Islamic Society of Milwaukee responded to the deadly shooting outside their mosque.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-12T05:23:26+00:00",
-          "fetched_at": "2026-12-12T11:05:09.800269+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_f542e3231e38d750a628",
-          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
-          "title": "Milwaukee mosque attack: What we know about the victims, suspect",
-          "summary": "Kaiden Fitterer, 19, allegedly killed a 21-year-old, who was reportedly a volunteer at the Islamic Dawah Center.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-12T03:41:25+00:00",
-          "fetched_at": "2026-12-12T11:05:09.800937+00:00",
+          "published_at": "2026-12-12T21:41:21+00:00",
+          "fetched_at": "2026-12-13T02:53:17.895338+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -145,8 +251,8 @@
           "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-12T01:25:30+00:00",
-          "fetched_at": "2026-12-12T11:05:08.983726+00:00",
+          "published_at": "2026-12-12T14:21:38+00:00",
+          "fetched_at": "2026-12-13T02:53:15.079906+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -161,7 +267,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-12T00:14:00+00:00",
-          "fetched_at": "2026-12-12T11:05:09.363925+00:00",
+          "fetched_at": "2026-12-13T02:53:17.451844+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -170,23 +276,23 @@
       ]
     },
     {
-      "event_id": "evt_faf7ae973567e4ec7d14",
-      "title": "Serbia live: Blasts tear through explosives factory, several killed",
-      "category": "产业供应链",
-      "score": 82.6,
+      "event_id": "evt_3a60d9033854b02d3873",
+      "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
+      "category": "国际政治",
+      "score": 74.1,
       "score_breakdown": {
-        "coverage": 17.9,
+        "coverage": 13.9,
         "source_diversity": 10.8,
         "region_diversity": 7.5,
-        "recency": 21.2,
-        "credibility": 9.8,
-        "impact": 10.4,
-        "velocity": 5.0
+        "recency": 17.5,
+        "credibility": 9.7,
+        "impact": 11.0,
+        "velocity": 3.7
       },
-      "first_seen": "2026-12-12T06:51:55+00:00",
-      "last_updated": "2026-12-12T10:11:00+00:00",
+      "first_seen": "2026-12-12T09:13:00+00:00",
+      "last_updated": "2026-12-12T21:24:37+00:00",
       "source_count": 3,
-      "article_count": 5,
+      "article_count": 3,
       "sources": [
         "Al Jazeera",
         "DW Top Stories",
@@ -198,113 +304,83 @@
         "North America"
       ],
       "keywords": [
-        "explosives",
-        "factory",
-        "hundreds",
-        "injured",
-        "serbian",
-        "several",
-        "blast",
-        "blasts"
+        "catalan",
+        "puigdemont",
+        "spain",
+        "separatist",
+        "former",
+        "leader",
+        "carles",
+        "exile"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories、NPR World等来源的5篇报道，当前关注的产业供应链事件为“Serbia live: Blasts tear through explosives factory, several killed”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "生产、物流或贸易规则变化可能造成跨行业交付与成本冲击。",
+        "what_happened": "据Al Jazeera、DW Top Stories、NPR World等来源的3篇报道，当前关注的国际政治事件为“‘Our victory and their defeat,’ Catalan separatist leader upon return”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Several",
-          "Serbian",
-          "Large",
-          "Belgrade Serbia",
-          "Blasts"
+          "Our",
+          "Catalan",
+          "Puigdemont",
+          "Spain",
+          "Madrid"
         ],
         "latest_progress": [
-          "12月12日 10:11 UTC，DW Top Stories报道：“Several killed, hundreds hurt by blast at Serbian explosives factory”。",
-          "12月12日 09:18 UTC，NPR World报道：“A huge blast at a Serbian explosives factory causes fatalities and injures hundreds”。",
-          "12月12日 08:38 UTC，Al Jazeera报道：“Large blasts in explosives factory near Belgrade”。"
+          "12月12日 21:24 UTC，Al Jazeera报道：“‘Our victory and their defeat,’ Catalan separatist leader upon return”。",
+          "12月12日 14:05 UTC，NPR World报道：“Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile”。",
+          "12月12日 09:13 UTC，DW Top Stories报道：“Catalan separatist Puigdemont lands in Spain as power shifts in Madrid”。"
         ],
-        "china_impact": "关注出口订单、关键零部件供给、航运成本及产业链迁移。",
-        "market_impact": "制造、航运、港口和受影响行业公司的盈利预期可能变化。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "港口和工厂运行率",
-          "交货周期与运价",
-          "企业订单及库存"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_7ebcbbeb49a4472ecd56",
-          "url": "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-top-1022-rdf",
-          "title": "Several killed, hundreds hurt by blast at Serbian explosives factory",
-          "summary": "An explosion at a Serbian explosives factory killed several people, including a firefighter, and injured hundreds more, authorities said. Residents were evacuated from the area as firefighters battled blazes.",
-          "source": "DW Top Stories",
+          "article_id": "art_ae4c33bb714a74264704",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss",
+          "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
+          "summary": "Hundreds of people welcomed former Catalan President Carles Puigdemont following his return to Spain.",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-12T10:11:00+00:00",
-          "fetched_at": "2026-12-12T11:05:09.362889+00:00",
+          "published_at": "2026-12-12T21:24:37+00:00",
+          "fetched_at": "2026-12-13T02:53:17.895690+00:00",
           "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_2e2fea1f80d6c5d2012d",
-          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-          "canonical_url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-          "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-          "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations.",
+          "article_id": "art_f84c0558bb4c24992eb5",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+          "canonical_url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+          "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+          "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
           "source": "NPR World",
           "source_type": "rss",
-          "published_at": "2026-12-12T09:18:01+00:00",
-          "fetched_at": "2026-12-12T11:05:09.529850+00:00",
+          "published_at": "2026-12-12T14:05:15+00:00",
+          "fetched_at": "2026-12-13T02:53:17.761715+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
           "image_url": null
         },
         {
-          "article_id": "art_e0b7396420ba0bbaabc4",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
-          "title": "Large blasts in explosives factory near Belgrade",
-          "summary": "A series of powerful explosions at a Prva Iskra explosives factory lit up an industrial area near Belgrade, Serbia",
-          "source": "Al Jazeera",
+          "article_id": "art_dd77b7082b118d9d2cfe",
+          "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-top-1022-rdf",
+          "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
+          "summary": "Former Catalan leader Carles Puigdemont has returned to Spain after nearly a decade in exile. Hours after landing, he is already seeking to revive Catalonia's independence movement.",
+          "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-12T08:38:21+00:00",
-          "fetched_at": "2026-12-12T11:05:09.798500+00:00",
+          "published_at": "2026-12-12T09:13:00+00:00",
+          "fetched_at": "2026-12-13T02:53:17.451322+00:00",
           "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_c1ea5c0fbd8df2407056",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
-          "title": "Serbia live: Blasts tear through explosives factory, several killed",
-          "summary": "Hundreds injured, more deaths feared after blasts in town home to about 6,000 people.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-12T08:35:15+00:00",
-          "fetched_at": "2026-12-12T11:05:09.798642+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_2b303742b7b7b9790b4b",
-          "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
-          "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
-          "summary": "Serbian Interior Ministry official confirms deaths, including a firefighter; says about 700 injured.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-12T06:51:55+00:00",
-          "fetched_at": "2026-12-12T11:05:09.799670+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
+          "region": "Europe",
+          "source_weight": 0.95,
           "image_url": null
         }
       ]
@@ -313,18 +389,18 @@
       "event_id": "evt_ebf3a554a7572f7077bb",
       "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
       "category": "军事安全",
-      "score": 75.3,
+      "score": 72.0,
       "score_breakdown": {
         "coverage": 13.9,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 17.8,
+        "recency": 17.6,
         "credibility": 9.8,
         "impact": 13.0,
-        "velocity": 5.0
+        "velocity": 1.9
       },
       "first_seen": "2026-12-11T21:22:00+00:00",
-      "last_updated": "2026-12-12T06:02:14+00:00",
+      "last_updated": "2026-12-12T21:35:21+00:00",
       "source_count": 3,
       "article_count": 3,
       "sources": [
@@ -337,11 +413,11 @@
         "Middle East"
       ],
       "keywords": [
-        "ukraine",
-        "ceasefires",
         "trump",
+        "ukraine",
+        "zelenskyy",
+        "ceasefires",
         "russia",
-        "holiday",
         "donald",
         "had",
         "putin"
@@ -350,16 +426,16 @@
         "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
+          "Trump",
+          "Zelenskyy",
           "Ukraine",
           "Russia",
-          "Trump",
           "Christmas",
-          "New Year",
-          "Zelenskyy"
+          "New Year"
         ],
         "latest_progress": [
+          "12月12日 21:35 UTC，Al Jazeera报道：“Trump urges Zelenskyy to make deal to end Ukraine war”。",
           "12月12日 06:02 UTC，BBC World报道：“Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires”。",
-          "12月12日 04:05 UTC，Al Jazeera报道：“Russia, Ukraine agree to Trump-mediated holiday ceasefires”。",
           "12月11日 21:22 UTC，DW Top Stories报道：“Ukraine: Zelenskyy backs holiday ceasefires announced by Trump”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
@@ -373,6 +449,21 @@
       },
       "articles": [
         {
+          "article_id": "art_afee66104abe0c92b18f",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+          "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
+          "summary": "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-12T21:35:21+00:00",
+          "fetched_at": "2026-12-13T02:53:17.895562+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
           "article_id": "art_afcca09af93dd4ddffba",
           "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
           "canonical_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_campaign=rss&at_medium=RSS",
@@ -381,26 +472,11 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-12T06:02:14+00:00",
-          "fetched_at": "2026-12-12T11:05:08.983498+00:00",
+          "fetched_at": "2026-12-13T02:53:15.080241+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg"
-        },
-        {
-          "article_id": "art_4d8b5d0338dec4832b0a",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-          "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-          "summary": "US President Donald Trump says Russia has agreed to two holiday ceasefires. Ukraine has backed the proposals.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-12T04:05:40+00:00",
-          "fetched_at": "2026-12-12T11:05:09.800794+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
         },
         {
           "article_id": "art_44a02321c2d2a9865c18",
@@ -411,7 +487,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-11T21:22:00+00:00",
-          "fetched_at": "2026-12-12T11:05:09.364042+00:00",
+          "fetched_at": "2026-12-13T02:53:17.451939+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -420,161 +496,21 @@
       ]
     },
     {
-      "event_id": "evt_2f688eb2602dca7ff23a",
-      "title": "中央经济工作会议在北京举行 习近平发表重要讲话 _ 大陆 _ 国内新闻 _ 新闻 _ 齐鲁网",
-      "category": "经济金融",
-      "score": 74.6,
-      "score_breakdown": {
-        "coverage": 17.9,
-        "source_diversity": 18.0,
-        "region_diversity": 2.5,
-        "recency": 14.8,
-        "credibility": 7.5,
-        "impact": 11.7,
-        "velocity": 2.2
-      },
-      "first_seen": "2026-12-10T15:00:00+00:00",
-      "last_updated": "2026-12-12T01:30:00+00:00",
-      "source_count": 5,
-      "article_count": 5,
-      "sources": [
-        "163.com",
-        "news.dayoo.com",
-        "news.iqilu.com",
-        "stock.jrj.com.cn",
-        "tj.gov.cn"
-      ],
-      "regions": [
-        "China"
-      ],
-      "keywords": [
-        "中央",
-        "央经",
-        "经济",
-        "济工",
-        "工作",
-        "作会",
-        "会议",
-        "议在"
-      ],
-      "analysis": {
-        "what_happened": "据163.com、news.dayoo.com、news.iqilu.com、stock.jrj.com.cn等来源的5篇报道，当前关注的经济金融事件为“中央经济工作会议在北京举行 习近平发表重要讲话 _ 大陆 _ 国内新闻 _ 新闻 _ 齐鲁网”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
-        "participants": [
-          "163.com",
-          "news.dayoo.com",
-          "news.iqilu.com",
-          "stock.jrj.com.cn",
-          "tj.gov.cn"
-        ],
-        "latest_progress": [
-          "12月12日 01:30 UTC，tj.gov.cn报道：“中央经济工作会议在北京举行 _ 今日关注 _ 天津政务网”。",
-          "12月10日 15:00 UTC，stock.jrj.com.cn报道：“张奥平 ： 中央经济工作会议释放哪些关键信号 ？”。",
-          "12月10日 15:00 UTC，news.dayoo.com报道：“中央经济工作会议在北京举行 习近平发表重要讲话 _ 广州日报大洋网”。"
-        ],
-        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
-        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
-        "watch_indicators": [
-          "央行与财政部门表态",
-          "通胀和就业数据",
-          "利率、汇率与资金流向"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_b5981555d071078704fb",
-          "url": "https://www.tj.gov.cn/sy/jrgz/202612/t20261211_7685613.html",
-          "canonical_url": "https://www.tj.gov.cn/sy/jrgz/202612/t20261211_7685613.html",
-          "title": "中央经济工作会议在北京举行 _ 今日关注 _ 天津政务网",
-          "summary": "",
-          "source": "tj.gov.cn",
-          "source_type": "gdelt",
-          "published_at": "2026-12-12T01:30:00+00:00",
-          "fetched_at": "2026-12-12T11:03:57.360059+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_cedd101d354507b3efb2",
-          "url": "https://stock.jrj.com.cn/2026/12/10215859450155.shtml",
-          "canonical_url": "https://stock.jrj.com.cn/2026/12/10215859450155.shtml",
-          "title": "张奥平 ： 中央经济工作会议释放哪些关键信号 ？",
-          "summary": "",
-          "source": "stock.jrj.com.cn",
-          "source_type": "gdelt",
-          "published_at": "2026-12-10T15:00:00+00:00",
-          "fetched_at": "2026-12-12T11:03:57.359593+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_f5c092b2bb141f2e1db3",
-          "url": "https://news.dayoo.com/china/202612/10/139997_55032555.htm",
-          "canonical_url": "https://news.dayoo.com/china/202612/10/139997_55032555.htm",
-          "title": "中央经济工作会议在北京举行 习近平发表重要讲话 _ 广州日报大洋网",
-          "summary": "",
-          "source": "news.dayoo.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-10T15:00:00+00:00",
-          "fetched_at": "2026-12-12T11:03:57.360374+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_777c634e03a185cb0ae9",
-          "url": "https://news.iqilu.com/china/gedi/2026/1210/5970176.shtml",
-          "canonical_url": "https://news.iqilu.com/china/gedi/2026/1210/5970176.shtml",
-          "title": "中央经济工作会议在北京举行 习近平发表重要讲话 _ 大陆 _ 国内新闻 _ 新闻 _ 齐鲁网",
-          "summary": "",
-          "source": "news.iqilu.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-10T15:00:00+00:00",
-          "fetched_at": "2026-12-12T11:03:57.360464+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_80d0720e9d6af1cef3e3",
-          "url": "https://www.163.com/dy/article/LDQQLTR6055284JB.html",
-          "canonical_url": "https://www.163.com/dy/article/LDQQLTR6055284JB.html",
-          "title": "今年中央经济工作会议 ， 把AI和就业写进同一句话里",
-          "summary": "",
-          "source": "163.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-10T15:00:00+00:00",
-          "fetched_at": "2026-12-12T11:03:57.361815+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        }
-      ]
-    },
-    {
       "event_id": "evt_7610808901c1cb244133",
-      "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+      "title": "Trump signs spending bill, averting last-minute government shutdown",
       "category": "国际政治",
-      "score": 68.4,
+      "score": 65.3,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 19.2,
+        "recency": 16.1,
         "credibility": 10.0,
         "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-12T03:54:14+00:00",
-      "last_updated": "2026-12-12T07:47:21+00:00",
+      "first_seen": "2026-12-12T18:35:31+00:00",
+      "last_updated": "2026-12-12T19:21:06+00:00",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -586,26 +522,26 @@
         "Middle East"
       ],
       "keywords": [
-        "senate",
-        "bill",
-        "passes",
-        "funding",
-        "avert",
         "government",
         "shutdown",
-        "house"
+        "funding",
+        "bill",
+        "trump",
+        "senate",
+        "passes",
+        "avert"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的国际政治事件为“US Senate passes bill to avert government shutdown, sending it to Trump”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的国际政治事件为“Trump signs spending bill, averting last-minute government shutdown”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "US",
+          "Trump",
           "Senate",
-          "Trump Senate"
+          "US"
         ],
         "latest_progress": [
-          "12月12日 07:47 UTC，Al Jazeera报道：“US Senate passes bill to avert government shutdown, sending it to Trump”。",
-          "12月12日 03:54 UTC，BBC World报道：“Senate passes funding bill to avert US government shutdown”。"
+          "12月12日 19:21 UTC，Al Jazeera报道：“Trump signs spending bill, averting last-minute government shutdown”。",
+          "12月12日 18:35 UTC，BBC World报道：“Senate passes funding bill to avert US government shutdown”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -618,15 +554,15 @@
       },
       "articles": [
         {
-          "article_id": "art_c5711e7e5c864aec7eed",
-          "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
-          "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
-          "summary": "The bill extends funding for federal agencies through March 19, when Democrats will control both the House and Senate.",
+          "article_id": "art_acce7c3a45bf2517b22c",
+          "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
+          "title": "Trump signs spending bill, averting last-minute government shutdown",
+          "summary": "The stopgap measure will only extend government funding for three months.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-12T07:47:21+00:00",
-          "fetched_at": "2026-12-12T11:05:09.798810+00:00",
+          "published_at": "2026-12-12T19:21:06+00:00",
+          "fetched_at": "2026-12-13T02:53:17.896841+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -637,11 +573,11 @@
           "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_campaign=rss&at_medium=RSS",
           "title": "Senate passes funding bill to avert US government shutdown",
-          "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+          "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-12T03:54:14+00:00",
-          "fetched_at": "2026-12-12T11:05:08.983895+00:00",
+          "published_at": "2026-12-12T18:35:31+00:00",
+          "fetched_at": "2026-12-13T02:53:15.080350+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -650,53 +586,139 @@
       ]
     },
     {
-      "event_id": "evt_4090872fee6544446446",
-      "title": "India’s Modi faces Sikh protesters at Toronto rally",
+      "event_id": "evt_a9c467f7a69d855615be",
+      "title": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
+      "category": "社会突发",
+      "score": 63.2,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.4,
+        "credibility": 10.0,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-12T23:06:57+00:00",
+      "last_updated": "2026-12-12T23:54:21+00:00",
+      "source_count": 1,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "ben-gvir",
+        "sprayed",
+        "water",
+        "anti-eisenkot",
+        "cannon",
+        "during",
+        "protest",
+        "israel"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的社会突发事件为“Ben-Gvir sprayed with sewage water during anti-Eisenkot protest”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "participants": [
+          "Ben",
+          "Gvir",
+          "Eisenkot"
+        ],
+        "latest_progress": [
+          "12月12日 23:54 UTC，Al Jazeera报道：“Ben-Gvir sprayed by water cannon during anti-Eisenkot protest”。",
+          "12月12日 23:06 UTC，Al Jazeera报道：“Ben-Gvir sprayed with sewage water during anti-Eisenkot protest”。"
+        ],
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "watch_indicators": [
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_8ad2d6e22ff35d0cfd39",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
+          "title": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
+          "summary": "Israel’s ex-National Security Minister Itamar Ben-Gvir was sprayed by a water cannon at anti-Eisenkot protests.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-12T23:54:21+00:00",
+          "fetched_at": "2026-12-13T02:53:17.894875+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_0f547f6bf082cd97f5d4",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss",
+          "title": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
+          "summary": "Israel’s ex-National Security Minister Ben-Gvir was sprayed by a water cannon at protests against Eisenkot’s government.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-12T23:06:57+00:00",
+          "fetched_at": "2026-12-13T02:53:17.895113+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_14e9324a129598affa2d",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
       "category": "国际政治",
-      "score": 67.3,
+      "score": 62.4,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 18.3,
+        "region_diversity": 2.5,
+        "recency": 15.9,
         "credibility": 9.8,
         "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-12T05:29:00+00:00",
-      "last_updated": "2026-12-12T06:39:01+00:00",
+      "first_seen": "2026-12-12T16:41:00+00:00",
+      "last_updated": "2026-12-12T19:03:04+00:00",
       "source_count": 2,
       "article_count": 2,
       "sources": [
-        "Al Jazeera",
+        "BBC World",
         "DW Top Stories"
       ],
       "regions": [
-        "Europe",
-        "Middle East"
+        "Europe"
       ],
       "keywords": [
-        "toronto",
-        "rally",
-        "protesters",
-        "modi",
-        "sikh",
-        "india",
-        "thousands",
-        "indian"
+        "budget",
+        "bart",
+        "wever",
+        "prime",
+        "minister",
+        "resigns",
+        "impasse",
+        "king"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“India’s Modi faces Sikh protesters at Toronto rally”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Belgium's prime minister resigns after failed budget negotiations”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "India",
-          "Modi",
-          "Sikh",
-          "Toronto"
+          "Belgium",
+          "Prime Minister Bart",
+          "Wever"
         ],
         "latest_progress": [
-          "12月12日 06:39 UTC，Al Jazeera报道：“India’s Modi faces Sikh protesters at Toronto rally”。",
-          "12月12日 05:29 UTC，DW Top Stories报道：“India news: Modi's Toronto rally draws thousands, also protesters”。"
+          "12月12日 19:03 UTC，BBC World报道：“Belgium's prime minister resigns after failed budget negotiations”。",
+          "12月12日 16:41 UTC，DW Top Stories报道：“Belgium: Prime Minister Bart de Wever resigns over budget impasse”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -709,30 +731,30 @@
       },
       "articles": [
         {
-          "article_id": "art_133737da80bda6f11700",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss",
-          "title": "India’s Modi faces Sikh protesters at Toronto rally",
-          "summary": "Sikh separatist activists were heckled as they tried to protest Indian PM Narendra Modi at his rally in Toronto, Canada.",
-          "source": "Al Jazeera",
+          "article_id": "art_6d216faaa105511acff2",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_campaign=rss&at_medium=RSS",
+          "title": "Belgium's prime minister resigns after failed budget negotiations",
+          "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+          "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-12T06:39:01+00:00",
-          "fetched_at": "2026-12-12T11:05:09.799987+00:00",
+          "published_at": "2026-12-12T19:03:04+00:00",
+          "fetched_at": "2026-12-13T02:53:15.079549+00:00",
           "language": "en",
-          "region": "Middle East",
+          "region": "Europe",
           "source_weight": 1.0,
-          "image_url": null
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg"
         },
         {
-          "article_id": "art_be4722577088d03f73dd",
-          "url": "https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-top-1022-rdf",
-          "title": "India news: Modi's Toronto rally draws thousands, also protesters",
-          "summary": "Indian Prime Minister Narendra Modi praised Canadian counterpart Mark Carney for rebuilding relations as thousands gathered in Toronto, while Sikh protesters denounced his visit.",
+          "article_id": "art_c65d808083168e72c748",
+          "url": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-top-1022-rdf",
+          "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+          "summary": "PM Bart de Wever has stepped down over a budget impasse, tendering his government's resignation to King Philippe on Saturday. The king accepted and instructed the coalition government to continue conducting business.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-12T05:29:00+00:00",
-          "fetched_at": "2026-12-12T11:05:09.363540+00:00",
+          "published_at": "2026-12-12T16:41:00+00:00",
+          "fetched_at": "2026-12-13T02:53:17.450422+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -741,23 +763,23 @@
       ]
     },
     {
-      "event_id": "evt_70993cbd6cf11f945926",
-      "title": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
+      "event_id": "evt_393cc609ecc9ccb38299",
+      "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
       "category": "军事安全",
-      "score": 66.2,
+      "score": 61.6,
       "score_breakdown": {
-        "coverage": 11.0,
+        "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 21.1,
+        "recency": 20.6,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-12T06:59:50+00:00",
-      "last_updated": "2026-12-12T10:02:37+00:00",
+      "first_seen": "2026-12-13T01:18:16+00:00",
+      "last_updated": "2026-12-13T01:18:16+00:00",
       "source_count": 1,
-      "article_count": 2,
+      "article_count": 1,
       "sources": [
         "Al Jazeera"
       ],
@@ -765,28 +787,96 @@
         "Middle East"
       ],
       "keywords": [
-        "musa",
-        "killed",
-        "israeli",
-        "gaza",
+        "kick",
+        "violent",
+        "extremism",
+        "mosque",
         "attack",
-        "attacks",
-        "palestinian",
-        "basketball"
+        "livestreamed",
+        "bans",
+        "gunman"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“Pregnant woman and husband among five killed in Israeli attacks on Gaza”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Kick bans violent extremism, so how was a mosque attack livestreamed?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Pregnant",
-          "Israeli",
-          "Gaza Palestinian",
-          "Musa",
+          "Kick"
+        ],
+        "latest_progress": [
+          "12月13日 01:18 UTC，Al Jazeera报道：“Kick bans violent extremism, so how was a mosque attack livestreamed?”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_c02835b42fff343ea82f",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss",
+          "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
+          "summary": "A gunman livestreamed a deadly attack on a Milwaukee mosque despite Kick’s ban on violent extremism.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-13T01:18:16+00:00",
+          "fetched_at": "2026-12-13T02:53:17.894356+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d7835bfefbee3c9b6fe9",
+      "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+      "category": "军事安全",
+      "score": 60.5,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.5,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-13T00:00:00+00:00",
+      "last_updated": "2026-12-13T00:00:00+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "iran",
+        "air",
+        "defences",
+        "rebuilt",
+        "war",
+        "tehran",
+        "israel",
+        "kills"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Iran",
+          "Tehran",
+          "Israel",
           "Gaza"
         ],
         "latest_progress": [
-          "12月12日 10:02 UTC，Al Jazeera报道：“Pregnant woman and husband among five killed in Israeli attacks on Gaza”。",
-          "12月12日 06:59 UTC，Al Jazeera报道：“Palestinian basketball player Musa killed in Israeli attack on Gaza”。"
+          "12月13日 00:00 UTC，Al Jazeera报道：“Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -799,30 +889,15 @@
       },
       "articles": [
         {
-          "article_id": "art_8fe478491860e969fe61",
-          "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
-          "title": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
-          "summary": "Israeli attacks on the enclave continue on second day of Eisenkot taking power.",
+          "article_id": "art_40efd143bd0d6c1df5ca",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+          "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+          "summary": "Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-12T10:02:37+00:00",
-          "fetched_at": "2026-12-12T11:05:09.797756+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_ca9c087c35fe587995f7",
-          "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
-          "title": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
-          "summary": "Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-12T06:59:50+00:00",
-          "fetched_at": "2026-12-12T11:05:09.799099+00:00",
+          "published_at": "2026-12-13T00:00:00+00:00",
+          "fetched_at": "2026-12-13T02:53:17.894752+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -831,215 +906,72 @@
       ]
     },
     {
-      "event_id": "evt_c29f4072e9e07f69ebdc",
-      "title": "Exclusive: The lawyer who fled Madagascar while fighting for her father",
-      "category": "军事安全",
-      "score": 61.5,
+      "event_id": "evt_f852c2fc3db555992b05",
+      "title": "G20 summit: US downplays expectations for Trump-Xi dinner",
+      "category": "国际政治",
+      "score": 59.8,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.4,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-12T09:18:58+00:00",
-      "last_updated": "2026-12-12T09:18:58+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "exclusive",
-        "lawyer",
-        "fled",
-        "madagascar",
-        "while",
-        "fighting",
-        "father",
-        "one"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Exclusive: The lawyer who fled Madagascar while fighting for her father”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Exclusive",
-          "Madagascar"
-        ],
-        "latest_progress": [
-          "12月12日 09:18 UTC，Al Jazeera报道：“Exclusive: The lawyer who fled Madagascar while fighting for her father”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_745cac8900c27cbc55d4",
-          "url": "https://www.aljazeera.com/features/2026/12/12/exclusive-the-lawyer-who-fled-madagascar-while-fighting-for-her-father?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/features/2026/12/12/exclusive-the-lawyer-who-fled-madagascar-while-fighting-for-her-father?traffic_source=rss",
-          "title": "Exclusive: The lawyer who fled Madagascar while fighting for her father",
-          "summary": "One family’s ordeal raises fears of political repression under military rule.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-12T09:18:58+00:00",
-          "fetched_at": "2026-12-12T11:05:09.798061+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_b645bfea52963ba0d057",
-      "title": "Hezbollah supporters close Beirut roads overnight before planned march",
-      "category": "军事安全",
-      "score": 59.9,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 18.8,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-12T07:21:53+00:00",
-      "last_updated": "2026-12-12T07:21:53+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "hezbollah",
-        "supporters",
-        "close",
-        "beirut",
-        "roads",
-        "overnight",
-        "before",
-        "planned"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Hezbollah supporters close Beirut roads overnight before planned march”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Hezbollah",
-          "Beirut"
-        ],
-        "latest_progress": [
-          "12月12日 07:21 UTC，Al Jazeera报道：“Hezbollah supporters close Beirut roads overnight before planned march”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_9432f5c9640bc46f7d75",
-          "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss",
-          "title": "Hezbollah supporters close Beirut roads overnight before planned march",
-          "summary": "Standoff with the Lebanese government continues as protesters clash with security forces.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-12T07:21:53+00:00",
-          "fetched_at": "2026-12-12T11:05:09.798956+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_8c42fb823f5f077cbf8e",
-      "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
-      "category": "能源资源",
-      "score": 59.6,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.0,
+        "recency": 21.2,
         "credibility": 9.5,
         "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-12T10:00:00+00:00",
-      "last_updated": "2026-12-12T10:00:00+00:00",
+      "first_seen": "2026-12-13T02:01:00+00:00",
+      "last_updated": "2026-12-13T02:01:00+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
-        "NPR World"
+        "DW Top Stories"
       ],
       "regions": [
-        "North America"
+        "Europe"
       ],
       "keywords": [
-        "women",
-        "drivers",
-        "love",
-        "earthshot",
-        "prize",
-        "these",
-        "autorickshaws",
-        "does"
+        "g20",
+        "summit",
+        "downplays",
+        "expectations",
+        "trump-xi",
+        "dinner",
+        "donald",
+        "trump"
       ],
       "analysis": {
-        "what_happened": "据NPR World等来源的1篇报道，当前关注的能源资源事件为“Women drivers love these autorickshaws. So does Prince William's Earthshot Prize”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "能源与关键资源供需变化会传导至通胀、工业成本和国家安全。",
+        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的国际政治事件为“G20 summit: US downplays expectations for Trump-Xi dinner”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Women",
-          "So",
-          "Prince William",
-          "Earthshot Prize"
+          "US",
+          "Trump",
+          "Xi"
         ],
         "latest_progress": [
-          "12月12日 10:00 UTC，NPR World报道：“Women drivers love these autorickshaws. So does Prince William's Earthshot Prize”。"
+          "12月13日 02:01 UTC，DW Top Stories报道：“G20 summit: US downplays expectations for Trump-Xi dinner”。"
         ],
-        "china_impact": "关注进口成本、供应稳定性、战略储备以及新能源产业链影响。",
-        "market_impact": "油气、金属、电力及相关运输和化工资产可能率先反应。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "产量与库存",
-          "运输设施运行",
-          "现货、期货与运费变化"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_9fc9160fae33ade0078a",
-          "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-          "canonical_url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-          "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
-          "summary": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adaptors.",
-          "source": "NPR World",
+          "article_id": "art_0ee84d1128911dd20599",
+          "url": "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-top-1022-rdf",
+          "title": "G20 summit: US downplays expectations for Trump-Xi dinner",
+          "summary": "Donald Trump and Xi Jinping are set to meet for the fourth time this year on Tuesday after the G20 summit in Miami. Russia's Vladimir Putin is expected to join G20 talks virtually.",
+          "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-12T10:00:00+00:00",
-          "fetched_at": "2026-12-12T11:05:09.529663+00:00",
+          "published_at": "2026-12-13T02:01:00+00:00",
+          "fetched_at": "2026-12-13T02:53:17.449898+00:00",
           "language": "en",
-          "region": "North America",
+          "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
         }
