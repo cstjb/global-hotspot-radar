@@ -1,15 +1,11 @@
 {
-  "generated_at": "2026-12-16T01:12:11.056372+00:00",
+  "generated_at": "2026-12-16T12:23:56.258094+00:00",
   "event_count": 10,
   "run": {
     "status": "partial",
-    "articles_fetched": 85,
-    "articles_unique": 85,
+    "articles_fetched": 137,
+    "articles_unique": 137,
     "errors": [
-      {
-        "source": "GDELT: (conflict OR election OR economy OR technolog",
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
-      },
       {
         "source": "GDELT: (geopolitics OR security OR supply chain OR a",
         "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
@@ -18,21 +14,462 @@
   },
   "events": [
     {
-      "event_id": "evt_c78774b12591cb5cbb24",
-      "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+      "event_id": "evt_92f957502c36c65f008d",
+      "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+      "category": "军事安全",
+      "score": 88.9,
+      "score_breakdown": {
+        "coverage": 17.9,
+        "source_diversity": 14.4,
+        "region_diversity": 7.5,
+        "recency": 21.3,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-15T21:32:38+00:00",
+      "last_updated": "2026-12-16T11:36:02+00:00",
+      "source_count": 4,
+      "article_count": 5,
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW Top Stories",
+        "NPR World"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East",
+        "North America"
+      ],
+      "keywords": [
+        "swap",
+        "prisoner",
+        "ukraine",
+        "russia",
+        "war",
+        "largest",
+        "exchanged",
+        "prisoners"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的5篇报道，当前关注的军事安全事件为“Russia hits Ukraine with deadly attacks as biggest prisoner swap under way”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "US",
+          "Kushner",
+          "Witkoff",
+          "Russia",
+          "Ukraine"
+        ],
+        "latest_progress": [
+          "12月16日 11:36 UTC，BBC World报道：“US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap”。",
+          "12月16日 11:26 UTC，DW Top Stories报道：“Ukraine: US hails record prisoner swap as Russia's strikes continue”。",
+          "12月16日 09:11 UTC，Al Jazeera报道：“Russia hits Ukraine with deadly attacks as biggest prisoner swap under way”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_c50e8f9182609455c415",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_campaign=rss&at_medium=RSS",
+          "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+          "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-16T11:36:02+00:00",
+          "fetched_at": "2026-12-16T12:23:50.932373+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f6d/live/a586e1b0-f931-11f1-a6e4-e9bb739c70df.jpg"
+        },
+        {
+          "article_id": "art_20b00aeaa136b0d5a051",
+          "url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-top-1022-rdf",
+          "title": "Ukraine: US hails record prisoner swap as Russia's strikes continue",
+          "summary": "US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace. Follow DW for the latest.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-16T11:26:00+00:00",
+          "fetched_at": "2026-12-16T12:23:54.121430+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_55e592b3aa05443ce4d4",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+          "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+          "summary": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-16T09:11:53+00:00",
+          "fetched_at": "2026-12-16T12:23:54.524031+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_06fcf04ca7e7d9a92e97",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+          "canonical_url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+          "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-16T06:48:18+00:00",
+          "fetched_at": "2026-12-16T12:23:54.379624+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_eaa59613200b90a2d49f",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_campaign=rss&at_medium=RSS",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-15T21:32:38+00:00",
+          "fetched_at": "2026-12-16T12:23:50.932477+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_0db1bceda11a1294531f",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "category": "国际政治",
-      "score": 80.3,
+      "score": 85.7,
+      "score_breakdown": {
+        "coverage": 20.8,
+        "source_diversity": 14.4,
+        "region_diversity": 7.5,
+        "recency": 19.9,
+        "credibility": 9.4,
+        "impact": 11.0,
+        "velocity": 2.6
+      },
+      "first_seen": "2026-12-14T17:45:00+00:00",
+      "last_updated": "2026-12-16T10:02:36+00:00",
+      "source_count": 4,
+      "article_count": 7,
+      "sources": [
+        "BBC World",
+        "DW Top Stories",
+        "NPR World",
+        "timesofindia.indiatimes.com"
+      ],
+      "regions": [
+        "Europe",
+        "India",
+        "North America"
+      ],
+      "keywords": [
+        "ukraine",
+        "g20",
+        "summit",
+        "russia",
+        "trump",
+        "putin",
+        "peace",
+        "deal"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World、DW Top Stories、NPR World、timesofindia.indiatimes.com等来源的7篇报道，当前关注的国际政治事件为“Trump closes G20 summit saying Putin wants a deal, but Zelensky does not”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Trump",
+          "Putin",
+          "Zelensky",
+          "Why Trump",
+          "Ukraine",
+          "Russia Ukraine",
+          "Zelenskyy",
+          "Russia"
+        ],
+        "latest_progress": [
+          "12月16日 10:02 UTC，BBC World报道：“Trump closes G20 summit saying Putin wants a deal, but Zelensky does not”。",
+          "12月16日 02:42 UTC，BBC World报道：“Why Trump's G20 press conference remarks matter for Ukraine”。",
+          "12月16日 01:44 UTC，BBC World报道：“G20 exposes rifts between Trump and allies on Russia”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_86f6e2c512bc50b987bf",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_campaign=rss&at_medium=RSS",
+          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-16T10:02:36+00:00",
+          "fetched_at": "2026-12-16T12:23:50.932118+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "article_id": "art_a5bd7a3009384605f0a6",
+          "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_campaign=rss&at_medium=RSS",
+          "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+          "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-16T02:42:29+00:00",
+          "fetched_at": "2026-12-16T12:23:50.934055+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/549c/live/f0b6fa10-f8f7-11f1-8fc1-71aec3919f46.jpg"
+        },
+        {
+          "article_id": "art_3f47531a6c481fc7aca1",
+          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_campaign=rss&at_medium=RSS",
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-16T01:44:27+00:00",
+          "fetched_at": "2026-12-16T12:23:50.932248+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "article_id": "art_0401fbce797eb45449d2",
+          "url": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-top-1022-rdf",
+          "title": "Ukraine: Trump questions Zelenskyy's interest in Russia peace deal",
+          "summary": "US President Donald Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Russia and Ukraine held their biggest prisoner swap since the full-scale invasion in 2022.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-15T23:41:00+00:00",
+          "fetched_at": "2026-12-16T12:23:54.122304+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_cc206034caed1039138d",
+          "url": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-top-1022-rdf",
+          "title": "G20: No mention of Ukraine in final 'Doral Declaration'",
+          "summary": "The White House has posted a \"Doral Declaration\" as the G20 summit coincluded in Miami, with much of it focusing on the potential of artificial intelligence, referred in the text as \"Super Intelligence.\" DW has more.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-15T17:16:00+00:00",
+          "fetched_at": "2026-12-16T12:23:54.122659+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_998d6a05c3b6c97bd762",
+          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+          "canonical_url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+          "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-15T10:16:20+00:00",
+          "fetched_at": "2026-12-16T12:23:54.380182+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_dd610e87fc8d04f39f26",
+          "url": "https://timesofindia.indiatimes.com/world/us/not-an-invasion-putin-defends-ukraine-conflict-blasts-western-sanctions-at-g20-summit/articleshow/136735677.cms",
+          "canonical_url": "https://timesofindia.indiatimes.com/world/us/not-an-invasion-putin-defends-ukraine-conflict-blasts-western-sanctions-at-g20-summit/articleshow/136735677.cms",
+          "title": "Not an invasion : Putin defends Ukraine conflict , blasts western sanctions at G20 summit",
+          "summary": "",
+          "source": "timesofindia.indiatimes.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-14T17:45:00+00:00",
+          "fetched_at": "2026-12-16T12:22:42.682096+00:00",
+          "language": "English",
+          "region": "India",
+          "source_weight": 0.75,
+          "image_url": "https://static.toiimg.com/thumb/msid-136735677,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a8286b630aa573ed8a39",
+      "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+      "category": "经济金融",
+      "score": 78.8,
       "score_breakdown": {
         "coverage": 16.1,
         "source_diversity": 10.8,
         "region_diversity": 7.5,
         "recency": 20.7,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 4.5
+        "credibility": 9.2,
+        "impact": 11.7,
+        "velocity": 2.8
       },
-      "first_seen": "2026-12-15T10:16:20+00:00",
-      "last_updated": "2026-12-15T23:41:00+00:00",
+      "first_seen": "2026-12-15T13:22:00+00:00",
+      "last_updated": "2026-12-16T10:55:22+00:00",
+      "source_count": 3,
+      "article_count": 4,
+      "sources": [
+        "Al Jazeera",
+        "DW Top Stories",
+        "thehindu.com"
+      ],
+      "regions": [
+        "Europe",
+        "India",
+        "Middle East"
+      ],
+      "keywords": [
+        "trade",
+        "deal",
+        "indian",
+        "india",
+        "modi",
+        "set",
+        "sign",
+        "talks"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、DW Top Stories、thehindu.com等来源的4篇报道，当前关注的经济金融事件为“Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
+        "participants": [
+          "EU",
+          "India",
+          "Modi",
+          "Brussels",
+          "What",
+          "Indian"
+        ],
+        "latest_progress": [
+          "12月16日 10:55 UTC，Al Jazeera报道：“How EU-India trade deal will make chocolate and diamonds cheaper”。",
+          "12月16日 05:30 UTC，thehindu.com报道：“India sees focus on tech , energy in U . S . ties after concluding trade deal talks”。",
+          "12月16日 05:09 UTC，Al Jazeera报道：“Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?”。"
+        ],
+        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
+        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
+        "watch_indicators": [
+          "央行与财政部门表态",
+          "通胀和就业数据",
+          "利率、汇率与资金流向"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_5bcd81ede8335b7149f9",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
+          "title": "How EU-India trade deal will make chocolate and diamonds cheaper",
+          "summary": "How EU-India trade deal will make chocolate and diamonds cheaper",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-16T10:55:22+00:00",
+          "fetched_at": "2026-12-16T12:23:54.523174+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_c697d1b7354b454c6cba",
+          "url": "https://www.thehindu.com/news/national/india-sees-focus-on-tech-energy-in-us-ties-after-concluding-trade-deal-talks/article71820991.ece",
+          "canonical_url": "https://www.thehindu.com/news/national/india-sees-focus-on-tech-energy-in-us-ties-after-concluding-trade-deal-talks/article71820991.ece",
+          "title": "India sees focus on tech , energy in U . S . ties after concluding trade deal talks",
+          "summary": "",
+          "source": "thehindu.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-16T05:30:00+00:00",
+          "fetched_at": "2026-12-16T12:22:42.681853+00:00",
+          "language": "English",
+          "region": "India",
+          "source_weight": 0.75,
+          "image_url": "https://th-i.thgim.com/public/incoming/qmagxr/article71821007.ece/alternates/LANDSCAPE_1200/2026-12-15T200128Z_1461886018_RC2J8PATVQHC_RTRMADP_3_G20-SUMMIT.JPG"
+        },
+        {
+          "article_id": "art_98a5348f41cd62503f5b",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+          "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+          "summary": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-16T05:09:41+00:00",
+          "fetched_at": "2026-12-16T12:23:54.525401+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_1785324d12bb75b74c9d",
+          "url": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-top-1022-rdf",
+          "title": "India-EU trade deal: The real test begins for Indian firms",
+          "summary": "Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-15T13:22:00+00:00",
+          "fetched_at": "2026-12-16T12:23:54.122926+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_729860629c2d58aed6a7",
+      "title": "Death toll from India’s mine blast rises to at least 18",
+      "category": "社会突发",
+      "score": 76.9,
+      "score_breakdown": {
+        "coverage": 16.1,
+        "source_diversity": 10.8,
+        "region_diversity": 7.5,
+        "recency": 17.5,
+        "credibility": 9.8,
+        "impact": 11.7,
+        "velocity": 3.5
+      },
+      "first_seen": "2026-12-15T13:58:16+00:00",
+      "last_updated": "2026-12-16T06:55:11+00:00",
       "source_count": 3,
       "article_count": 4,
       "sources": [
@@ -46,98 +483,94 @@
         "North America"
       ],
       "keywords": [
-        "russia",
-        "putin",
-        "g20",
-        "peace",
-        "ukraine",
-        "address",
-        "president",
-        "video"
+        "mine",
+        "india",
+        "blast",
+        "death",
+        "toll",
+        "rescuers",
+        "trapped",
+        "explosion"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories、NPR World等来源的4篇报道，当前关注的国际政治事件为“Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据Al Jazeera、DW Top Stories、NPR World等来源的4篇报道，当前关注的社会突发事件为“Death toll from India’s mine blast rises to at least 18”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
         "participants": [
-          "Ukraine",
-          "Trump",
-          "Zelenskyy",
-          "Russia",
-          "Merz",
-          "EU",
-          "Putin",
-          "Is Russia"
+          "India",
+          "Death",
+          "Asansol",
+          "Rescuers"
         ],
         "latest_progress": [
-          "12月15日 23:41 UTC，DW Top Stories报道：“Ukraine: Trump questions Zelenskyy's interest in Russia peace deal”。",
-          "12月15日 21:45 UTC，Al Jazeera报道：“Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks”。",
-          "12月15日 20:04 UTC，Al Jazeera报道：“Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?”。"
+          "12月16日 06:55 UTC，Al Jazeera报道：“India coal mine blast death toll rises to 18”。",
+          "12月16日 05:52 UTC，Al Jazeera报道：“Death toll from India’s mine blast rises to at least 18”。",
+          "12月16日 05:22 UTC，DW Top Stories报道：“India: Death toll in Asansol coal mine blast at 18, many still trapped”。"
         ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
         "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_0401fbce797eb45449d2",
-          "url": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-top-1022-rdf",
-          "title": "Ukraine: Trump questions Zelenskyy's interest in Russia peace deal",
-          "summary": "US President Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Moscow and Kyiv held their biggest prisoner swap since the full-scale invasion in 2022.",
+          "article_id": "art_fb97af7d51d0330d45a0",
+          "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+          "title": "India coal mine blast death toll rises to 18",
+          "summary": "Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-16T06:55:11+00:00",
+          "fetched_at": "2026-12-16T12:23:54.524949+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_a5e8df3145840f678f50",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+          "title": "Death toll from India’s mine blast rises to at least 18",
+          "summary": "Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-16T05:52:18+00:00",
+          "fetched_at": "2026-12-16T12:23:54.525312+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_056bb47e6665c60bd562",
+          "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-top-1022-rdf",
+          "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+          "summary": "The remains of 10 miners have been located inside the blast-struck mine in West Bengal. Seven \"severely decomposed\" bodies were recovered earlier in the morning. DW has the latest.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-15T23:41:00+00:00",
-          "fetched_at": "2026-12-16T01:12:08.427293+00:00",
+          "published_at": "2026-12-16T05:22:00+00:00",
+          "fetched_at": "2026-12-16T12:23:54.122155+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
         },
         {
-          "article_id": "art_a2c3a801474cb88e5dde",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
-          "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
-          "summary": "German Chancellor Friedrich Merz sharply criticised Russian President Vladimir Putin at the G20 summit in Miami.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-15T21:45:45+00:00",
-          "fetched_at": "2026-12-16T01:12:08.752516+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_2f7d7403edcbb3bb6d34",
-          "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
-          "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
-          "summary": "Putin’s G20 address highlights Washington’s renewed engagement with Moscow, despite continued European opposition.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-15T20:04:26+00:00",
-          "fetched_at": "2026-12-16T01:12:08.752854+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_998d6a05c3b6c97bd762",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-          "canonical_url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-          "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+          "article_id": "art_f85bc77fae3856f31f2c",
+          "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+          "canonical_url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+          "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+          "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
           "source": "NPR World",
           "source_type": "rss",
-          "published_at": "2026-12-15T10:16:20+00:00",
-          "fetched_at": "2026-12-16T01:12:08.526632+00:00",
+          "published_at": "2026-12-15T13:58:16+00:00",
+          "fetched_at": "2026-12-16T12:23:54.379911+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -146,60 +579,54 @@
       ]
     },
     {
-      "event_id": "evt_ef49f64591db82c1fe67",
-      "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+      "event_id": "evt_4be80ae7fa67a121532f",
+      "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
       "category": "国际政治",
-      "score": 77.5,
+      "score": 70.3,
       "score_breakdown": {
-        "coverage": 16.1,
-        "source_diversity": 10.8,
-        "region_diversity": 7.5,
-        "recency": 19.8,
-        "credibility": 9.9,
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 22.0,
+        "credibility": 9.5,
         "impact": 11.0,
-        "velocity": 2.4
+        "velocity": 4.6
       },
-      "first_seen": "2026-12-14T21:38:18+00:00",
-      "last_updated": "2026-12-15T22:40:47+00:00",
-      "source_count": 3,
-      "article_count": 4,
+      "first_seen": "2026-12-16T05:47:00+00:00",
+      "last_updated": "2026-12-16T12:21:39+00:00",
+      "source_count": 2,
+      "article_count": 2,
       "sources": [
-        "Al Jazeera",
-        "BBC World",
+        "DW Top Stories",
         "NPR World"
       ],
       "regions": [
         "Europe",
-        "Middle East",
         "North America"
       ],
       "keywords": [
-        "trump",
-        "g20",
-        "summit",
-        "leaders",
-        "florida",
-        "corridor",
-        "diplomacy",
-        "branding"
+        "alex",
+        "pretti",
+        "agent",
+        "killed",
+        "charged",
+        "murder",
+        "killing",
+        "one"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、NPR World等来源的4篇报道，当前关注的国际政治事件为“What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据DW Top Stories、NPR World等来源的2篇报道，当前关注的国际政治事件为“Officer charged with murder in death of Alex Pretti. And, takeaways from G20”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "What",
-          "TRIPP",
-          "Asia",
-          "Europe",
-          "Trump",
-          "Takeaways",
-          "Some",
-          "Diplomacy"
+          "Officer",
+          "Alex Pretti",
+          "And",
+          "US",
+          "ICE"
         ],
         "latest_progress": [
-          "12月15日 22:40 UTC，Al Jazeera报道：“What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?”。",
-          "12月15日 17:01 UTC，NPR World报道：“Takeaways from the Trump-hosted G20 summit”。",
-          "12月15日 07:42 UTC，BBC World报道：“'Some of them I do not like': Trump on G20 leaders”。"
+          "12月16日 12:21 UTC，NPR World报道：“Officer charged with murder in death of Alex Pretti. And, takeaways from G20”。",
+          "12月16日 05:47 UTC，DW Top Stories报道：“US: ICE agent who killed Alex Pretti charged with murder”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -212,169 +639,30 @@
       },
       "articles": [
         {
-          "article_id": "art_853388c0ceb5cce971e8",
-          "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
-          "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
-          "summary": "Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasses Russia and Iran.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-15T22:40:47+00:00",
-          "fetched_at": "2026-12-16T01:12:08.752172+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_a4e201268fa112134344",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-          "canonical_url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-          "title": "Takeaways from the Trump-hosted G20 summit",
-          "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+          "article_id": "art_f670447966ddc4939f14",
+          "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+          "canonical_url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+          "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+          "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
           "source": "NPR World",
           "source_type": "rss",
-          "published_at": "2026-12-15T17:01:00+00:00",
-          "fetched_at": "2026-12-16T01:12:08.526263+00:00",
+          "published_at": "2026-12-16T12:21:39+00:00",
+          "fetched_at": "2026-12-16T12:23:54.379511+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
           "image_url": null
         },
         {
-          "article_id": "art_f503886663c06132e6bd",
-          "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_campaign=rss&at_medium=RSS",
-          "title": "'Some of them I do not like': Trump on G20 leaders",
-          "summary": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-15T07:42:28+00:00",
-          "fetched_at": "2026-12-16T01:12:08.274151+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/910b/live/ab7790a0-f883-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "article_id": "art_bf11a54699a17c22192f",
-          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_campaign=rss&at_medium=RSS",
-          "title": "Diplomacy and Trump branding collide at G20 summit",
-          "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-14T21:38:18+00:00",
-          "fetched_at": "2026-12-16T01:12:08.274236+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_6bdbe1c1169bfd1a5839",
-      "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
-      "category": "军事安全",
-      "score": 77.2,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 20.4,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 4.3
-      },
-      "first_seen": "2026-12-15T12:56:00+00:00",
-      "last_updated": "2026-12-15T23:22:31+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "settler",
-        "israel",
-        "violence",
-        "gaza",
-        "relations",
-        "eu's",
-        "top",
-        "west"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Palestinian VP urges Israel to lift Gaza siege and end settler violence”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Palestinian",
-          "VP",
-          "Israel",
-          "Gaza",
-          "EU"
-        ],
-        "latest_progress": [
-          "12月15日 23:22 UTC，Al Jazeera报道：“Palestinian VP urges Israel to lift Gaza siege and end settler violence”。",
-          "12月15日 14:46 UTC，BBC World报道：“Israel and EU's top diplomats promise to repair strained relations”。",
-          "12月15日 12:56 UTC，DW Top Stories报道：“Israel looks to reset EU relations, vows crackdown on settler violence”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_64b94be7dbc60bca2ecf",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
-          "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
-          "summary": "Palestinian VP Hussein al-Sheikh urged Israel to allow aid into Gaza and end settler violence.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-15T23:22:31+00:00",
-          "fetched_at": "2026-12-16T01:12:08.752086+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_53d478f0192321482497",
-          "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_campaign=rss&at_medium=RSS",
-          "title": "Israel and EU's top diplomats promise to repair strained relations",
-          "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-15T14:46:47+00:00",
-          "fetched_at": "2026-12-16T01:12:08.272815+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "article_id": "art_0e0f3d3d250d4fa7bf0c",
-          "url": "https://www.dw.com/en/israel-looks-to-reset-eu-relations-vows-crackdown-on-settler-violence/a-80228493?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/israel-looks-to-reset-eu-relations-vows-crackdown-on-settler-violence/a-80228493?maca=en-rss-en-top-1022-rdf",
-          "title": "Israel looks to reset EU relations, vows crackdown on settler violence",
-          "summary": "The EU's top diplomat welcomed the change in tone on settler attacks in the occupied West Bank, but said there were still \"worrying\" policies to discuss.",
+          "article_id": "art_7bdc399a8f902f5f8b02",
+          "url": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-top-1022-rdf",
+          "title": "US: ICE agent who killed Alex Pretti charged with murder",
+          "summary": "Pretti's killing prompted a nationwide outcry. He was one of several people killed by immigration and border patrol agents during President Trump's \"Operation Metro Surge.\"",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-15T12:56:00+00:00",
-          "fetched_at": "2026-12-16T01:12:08.428157+00:00",
+          "published_at": "2026-12-16T05:47:00+00:00",
+          "fetched_at": "2026-12-16T12:23:54.122085+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -383,469 +671,92 @@
       ]
     },
     {
-      "event_id": "evt_b243e3c030fa506c6b6d",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "event_id": "evt_e1e181a08e7d7c6e2b9d",
+      "title": "Pakistan: 10 dead in Balochistan militant attack, army says",
       "category": "军事安全",
-      "score": 70.1,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 18.9,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-15T19:58:29+00:00",
-      "last_updated": "2026-12-15T21:32:38+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "BBC World"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "russia",
-        "ukraine",
-        "war",
-        "prisoners",
-        "belarus",
-        "exchange",
-        "free",
-        "released"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的军事安全事件为“Russia and Ukraine begin largest prisoner exchange of the war”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Russia",
-          "Ukraine"
-        ],
-        "latest_progress": [
-          "12月15日 21:32 UTC，BBC World报道：“Russia and Ukraine begin largest prisoner exchange of the war”。",
-          "12月15日 19:58 UTC，Al Jazeera报道：“Russia and Ukraine free 1,000 prisoners of war”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_eaa59613200b90a2d49f",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_campaign=rss&at_medium=RSS",
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-15T21:32:38+00:00",
-          "fetched_at": "2026-12-16T01:12:08.272259+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "article_id": "art_f8d3bf7f1a9abd73da8c",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
-          "title": "Russia and Ukraine free 1,000 prisoners of war",
-          "summary": "Russia and Ukraine released 1,000 prisoners of war in Belarus following mediation by the US and the UAE.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-15T19:58:29+00:00",
-          "fetched_at": "2026-12-16T01:12:08.752936+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_3ebb7f6bc39960e4065b",
-      "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
-      "category": "科技AI",
-      "score": 68.0,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 20.4,
-        "credibility": 9.8,
-        "impact": 9.8,
-        "velocity": 4.9
-      },
-      "first_seen": "2026-12-15T17:16:00+00:00",
-      "last_updated": "2026-12-15T23:24:19+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "g20",
-        "ukraine",
-        "final",
-        "doral",
-        "declaration'",
-        "summit",
-        "miami",
-        "intelligence"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的科技AI事件为“Ukraine, AI, energy security dominate final day of G20 discussions”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
-        "participants": [
-          "Ukraine",
-          "AI",
-          "No",
-          "Doral Declaration"
-        ],
-        "latest_progress": [
-          "12月15日 23:24 UTC，Al Jazeera报道：“Ukraine, AI, energy security dominate final day of G20 discussions”。",
-          "12月15日 17:16 UTC，DW Top Stories报道：“G20: No mention of Ukraine in final 'Doral Declaration'”。"
-        ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
-        "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_2087ebfacc714d8f7864",
-          "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
-          "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
-          "summary": "Ukraine was a focus of the G20 summit despite being excluded from the two-day meeting of global leaders in Miami.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-15T23:24:19+00:00",
-          "fetched_at": "2026-12-16T01:12:08.751992+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_cc206034caed1039138d",
-          "url": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-top-1022-rdf",
-          "title": "G20: No mention of Ukraine in final 'Doral Declaration'",
-          "summary": "The White House has posted a 'Doral Declaration' as the G20 summit winds down in Miami, with much of it focusing on the potential of artificial intelligence, referred in the text as \"Super Intelligence.\" DW has more.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-15T17:16:00+00:00",
-          "fetched_at": "2026-12-16T01:12:08.427724+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_684f08153acf1917549b",
-      "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
-      "category": "国际政治",
-      "score": 66.4,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 17.1,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-15T18:22:58+00:00",
-      "last_updated": "2026-12-15T19:10:18+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "BBC World"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "january",
-        "trump",
-        "bbc",
-        "defamation",
-        "lawsuit",
-        "president",
-        "sit",
-        "deposition"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的国际政治事件为“Trump to sit for deposition in BBC defamation lawsuit starting January 19”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Trump",
-          "BBC",
-          "January"
-        ],
-        "latest_progress": [
-          "12月15日 19:10 UTC，Al Jazeera报道：“Trump to sit for deposition in BBC defamation lawsuit starting January 19”。",
-          "12月15日 18:22 UTC，BBC World报道：“Trump agrees to answer questions under oath in BBC defamation lawsuit”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_88a975ca53fcef7607f7",
-          "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
-          "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
-          "summary": "The US president is seeking $10bn in damages over a documentary about the January 6, 2021 attack on the US Capitol.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-15T19:10:18+00:00",
-          "fetched_at": "2026-12-16T01:12:08.753198+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_034a16f39a4525125443",
-          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_campaign=rss&at_medium=RSS",
-          "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-          "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-15T18:22:58+00:00",
-          "fetched_at": "2026-12-16T01:12:08.272403+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_3ef6fab53943799e34cd",
-      "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-      "category": "军事安全",
-      "score": 66.2,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.1,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-15T21:24:55+00:00",
-      "last_updated": "2026-12-16T00:11:02+00:00",
-      "source_count": 1,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "sudan",
-        "war",
-        "ethiopia",
-        "along",
-        "border",
-        "could",
-        "spill",
-        "wider"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“Could Sudan’s war spill into a wider conflict in the Horn of Africa?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Sudan",
-          "Could Sudan",
-          "Horn",
-          "Africa"
-        ],
-        "latest_progress": [
-          "12月16日 00:11 UTC，Al Jazeera报道：“How is Sudan’s war testing regional alliances?”。",
-          "12月15日 21:24 UTC，Al Jazeera报道：“Could Sudan’s war spill into a wider conflict in the Horn of Africa?”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_d5ff23cc864b0a957533",
-          "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
-          "title": "How is Sudan’s war testing regional alliances?",
-          "summary": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-16T00:11:02+00:00",
-          "fetched_at": "2026-12-16T01:12:08.751490+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_c54e07363478c826b391",
-          "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss",
-          "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-          "summary": "Sudan accuses Ethiopia of backing an RSF build-up along its border as Egypt warns that its own security is at stake.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-15T21:24:55+00:00",
-          "fetched_at": "2026-12-16T01:12:08.752683+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_8dc7d333ed882b8a37ef",
-      "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
-      "category": "国际政治",
-      "score": 62.7,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 19.6,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-15T18:28:23+00:00",
-      "last_updated": "2026-12-15T22:23:41+00:00",
-      "source_count": 1,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "trump",
-        "turkiye",
-        "f-35s",
-        "all",
-        "set",
-        "get",
-        "g20",
-        "purchase"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的国际政治事件为“Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Trump",
-          "Erdogan",
-          "Turkiye",
-          "What"
-        ],
-        "latest_progress": [
-          "12月15日 22:23 UTC，Al Jazeera报道：“Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?”。",
-          "12月15日 18:28 UTC，Al Jazeera报道：“Trump says Turkiye’s purchase of F-35s ‘all set to go’”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_02b75b96b3794e7dc49d",
-          "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
-          "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
-          "summary": "Reversing a decision from his first term, Trump says at the G20 that Ankara will get F-35s and F-16s 'quickly'.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-15T22:23:41+00:00",
-          "fetched_at": "2026-12-16T01:12:08.752265+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_1b8536a13a8d1512c3cd",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
-          "title": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
-          "summary": "US President Donald Trump says a long-delayed deal to sell Turkiye F-35 and F-16 fighter jets is ‘all set to go’.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-15T18:28:23+00:00",
-          "fetched_at": "2026-12-16T01:12:08.753438+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_531e20bf5896cd1200f3",
-      "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-      "category": "军事安全",
-      "score": 62.0,
+      "score": 60.4,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.9,
-        "credibility": 10.0,
+        "recency": 19.8,
+        "credibility": 9.5,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-16T00:00:00+00:00",
-      "last_updated": "2026-12-16T00:00:00+00:00",
+      "first_seen": "2026-12-16T09:54:00+00:00",
+      "last_updated": "2026-12-16T09:54:00+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "pakistan",
+        "balochistan",
+        "attack",
+        "dead",
+        "militant",
+        "army",
+        "accused",
+        "arch-rival"
+      ],
+      "analysis": {
+        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的军事安全事件为“Pakistan: 10 dead in Balochistan militant attack, army says”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Pakistan",
+          "Balochistan"
+        ],
+        "latest_progress": [
+          "12月16日 09:54 UTC，DW Top Stories报道：“Pakistan: 10 dead in Balochistan militant attack, army says”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_cbe49885871160654563",
+          "url": "https://www.dw.com/en/pakistan-10-dead-in-balochistan-militant-attack-army-says/a-80237540?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/pakistan-10-dead-in-balochistan-militant-attack-army-says/a-80237540?maca=en-rss-en-top-1022-rdf",
+          "title": "Pakistan: 10 dead in Balochistan militant attack, army says",
+          "summary": "Pakistan has accused arch-rival India of orchestrating the attack, calling the militants in Balochistan province \"Indian-sponsored terrorists.\"",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-16T09:54:00+00:00",
+          "fetched_at": "2026-12-16T12:23:54.121614+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_0fd8165684fdbcf9e079",
+      "title": "Japan’s yen continues slide, nearing low that triggered intervention",
+      "category": "经济金融",
+      "score": 59.4,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.7,
+        "credibility": 10.0,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-16T09:44:09+00:00",
+      "last_updated": "2026-12-16T09:44:09+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
@@ -855,25 +766,94 @@
         "Middle East"
       ],
       "keywords": [
-        "break",
-        "blockade",
-        "iran",
-        "war",
-        "tehran",
-        "moves",
-        "orders",
-        "out"
+        "low",
+        "japan",
+        "yen",
+        "continues",
+        "slide",
+        "nearing",
+        "triggered",
+        "intervention"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Iran war live: Tehran moves to ‘break’ US blockade as orders go out”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的经济金融事件为“Japan’s yen continues slide, nearing low that triggered intervention”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
         "participants": [
-          "Iran",
-          "Tehran",
-          "US"
+          "Japan"
         ],
         "latest_progress": [
-          "12月16日 00:00 UTC，Al Jazeera报道：“Iran war live: Tehran moves to ‘break’ US blockade as orders go out”。"
+          "12月16日 09:44 UTC，Al Jazeera报道：“Japan’s yen continues slide, nearing low that triggered intervention”。"
+        ],
+        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
+        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
+        "watch_indicators": [
+          "央行与财政部门表态",
+          "通胀和就业数据",
+          "利率、汇率与资金流向"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_ebd1748075021d3827d4",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
+          "title": "Japan’s yen continues slide, nearing low that triggered intervention",
+          "summary": "Currency sinks below 162 per dollar, close to 40-year low that prompted joint US-Japanese response.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-16T09:44:09+00:00",
+          "fetched_at": "2026-12-16T12:23:54.523734+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_3d5b9d446b236b53a70c",
+      "title": "邓雪霏 ： 持续筑牢国家粮食安全 压舱石 _ 观点评论 _ 财经 _ 中金在线",
+      "category": "军事安全",
+      "score": 59.1,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 16.5,
+        "credibility": 7.5,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-16T05:30:00+00:00",
+      "last_updated": "2026-12-16T05:30:00+00:00",
+      "source_count": 1,
+      "article_count": 2,
+      "sources": [
+        "news.cnfol.com"
+      ],
+      "regions": [
+        "China"
+      ],
+      "keywords": [
+        "观点",
+        "点评",
+        "评论",
+        "财经",
+        "中金",
+        "金在",
+        "在线",
+        "邓雪"
+      ],
+      "analysis": {
+        "what_happened": "据news.cnfol.com等来源的2篇报道，当前关注的军事安全事件为“邓雪霏 ： 持续筑牢国家粮食安全 压舱石 _ 观点评论 _ 财经 _ 中金在线”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "news.cnfol.com"
+        ],
+        "latest_progress": [
+          "12月16日 05:30 UTC，news.cnfol.com报道：“邓雪霏 ： 持续筑牢国家粮食安全 压舱石 _ 观点评论 _ 财经 _ 中金在线”。",
+          "12月16日 05:30 UTC，news.cnfol.com报道：“全球贸易深度调整中再创新高 _ 观点评论 _ 财经 _ 中金在线”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -886,68 +866,80 @@
       },
       "articles": [
         {
-          "article_id": "art_b69ef38ed0c62c4561f9",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-          "title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-          "summary": "Iran's security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-16T00:00:00+00:00",
-          "fetched_at": "2026-12-16T01:12:08.751690+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
+          "article_id": "art_97030cea5c7affa8ef6c",
+          "url": "https://news.cnfol.com/guandianpinglun/20261216/32447741.shtml",
+          "canonical_url": "https://news.cnfol.com/guandianpinglun/20261216/32447741.shtml",
+          "title": "邓雪霏 ： 持续筑牢国家粮食安全 压舱石 _ 观点评论 _ 财经 _ 中金在线",
+          "summary": "",
+          "source": "news.cnfol.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-16T05:30:00+00:00",
+          "fetched_at": "2026-12-16T12:22:42.680448+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": "https://images.cnfol.com/wx.jpg"
+        },
+        {
+          "article_id": "art_215a0c347795746dd869",
+          "url": "https://news.cnfol.com/guandianpinglun/20261216/32447738.shtml",
+          "canonical_url": "https://news.cnfol.com/guandianpinglun/20261216/32447738.shtml",
+          "title": "全球贸易深度调整中再创新高 _ 观点评论 _ 财经 _ 中金在线",
+          "summary": "",
+          "source": "news.cnfol.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-16T05:30:00+00:00",
+          "fetched_at": "2026-12-16T12:22:42.681399+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": "https://images.cnfol.com/wx.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_3017beafd6a9234a68c4",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "event_id": "evt_2b029eccaa64fdf3551e",
+      "title": "Tribal protesters demanding land and jobs storm India state parliament",
       "category": "国际政治",
-      "score": 61.0,
+      "score": 59.0,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
+        "coverage": 6.9,
+        "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 15.7,
-        "credibility": 9.8,
+        "recency": 19.9,
+        "credibility": 10.0,
         "impact": 11.0,
-        "velocity": 3.8
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-15T09:11:00+00:00",
-      "last_updated": "2026-12-15T17:02:38+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-16T10:02:47+00:00",
+      "last_updated": "2026-12-16T10:02:47+00:00",
+      "source_count": 1,
+      "article_count": 1,
       "sources": [
-        "BBC World",
-        "DW Top Stories"
+        "Al Jazeera"
       ],
       "regions": [
-        "Europe"
+        "Middle East"
       ],
       "keywords": [
-        "saxony-anhalt",
-        "afd",
-        "premier",
-        "ulrich",
-        "siegmund",
-        "first",
-        "state",
-        "establish"
+        "protesters",
+        "tribal",
+        "demanding",
+        "land",
+        "jobs",
+        "storm",
+        "india",
+        "state"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“AfD premier plans office to organise 'remigration' from eastern German state”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“Tribal protesters demanding land and jobs storm India state parliament”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "German",
-          "Saxony",
-          "Anhalt"
+          "Tribal",
+          "India"
         ],
         "latest_progress": [
-          "12月15日 17:02 UTC，BBC World报道：“AfD premier plans office to organise 'remigration' from eastern German state”。",
-          "12月15日 09:11 UTC，DW Top Stories报道：“Saxony-Anhalt: AfD premier to establish 'remigration office'”。"
+          "12月16日 10:02 UTC，Al Jazeera报道：“Tribal protesters demanding land and jobs storm India state parliament”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -960,33 +952,91 @@
       },
       "articles": [
         {
-          "article_id": "art_051a859871f4e3619698",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_campaign=rss&at_medium=RSS",
-          "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-          "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-          "source": "BBC World",
+          "article_id": "art_e9c634410254a6ae2177",
+          "url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+          "title": "Tribal protesters demanding land and jobs storm India state parliament",
+          "summary": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-15T17:02:38+00:00",
-          "fetched_at": "2026-12-16T01:12:08.272622+00:00",
+          "published_at": "2026-12-16T10:02:47+00:00",
+          "fetched_at": "2026-12-16T12:23:54.523422+00:00",
           "language": "en",
-          "region": "Europe",
+          "region": "Middle East",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg"
-        },
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_b2c56c5d08c5cdf1af65",
+      "title": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
+      "category": "国际政治",
+      "score": 59.0,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.9,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-16T10:01:50+00:00",
+      "last_updated": "2026-12-16T10:01:50+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "dodik",
+        "republika",
+        "srpska",
+        "igor",
+        "becomes",
+        "bosnia",
+        "father",
+        "ouster"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Igor Dodik",
+          "PM",
+          "Bosnia",
+          "Republika Srpska"
+        ],
+        "latest_progress": [
+          "12月16日 10:01 UTC，Al Jazeera报道：“Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
         {
-          "article_id": "art_87bd6274c90f9261a258",
-          "url": "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/saxony-anhalt-afd-premier-to-establish-remigration-office/live-80226710?maca=en-rss-en-top-1022-rdf",
-          "title": "Saxony-Anhalt: AfD premier to establish 'remigration office'",
-          "summary": "Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW followed events in Magdeburg as they unfolded.",
-          "source": "DW Top Stories",
+          "article_id": "art_14ce425f32cedaaa9e2d",
+          "url": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
+          "title": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
+          "summary": "Republika Srpska’s parliament voted Dodik into office, two months after he claimed victory in a general election.",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-15T09:11:00+00:00",
-          "fetched_at": "2026-12-16T01:12:08.428692+00:00",
+          "published_at": "2026-12-16T10:01:50+00:00",
+          "fetched_at": "2026-12-16T12:23:54.523525+00:00",
           "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
         }
       ]
