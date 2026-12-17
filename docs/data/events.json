@@ -1,40 +1,31 @@
 {
-  "generated_at": "2026-12-16T21:44:48.941154+00:00",
+  "generated_at": "2026-12-17T02:24:07.979331+00:00",
   "event_count": 10,
   "run": {
-    "status": "partial",
-    "articles_fetched": 83,
-    "articles_unique": 83,
-    "errors": [
-      {
-        "source": "GDELT: (conflict OR election OR economy OR technolog",
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
-      },
-      {
-        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
-      }
-    ]
+    "status": "success",
+    "articles_fetched": 184,
+    "articles_unique": 176,
+    "errors": []
   },
   "events": [
     {
-      "event_id": "evt_33f116bfe21f8107efd7",
+      "event_id": "evt_d54e8a9e41d6ab65d35a",
       "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "category": "军事安全",
-      "score": 78.6,
+      "score": 82.4,
       "score_breakdown": {
-        "coverage": 13.9,
+        "coverage": 17.9,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 21.1,
-        "credibility": 9.8,
+        "recency": 20.8,
+        "credibility": 9.9,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-16T15:42:52+00:00",
-      "last_updated": "2026-12-16T20:46:34+00:00",
+      "first_seen": "2026-12-16T16:30:00+00:00",
+      "last_updated": "2026-12-17T01:00:52+00:00",
       "source_count": 3,
-      "article_count": 3,
+      "article_count": 5,
       "sources": [
         "Al Jazeera",
         "BBC World",
@@ -47,29 +38,30 @@
       "keywords": [
         "syria",
         "israeli",
-        "military",
-        "artillery",
+        "peacekeepers",
+        "strike",
         "killed",
-        "inadvertently",
-        "facility",
+        "four",
+        "artillery",
         "southern"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的5篇报道，当前关注的军事安全事件为“Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
           "Four",
           "UN",
           "Israeli",
           "Syria",
+          "Outrage",
+          "What",
           "Several",
-          "Nepal",
-          "Syria Israeli"
+          "Nepal"
         ],
         "latest_progress": [
-          "12月16日 20:46 UTC，BBC World报道：“Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says”。",
-          "12月16日 16:30 UTC，DW Top Stories报道：“Several UN peacekeepers from Nepal killed in Israeli strike in Syria”。",
-          "12月16日 15:42 UTC，Al Jazeera报道：“Israeli military ‘inadvertently’ fires on UN facility in southern Syria”。"
+          "12月17日 01:00 UTC，BBC World报道：“Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says”。",
+          "12月17日 00:24 UTC，Al Jazeera报道：“Israeli attack on UN troops raises questions over Syria mission”。",
+          "12月17日 00:21 UTC，Al Jazeera报道：“Outrage after Israeli strike on UN facility in Syria kills four”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -89,12 +81,57 @@
           "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-16T20:46:34+00:00",
-          "fetched_at": "2026-12-16T21:44:47.622786+00:00",
+          "published_at": "2026-12-17T01:00:52+00:00",
+          "fetched_at": "2026-12-17T02:24:05.926353+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "article_id": "art_b9080d1313093fb04123",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+          "title": "Israeli attack on UN troops raises questions over Syria mission",
+          "summary": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-17T00:24:27+00:00",
+          "fetched_at": "2026-12-17T02:24:06.651130+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_3c965a68722650e85ebc",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+          "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+          "summary": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-17T00:21:08+00:00",
+          "fetched_at": "2026-12-17T02:24:06.651316+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_1f21b1503fdf162fd2e3",
+          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+          "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+          "summary": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-16T20:08:52+00:00",
+          "fetched_at": "2026-12-17T02:24:06.652432+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
         },
         {
           "article_id": "art_72d7dff93c07eee68fd3",
@@ -105,25 +142,10 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-16T16:30:00+00:00",
-          "fetched_at": "2026-12-16T21:44:47.702968+00:00",
+          "fetched_at": "2026-12-17T02:24:06.258612+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_0532dc63ea10d7827ce0",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
-          "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
-          "summary": "The ⁠Israeli ⁠military says its forces fired an artillery ⁠shell that “inadvertently” struck a UN facility in Syria.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-16T15:42:52+00:00",
-          "fetched_at": "2026-12-16T21:44:47.930654+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
           "image_url": null
         }
       ]
@@ -132,20 +154,20 @@
       "event_id": "evt_2b2c259963a38f1a5bf3",
       "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
       "category": "国际政治",
-      "score": 77.3,
+      "score": 78.1,
       "score_breakdown": {
-        "coverage": 13.9,
+        "coverage": 16.1,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 21.7,
-        "credibility": 9.8,
+        "recency": 20.2,
+        "credibility": 9.9,
         "impact": 11.0,
         "velocity": 5.0
       },
       "first_seen": "2026-12-16T19:34:00+00:00",
-      "last_updated": "2026-12-16T21:25:11+00:00",
+      "last_updated": "2026-12-17T00:24:05+00:00",
       "source_count": 3,
-      "article_count": 3,
+      "article_count": 4,
       "sources": [
         "Al Jazeera",
         "BBC World",
@@ -157,28 +179,29 @@
       ],
       "keywords": [
         "court",
+        "supreme",
         "jean",
         "carroll",
-        "supreme",
-        "hear",
         "trump",
-        "appeal",
-        "case"
+        "review",
+        "hear",
+        "president"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的国际政治事件为“US Supreme Court to review DOJ push to shield Trump from defamation verdict”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的4篇报道，当前关注的国际政治事件为“US Supreme Court to review DOJ push to shield Trump from defamation verdict”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
           "US",
           "Supreme Court",
-          "Trump",
+          "New Jersey",
           "Jean Carroll",
+          "Trump",
           "DOJ"
         ],
         "latest_progress": [
-          "12月16日 21:25 UTC，BBC World报道：“US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case”。",
-          "12月16日 20:59 UTC，Al Jazeera报道：“US Supreme Court to review DOJ push to shield Trump from defamation verdict”。",
-          "12月16日 19:34 UTC，DW Top Stories报道：“US Supreme Court to hear Trump appeal in E. Jean Carroll case”。"
+          "12月17日 00:24 UTC，Al Jazeera报道：“US Supreme Court takes up New Jersey magazine cap in major gun-rights test”。",
+          "12月16日 21:50 UTC，BBC World报道：“US Supreme Court to review E Jean Carroll judgement against Trump”。",
+          "12月16日 20:59 UTC，Al Jazeera报道：“US Supreme Court to review DOJ push to shield Trump from defamation verdict”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -191,15 +214,30 @@
       },
       "articles": [
         {
+          "article_id": "art_9f98cfee611f5ea5e0f7",
+          "url": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
+          "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+          "summary": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-17T00:24:05+00:00",
+          "fetched_at": "2026-12-17T02:24:06.651224+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
           "article_id": "art_41bc622aa5c53daf5f91",
           "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
           "canonical_url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_campaign=rss&at_medium=RSS",
-          "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
           "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-16T21:25:11+00:00",
-          "fetched_at": "2026-12-16T21:44:47.623150+00:00",
+          "published_at": "2026-12-16T21:50:42+00:00",
+          "fetched_at": "2026-12-17T02:24:05.926660+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -214,7 +252,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-16T20:59:38+00:00",
-          "fetched_at": "2026-12-16T21:44:47.927511+00:00",
+          "fetched_at": "2026-12-17T02:24:06.652186+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -229,7 +267,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-16T19:34:00+00:00",
-          "fetched_at": "2026-12-16T21:44:47.702423+00:00",
+          "fetched_at": "2026-12-17T02:24:06.258326+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -238,23 +276,113 @@
       ]
     },
     {
-      "event_id": "evt_46687afe2c3d6b422fdb",
-      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-      "category": "国际政治",
-      "score": 75.8,
+      "event_id": "evt_e513c95360af021e9e28",
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "category": "军事安全",
+      "score": 70.5,
       "score_breakdown": {
-        "coverage": 16.1,
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 19.6,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-16T17:45:34+00:00",
+      "last_updated": "2026-12-16T23:35:16+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "BBC World",
+        "NPR World"
+      ],
+      "regions": [
+        "Europe",
+        "North America"
+      ],
+      "keywords": [
+        "prisoners",
+        "cuba",
+        "political",
+        "including",
+        "pressure",
+        "releasing",
+        "more",
+        "than"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World、NPR World等来源的2篇报道，当前关注的军事安全事件为“Cuba says it is releasing more than 700 prisoners ahead of Christmas”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Cuba",
+          "Trump",
+          "Christmas"
+        ],
+        "latest_progress": [
+          "12月16日 23:35 UTC，NPR World报道：“Cuba frees 700 prisoners as Trump turns up pressure”。",
+          "12月16日 17:45 UTC，BBC World报道：“Cuba says it is releasing more than 700 prisoners ahead of Christmas”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_ed79f47f237d832c4d8a",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+          "canonical_url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+          "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+          "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-16T23:35:16+00:00",
+          "fetched_at": "2026-12-17T02:24:06.432571+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_78502c411560a80586f2",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_campaign=rss&at_medium=RSS",
+          "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+          "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-16T17:45:34+00:00",
+          "fetched_at": "2026-12-17T02:24:05.926935+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_4be80ae7fa67a121532f",
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "category": "国际政治",
+      "score": 70.2,
+      "score_breakdown": {
+        "coverage": 13.9,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 20.0,
-        "credibility": 9.8,
+        "recency": 16.5,
+        "credibility": 9.7,
         "impact": 11.0,
-        "velocity": 3.1
+        "velocity": 3.3
       },
-      "first_seen": "2026-12-16T00:07:01+00:00",
+      "first_seen": "2026-12-16T05:47:00+00:00",
       "last_updated": "2026-12-16T19:26:16+00:00",
       "source_count": 3,
-      "article_count": 4,
+      "article_count": 3,
       "sources": [
         "BBC World",
         "DW Top Stories",
@@ -265,28 +393,27 @@
         "North America"
       ],
       "keywords": [
-        "agent",
-        "charged",
-        "murder",
         "alex",
+        "charged",
+        "agent",
         "pretti",
+        "murder",
         "killing",
-        "immigration",
-        "death"
+        "killed",
+        "pretti's"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的4篇报道，当前关注的国际政治事件为“Minnesota seeks arrest of immigration agent charged over Alex Pretti's death”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的3篇报道，当前关注的国际政治事件为“US immigration agent charged in Alex Pretti's death continues to avoid arrest”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Minnesota",
+          "US",
           "Alex Pretti",
           "Officer",
           "And",
-          "US",
           "ICE"
         ],
         "latest_progress": [
-          "12月16日 19:26 UTC，BBC World报道：“Minnesota seeks arrest of immigration agent charged over Alex Pretti's death”。",
+          "12月16日 19:26 UTC，BBC World报道：“US immigration agent charged in Alex Pretti's death continues to avoid arrest”。",
           "12月16日 12:21 UTC，NPR World报道：“Officer charged with murder in death of Alex Pretti. And, takeaways from G20”。",
           "12月16日 05:47 UTC，DW Top Stories报道：“US: ICE agent who killed Alex Pretti charged with murder”。"
         ],
@@ -304,12 +431,12 @@
           "article_id": "art_25ce72d15abd4c784f3f",
           "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
           "canonical_url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_campaign=rss&at_medium=RSS",
-          "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+          "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
           "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-16T19:26:16+00:00",
-          "fetched_at": "2026-12-16T21:44:47.623485+00:00",
+          "fetched_at": "2026-12-17T02:24:05.926836+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -324,7 +451,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-16T12:21:39+00:00",
-          "fetched_at": "2026-12-16T21:44:47.803948+00:00",
+          "fetched_at": "2026-12-17T02:24:06.432862+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -339,135 +466,9 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-16T05:47:00+00:00",
-          "fetched_at": "2026-12-16T21:44:47.704617+00:00",
+          "fetched_at": "2026-12-17T02:24:06.259537+00:00",
           "language": "en",
           "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_e3c24ef143136ef51daf",
-          "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_campaign=rss&at_medium=RSS",
-          "title": "US immigration agent charged with murder over Alex Pretti shooting",
-          "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-16T00:07:01+00:00",
-          "fetched_at": "2026-12-16T21:44:47.625026+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1190/live/aa8fc810-f8d8-11f1-8709-8773894d26e4.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_b7501682cd222cda42fc",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "category": "国际政治",
-      "score": 72.2,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 7.5,
-        "recency": 17.2,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 2.0
-      },
-      "first_seen": "2026-12-15T17:01:00+00:00",
-      "last_updated": "2026-12-16T15:47:14+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "NPR World"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East",
-        "North America"
-      ],
-      "keywords": [
-        "g20",
-        "summit",
-        "trump",
-        "meet",
-        "viral",
-        "moments",
-        "year",
-        "takeaways"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、NPR World等来源的3篇报道，当前关注的国际政治事件为“Trump closes G20 summit saying Putin wants a deal, but Zelensky does not”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Beyond",
-          "Viral",
-          "Trump",
-          "Putin",
-          "Zelensky",
-          "Takeaways"
-        ],
-        "latest_progress": [
-          "12月16日 15:47 UTC，Al Jazeera报道：“Beyond politics: Viral moments from this year’s G20 summit”。",
-          "12月16日 10:02 UTC，BBC World报道：“Trump closes G20 summit saying Putin wants a deal, but Zelensky does not”。",
-          "12月15日 17:01 UTC，NPR World报道：“Takeaways from the Trump-hosted G20 summit”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_e968f3e9181a72845472",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
-          "title": "Beyond politics: Viral moments from this year’s G20 summit",
-          "summary": "G20 summits are never short of viral moments as world leaders meet, greet, and interact. This year was no exception.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-16T15:47:14+00:00",
-          "fetched_at": "2026-12-16T21:44:47.930495+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_86f6e2c512bc50b987bf",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_campaign=rss&at_medium=RSS",
-          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-16T10:02:36+00:00",
-          "fetched_at": "2026-12-16T21:44:47.624732+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg"
-        },
-        {
-          "article_id": "art_a4e201268fa112134344",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-          "canonical_url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-          "title": "Takeaways from the Trump-hosted G20 summit",
-          "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-15T17:01:00+00:00",
-          "fetched_at": "2026-12-16T21:44:47.804426+00:00",
-          "language": "en",
-          "region": "North America",
           "source_weight": 0.95,
           "image_url": null
         }
@@ -477,12 +478,12 @@
       "event_id": "evt_1243243eda84f786ee91",
       "title": "Pentagon approves first conscientious objector discharge of the Iran war",
       "category": "军事安全",
-      "score": 71.9,
+      "score": 68.1,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 21.4,
+        "recency": 17.6,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 4.6
@@ -539,7 +540,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-16T21:04:10+00:00",
-          "fetched_at": "2026-12-16T21:44:47.927319+00:00",
+          "fetched_at": "2026-12-17T02:24:06.652104+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -554,7 +555,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-16T14:31:00+00:00",
-          "fetched_at": "2026-12-16T21:44:47.703214+00:00",
+          "fetched_at": "2026-12-17T02:24:06.258746+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -563,148 +564,131 @@
       ]
     },
     {
-      "event_id": "evt_c78774b12591cb5cbb24",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "category": "国际政治",
-      "score": 67.3,
+      "event_id": "evt_14e350e8a718c1e0db53",
+      "title": "India-US trade deal: What's at stake for the Indian economy?",
+      "category": "经济金融",
+      "score": 65.2,
       "score_breakdown": {
-        "coverage": 16.1,
-        "source_diversity": 10.8,
+        "coverage": 13.9,
+        "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 11.8,
-        "credibility": 9.6,
-        "impact": 11.0,
-        "velocity": 2.9
+        "recency": 14.4,
+        "credibility": 8.8,
+        "impact": 11.7,
+        "velocity": 4.2
       },
-      "first_seen": "2026-12-15T10:16:20+00:00",
-      "last_updated": "2026-12-16T06:48:18+00:00",
-      "source_count": 3,
-      "article_count": 4,
+      "first_seen": "2026-12-16T05:30:00+00:00",
+      "last_updated": "2026-12-16T16:12:00+00:00",
+      "source_count": 2,
+      "article_count": 3,
       "sources": [
-        "BBC World",
         "DW Top Stories",
-        "NPR World"
+        "thehindu.com"
       ],
       "regions": [
         "Europe",
-        "North America"
+        "India"
       ],
       "keywords": [
-        "russia",
-        "ukraine",
-        "peace",
-        "trump",
-        "g20",
-        "video",
-        "address",
-        "summit"
+        "trade",
+        "india",
+        "deal",
+        "agreement",
+        "sees",
+        "focus",
+        "tech",
+        "energy"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的4篇报道，当前关注的国际政治事件为“G20 exposes rifts between Trump and allies on Russia”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据DW Top Stories、thehindu.com等来源的3篇报道，当前关注的经济金融事件为“India-US trade deal: What's at stake for the Indian economy?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
         "participants": [
-          "Russia",
-          "Ukraine",
-          "Trump",
-          "Russia Ukraine",
-          "Zelenskyy",
-          "Putin"
+          "European Union",
+          "India",
+          "US",
+          "What",
+          "Indian"
         ],
         "latest_progress": [
-          "12月16日 06:48 UTC，NPR World报道：“Russia and Ukraine say they've exchanged 500 prisoners from each side”。",
-          "12月16日 01:44 UTC，BBC World报道：“G20 exposes rifts between Trump and allies on Russia”。",
-          "12月15日 23:41 UTC，DW Top Stories报道：“Ukraine: Trump questions Zelenskyy's interest in Russia peace deal”。"
+          "12月16日 16:12 UTC，DW Top Stories报道：“European Union and India sign 'landmark' trade deal”。",
+          "12月16日 14:27 UTC，DW Top Stories报道：“India-US trade deal: What's at stake for the Indian economy?”。",
+          "12月16日 05:30 UTC，thehindu.com报道：“India sees focus on tech , energy in U . S . ties after concluding trade deal talks”。"
         ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
+        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
         "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
+          "央行与财政部门表态",
+          "通胀和就业数据",
+          "利率、汇率与资金流向"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_06fcf04ca7e7d9a92e97",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-          "canonical_url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-          "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-          "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-16T06:48:18+00:00",
-          "fetched_at": "2026-12-16T21:44:47.804116+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_3f47531a6c481fc7aca1",
-          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_campaign=rss&at_medium=RSS",
-          "title": "G20 exposes rifts between Trump and allies on Russia",
-          "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-16T01:44:27+00:00",
-          "fetched_at": "2026-12-16T21:44:47.625312+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg"
-        },
-        {
-          "article_id": "art_0401fbce797eb45449d2",
-          "url": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-top-1022-rdf",
-          "title": "Ukraine: Trump questions Zelenskyy's interest in Russia peace deal",
-          "summary": "US President Donald Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Russia and Ukraine held their biggest prisoner swap since the full-scale invasion in 2022.",
+          "article_id": "art_2a6c033f41440d8e9327",
+          "url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-top-1022-rdf",
+          "title": "European Union and India sign 'landmark' trade deal",
+          "summary": "The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-15T23:41:00+00:00",
-          "fetched_at": "2026-12-16T21:44:47.704855+00:00",
+          "published_at": "2026-12-16T16:12:00+00:00",
+          "fetched_at": "2026-12-17T02:24:06.258679+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
         },
         {
-          "article_id": "art_998d6a05c3b6c97bd762",
-          "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-          "canonical_url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-          "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-          "source": "NPR World",
+          "article_id": "art_cbaf64258c7d79c697b2",
+          "url": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-top-1022-rdf",
+          "title": "India-US trade deal: What's at stake for the Indian economy?",
+          "summary": "India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.",
+          "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-15T10:16:20+00:00",
-          "fetched_at": "2026-12-16T21:44:47.805030+00:00",
+          "published_at": "2026-12-16T14:27:00+00:00",
+          "fetched_at": "2026-12-17T02:24:06.258818+00:00",
           "language": "en",
-          "region": "North America",
+          "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
+        },
+        {
+          "article_id": "art_c697d1b7354b454c6cba",
+          "url": "https://www.thehindu.com/news/national/india-sees-focus-on-tech-energy-in-us-ties-after-concluding-trade-deal-talks/article71820991.ece",
+          "canonical_url": "https://www.thehindu.com/news/national/india-sees-focus-on-tech-energy-in-us-ties-after-concluding-trade-deal-talks/article71820991.ece",
+          "title": "India sees focus on tech , energy in U . S . ties after concluding trade deal talks",
+          "summary": "",
+          "source": "thehindu.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-16T05:30:00+00:00",
+          "fetched_at": "2026-12-17T02:23:50.222447+00:00",
+          "language": "English",
+          "region": "India",
+          "source_weight": 0.75,
+          "image_url": "https://th-i.thgim.com/public/incoming/qmagxr/article71821007.ece/alternates/LANDSCAPE_1200/2026-12-15T200128Z_1461886018_RC2J8PATVQHC_RTRMADP_3_G20-SUMMIT.JPG"
         }
       ]
     },
     {
-      "event_id": "evt_720437f0749b9823a96e",
-      "title": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
+      "event_id": "evt_f5993cbc6108315ca7b0",
+      "title": "Security Council fails to break deadlock over next UN secretary-general",
       "category": "军事安全",
-      "score": 65.7,
+      "score": 62.5,
       "score_breakdown": {
-        "coverage": 11.0,
+        "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.6,
+        "recency": 21.5,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-16T16:20:50+00:00",
-      "last_updated": "2026-12-16T20:08:52+00:00",
+      "first_seen": "2026-12-17T01:48:50+00:00",
+      "last_updated": "2026-12-17T01:48:50+00:00",
       "source_count": 1,
-      "article_count": 2,
+      "article_count": 1,
       "sources": [
         "Al Jazeera"
       ],
@@ -712,28 +696,24 @@
         "Middle East"
       ],
       "keywords": [
-        "israeli",
-        "syria",
-        "kills",
-        "four",
-        "peacekeepers",
-        "israel",
-        "strike",
-        "updates"
+        "security",
+        "council",
+        "fails",
+        "break",
+        "deadlock",
+        "next",
+        "secretary-general",
+        "wednesday's"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“Updates: Israeli shelling of UN position in Syria kills four peacekeepers”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Security Council fails to break deadlock over next UN secretary-general”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Israeli",
-          "UN",
-          "Syria",
-          "What",
-          "Updates"
+          "Security Council",
+          "UN"
         ],
         "latest_progress": [
-          "12月16日 20:08 UTC，Al Jazeera报道：“Israeli strike kills four UN peacekeepers in Syria: What we know”。",
-          "12月16日 16:20 UTC，Al Jazeera报道：“Updates: Israeli shelling of UN position in Syria kills four peacekeepers”。"
+          "12月17日 01:48 UTC，Al Jazeera报道：“Security Council fails to break deadlock over next UN secretary-general”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -746,30 +726,15 @@
       },
       "articles": [
         {
-          "article_id": "art_1f21b1503fdf162fd2e3",
-          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-          "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-          "summary": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
+          "article_id": "art_597d8c7a5ed15094afd7",
+          "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+          "title": "Security Council fails to break deadlock over next UN secretary-general",
+          "summary": "Wednesday's straw poll reflects divisions among the Security Council's five permanent members.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-16T20:08:52+00:00",
-          "fetched_at": "2026-12-16T21:44:47.928000+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_102841698b83feafbd7c",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-          "title": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
-          "summary": "The UN says it is investigating the incident described by Israel as 'inadvertent'.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-16T16:20:50+00:00",
-          "fetched_at": "2026-12-16T21:44:47.929750+00:00",
+          "published_at": "2026-12-17T01:48:50+00:00",
+          "fetched_at": "2026-12-17T02:24:06.650789+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -778,15 +743,149 @@
       ]
     },
     {
+      "event_id": "evt_3d5b9d446b236b53a70c",
+      "title": "邓雪霏 ： 持续筑牢国家粮食安全 压舱石 _ 观点评论 _ 财经 _ 中金在线",
+      "category": "军事安全",
+      "score": 62.3,
+      "score_breakdown": {
+        "coverage": 17.9,
+        "source_diversity": 7.2,
+        "region_diversity": 2.5,
+        "recency": 9.2,
+        "credibility": 7.5,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-16T05:30:00+00:00",
+      "last_updated": "2026-12-16T05:30:00+00:00",
+      "source_count": 2,
+      "article_count": 5,
+      "sources": [
+        "news.cnfol.com",
+        "qstheory.cn"
+      ],
+      "regions": [
+        "China"
+      ],
+      "keywords": [
+        "观点",
+        "点评",
+        "评论",
+        "财经",
+        "中金",
+        "金在",
+        "在线",
+        "立足"
+      ],
+      "analysis": {
+        "what_happened": "据news.cnfol.com、qstheory.cn等来源的5篇报道，当前关注的军事安全事件为“邓雪霏 ： 持续筑牢国家粮食安全 压舱石 _ 观点评论 _ 财经 _ 中金在线”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "news.cnfol.com",
+          "qstheory.cn"
+        ],
+        "latest_progress": [
+          "12月16日 05:30 UTC，news.cnfol.com报道：“邓雪霏 ： 持续筑牢国家粮食安全 压舱石 _ 观点评论 _ 财经 _ 中金在线”。",
+          "12月16日 05:30 UTC，news.cnfol.com报道：“全球贸易深度调整中再创新高 _ 观点评论 _ 财经 _ 中金在线”。",
+          "12月16日 05:30 UTC，news.cnfol.com报道：“王海军 ： 坚持系统观念增强物流体系韧性 _ 观点评论 _ 财经 _ 中金在线”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_97030cea5c7affa8ef6c",
+          "url": "https://news.cnfol.com/guandianpinglun/20261216/32447741.shtml",
+          "canonical_url": "https://news.cnfol.com/guandianpinglun/20261216/32447741.shtml",
+          "title": "邓雪霏 ： 持续筑牢国家粮食安全 压舱石 _ 观点评论 _ 财经 _ 中金在线",
+          "summary": "",
+          "source": "news.cnfol.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-16T05:30:00+00:00",
+          "fetched_at": "2026-12-17T02:23:50.221256+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": "https://images.cnfol.com/wx.jpg"
+        },
+        {
+          "article_id": "art_215a0c347795746dd869",
+          "url": "https://news.cnfol.com/guandianpinglun/20261216/32447738.shtml",
+          "canonical_url": "https://news.cnfol.com/guandianpinglun/20261216/32447738.shtml",
+          "title": "全球贸易深度调整中再创新高 _ 观点评论 _ 财经 _ 中金在线",
+          "summary": "",
+          "source": "news.cnfol.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-16T05:30:00+00:00",
+          "fetched_at": "2026-12-17T02:23:50.222047+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": "https://images.cnfol.com/wx.jpg"
+        },
+        {
+          "article_id": "art_e4896052b8bf4d45799a",
+          "url": "https://news.cnfol.com/guandianpinglun/20261216/32447740.shtml",
+          "canonical_url": "https://news.cnfol.com/guandianpinglun/20261216/32447740.shtml",
+          "title": "王海军 ： 坚持系统观念增强物流体系韧性 _ 观点评论 _ 财经 _ 中金在线",
+          "summary": "",
+          "source": "news.cnfol.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-16T05:30:00+00:00",
+          "fetched_at": "2026-12-17T02:24:05.631345+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": "https://images.cnfol.com/wx.jpg"
+        },
+        {
+          "article_id": "art_9c2ba374a325bd651bfb",
+          "url": "https://news.cnfol.com/guandianpinglun/20261216/32447739.shtml",
+          "canonical_url": "https://news.cnfol.com/guandianpinglun/20261216/32447739.shtml",
+          "title": "立足百年变局推进高水平对外开放 _ 观点评论 _ 财经 _ 中金在线",
+          "summary": "",
+          "source": "news.cnfol.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-16T05:30:00+00:00",
+          "fetched_at": "2026-12-17T02:24:05.631757+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": "https://images.cnfol.com/wx.jpg"
+        },
+        {
+          "article_id": "art_ce2cdbd4ade23ede672f",
+          "url": "https://www.qstheory.cn/20261216/9af3464b5a4f4923b034ad19f721b160/c.html",
+          "canonical_url": "https://www.qstheory.cn/20261216/9af3464b5a4f4923b034ad19f721b160/c.html",
+          "title": "立足百年变局推进高水平对外开放",
+          "summary": "",
+          "source": "qstheory.cn",
+          "source_type": "gdelt",
+          "published_at": "2026-12-16T05:30:00+00:00",
+          "fetched_at": "2026-12-17T02:24:05.632144+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": null
+        }
+      ]
+    },
+    {
       "event_id": "evt_d138616dfb1bee7e57ed",
       "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
       "category": "军事安全",
-      "score": 64.6,
+      "score": 61.8,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 2.5,
-        "recency": 16.2,
+        "recency": 13.3,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
@@ -845,7 +944,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-16T14:22:58+00:00",
-          "fetched_at": "2026-12-16T21:44:47.622982+00:00",
+          "fetched_at": "2026-12-17T02:24:05.926471+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -856,11 +955,11 @@
           "url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-top-1022-rdf",
           "canonical_url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-top-1022-rdf",
           "title": "Ukraine: US hails record prisoner swap as Russia's strikes continue",
-          "summary": "US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace. Follow DW for the latest.",
+          "summary": "US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace.",
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-16T11:26:00+00:00",
-          "fetched_at": "2026-12-16T21:44:47.703612+00:00",
+          "fetched_at": "2026-12-17T02:24:06.258979+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -869,23 +968,23 @@
       ]
     },
     {
-      "event_id": "evt_5895c6c1196bcb471b4b",
-      "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
-      "category": "社会突发",
-      "score": 63.3,
+      "event_id": "evt_f69611d2175a45342a71",
+      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+      "category": "军事安全",
+      "score": 60.9,
       "score_breakdown": {
-        "coverage": 11.0,
+        "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 19.5,
+        "recency": 19.9,
         "credibility": 10.0,
-        "impact": 11.7,
+        "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-16T17:52:13+00:00",
-      "last_updated": "2026-12-16T18:53:17+00:00",
+      "first_seen": "2026-12-17T00:00:00+00:00",
+      "last_updated": "2026-12-17T00:00:00+00:00",
       "source_count": 1,
-      "article_count": 2,
+      "article_count": 1,
       "sources": [
         "Al Jazeera"
       ],
@@ -893,154 +992,49 @@
         "Middle East"
       ],
       "keywords": [
-        "gaza",
-        "conjoined",
-        "twins",
-        "palestinian",
-        "die",
-        "transfer",
-        "israeli",
-        "restrictions"
+        "houthi",
+        "attack",
+        "saudi",
+        "power",
+        "plant",
+        "limited",
+        "outage",
+        "iran"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的社会突发事件为“Palestinian conjoined twins die in Gaza amid shortage of medical supplies”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Iran war live: Houthi attack on Saudi power plant causes limited outage”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Conjoined",
-          "Israeli",
-          "Gaza",
-          "Palestinian"
+          "Iran",
+          "Houthi",
+          "Saudi"
         ],
         "latest_progress": [
-          "12月16日 18:53 UTC，Al Jazeera报道：“Conjoined babies die as Israeli restrictions delay Gaza evacuation”。",
-          "12月16日 17:52 UTC，Al Jazeera报道：“Palestinian conjoined twins die in Gaza amid shortage of medical supplies”。"
+          "12月17日 00:00 UTC，Al Jazeera报道：“Iran war live: Houthi attack on Saudi power plant causes limited outage”。"
         ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
         "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_2c972bc110f1b54c52e1",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
-          "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
-          "summary": "Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their transfer abroad for separation surgery",
+          "article_id": "art_7815d3d24942d34b1a7c",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+          "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+          "summary": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-16T18:53:17+00:00",
-          "fetched_at": "2026-12-16T21:44:47.928650+00:00",
+          "published_at": "2026-12-17T00:00:00+00:00",
+          "fetched_at": "2026-12-17T02:24:06.651493+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_4f216db02505664f70a4",
-          "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
-          "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
-          "summary": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-16T17:52:13+00:00",
-          "fetched_at": "2026-12-16T21:44:47.929596+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_a49cfd0e9ff9c0a59934",
-      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "category": "国际政治",
-      "score": 62.4,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 18.6,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 2.2
-      },
-      "first_seen": "2026-12-16T04:25:00+00:00",
-      "last_updated": "2026-12-16T17:45:34+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "prisoners",
-        "cuba",
-        "more",
-        "than",
-        "political",
-        "released",
-        "grant",
-        "presidential"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Cuba says it is releasing more than 700 prisoners ahead of Christmas”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Cuba",
-          "Christmas Cuba"
-        ],
-        "latest_progress": [
-          "12月16日 17:45 UTC，BBC World报道：“Cuba says it is releasing more than 700 prisoners ahead of Christmas”。",
-          "12月16日 04:25 UTC，DW Top Stories报道：“Cuba to grant presidential pardon to more than 700 prisoners”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_78502c411560a80586f2",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_campaign=rss&at_medium=RSS",
-          "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-          "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-16T17:45:34+00:00",
-          "fetched_at": "2026-12-16T21:44:47.623646+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg"
-        },
-        {
-          "article_id": "art_b341eae83c2bde8ddfd8",
-          "url": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-top-1022-rdf",
-          "title": "Cuba to grant presidential pardon to more than 700 prisoners",
-          "summary": "The Cuban government has not specified if political prisoners are among the people who will be released early.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-16T04:25:00+00:00",
-          "fetched_at": "2026-12-16T21:44:47.704736+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
           "image_url": null
         }
       ]
