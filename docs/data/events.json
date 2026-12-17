@@ -1,31 +1,36 @@
 {
-  "generated_at": "2026-12-17T02:24:07.979331+00:00",
+  "generated_at": "2026-12-17T09:48:30.234599+00:00",
   "event_count": 10,
   "run": {
-    "status": "success",
-    "articles_fetched": 184,
-    "articles_unique": 176,
-    "errors": []
+    "status": "partial",
+    "articles_fetched": 138,
+    "articles_unique": 138,
+    "errors": [
+      {
+        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
+      }
+    ]
   },
   "events": [
     {
-      "event_id": "evt_d54e8a9e41d6ab65d35a",
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "category": "军事安全",
-      "score": 82.4,
+      "event_id": "evt_9f783c1cc0937eba6252",
+      "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+      "category": "国际政治",
+      "score": 83.0,
       "score_breakdown": {
-        "coverage": 17.9,
+        "coverage": 19.5,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 20.8,
+        "recency": 21.7,
         "credibility": 9.9,
-        "impact": 13.0,
+        "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-16T16:30:00+00:00",
-      "last_updated": "2026-12-17T01:00:52+00:00",
+      "first_seen": "2026-12-17T05:09:15+00:00",
+      "last_updated": "2026-12-17T09:31:08+00:00",
       "source_count": 3,
-      "article_count": 5,
+      "article_count": 6,
       "sources": [
         "Al Jazeera",
         "BBC World",
@@ -36,32 +41,185 @@
         "Middle East"
       ],
       "keywords": [
-        "syria",
-        "israeli",
-        "peacekeepers",
-        "strike",
-        "killed",
-        "four",
-        "artillery",
-        "southern"
+        "bill",
+        "epstein",
+        "trump",
+        "minutes",
+        "files",
+        "veto",
+        "vetoes",
+        "before"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的5篇报道，当前关注的军事安全事件为“Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的6篇报道，当前关注的国际政治事件为“Watch: Moment Trump's Epstein files veto comes minutes before deadline”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Four",
-          "UN",
-          "Israeli",
-          "Syria",
-          "Outrage",
+          "Trump",
+          "Epstein",
           "What",
-          "Several",
-          "Nepal"
+          "Moment Trump",
+          "US",
+          "President Donald Trump"
         ],
         "latest_progress": [
-          "12月17日 01:00 UTC，BBC World报道：“Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says”。",
-          "12月17日 00:24 UTC，Al Jazeera报道：“Israeli attack on UN troops raises questions over Syria mission”。",
-          "12月17日 00:21 UTC，Al Jazeera报道：“Outrage after Israeli strike on UN facility in Syria kills four”。"
+          "12月17日 09:31 UTC，BBC World报道：“Trump vetoes Epstein files bill minutes before deadline”。",
+          "12月17日 09:22 UTC，Al Jazeera报道：“Trump vetoes Epstein files bill: What happens next?”。",
+          "12月17日 08:37 UTC，Al Jazeera报道：“Trump defends decision to veto Epstein bill”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_b659bdff53f1f00a380e",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_campaign=rss&at_medium=RSS",
+          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-17T09:31:08+00:00",
+          "fetched_at": "2026-12-17T09:48:28.697746+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "article_id": "art_d6d85b4b9cd2589c7602",
+          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
+          "title": "Trump vetoes Epstein files bill: What happens next?",
+          "summary": "If Congress can overturn Trump's veto, the bill will become law without the president's signature.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-17T09:22:55+00:00",
+          "fetched_at": "2026-12-17T09:48:29.138012+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_1d2c76783a771a64eaf3",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
+          "title": "Trump defends decision to veto Epstein bill",
+          "summary": "US President Donald Trump has vetoed a bill mandating the release of more Jeffrey Epstein files.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-17T08:37:10+00:00",
+          "fetched_at": "2026-12-17T09:48:29.138394+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_d8db87bca3dd2192dc1b",
+          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_campaign=rss&at_medium=RSS",
+          "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+          "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-17T07:52:54+00:00",
+          "fetched_at": "2026-12-17T09:48:28.699688+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ba5/live/a2b803d0-f9ed-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "article_id": "art_23894d9d48b06d381fba",
+          "url": "https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-top-1022-rdf",
+          "title": "US President Donald Trump vetoes Epstein files bill",
+          "summary": "Trump reportedly called the transparency bill unconstitutional and said it \"would harm victims and innocent witnesses.\"",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-17T07:06:00+00:00",
+          "fetched_at": "2026-12-17T09:48:28.998400+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_fe2f3907dd9fccdcdaad",
+          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+          "title": "Trump vetoes Epstein bill minutes before midnight deadline",
+          "summary": "The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-17T05:09:15+00:00",
+          "fetched_at": "2026-12-17T09:48:29.139660+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d54e8a9e41d6ab65d35a",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "category": "军事安全",
+      "score": 76.2,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 20.9,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 2.8
+      },
+      "first_seen": "2026-12-16T16:30:00+00:00",
+      "last_updated": "2026-12-17T08:35:06+00:00",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "peacekeepers",
+        "killed",
+        "israeli",
+        "syria",
+        "strike",
+        "artillery",
+        "hit",
+        "four"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Nepal",
+          "Israeli",
+          "UN",
+          "Syria Four",
+          "Syria",
+          "Several"
+        ],
+        "latest_progress": [
+          "12月17日 08:35 UTC，Al Jazeera报道：“Nepal demands probe after Israeli attack kills UN peacekeepers in Syria”。",
+          "12月17日 04:43 UTC，BBC World报道：“Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says”。",
+          "12月16日 16:30 UTC，DW Top Stories报道：“Several UN peacekeepers from Nepal killed in Israeli strike in Syria”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -74,6 +232,21 @@
       },
       "articles": [
         {
+          "article_id": "art_2e5be5a8e8654aa691b5",
+          "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+          "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+          "summary": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-17T08:35:06+00:00",
+          "fetched_at": "2026-12-17T09:48:29.138480+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
           "article_id": "art_9d0474ee0bf4b53a5eef",
           "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
           "canonical_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_campaign=rss&at_medium=RSS",
@@ -81,57 +254,12 @@
           "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-17T01:00:52+00:00",
-          "fetched_at": "2026-12-17T02:24:05.926353+00:00",
+          "published_at": "2026-12-17T04:43:02+00:00",
+          "fetched_at": "2026-12-17T09:48:28.698072+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "article_id": "art_b9080d1313093fb04123",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-          "title": "Israeli attack on UN troops raises questions over Syria mission",
-          "summary": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-17T00:24:27+00:00",
-          "fetched_at": "2026-12-17T02:24:06.651130+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_3c965a68722650e85ebc",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
-          "title": "Outrage after Israeli strike on UN facility in Syria kills four",
-          "summary": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-17T00:21:08+00:00",
-          "fetched_at": "2026-12-17T02:24:06.651316+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_1f21b1503fdf162fd2e3",
-          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-          "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-          "summary": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-16T20:08:52+00:00",
-          "fetched_at": "2026-12-17T02:24:06.652432+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
         },
         {
           "article_id": "art_72d7dff93c07eee68fd3",
@@ -142,420 +270,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-16T16:30:00+00:00",
-          "fetched_at": "2026-12-17T02:24:06.258612+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_2b2c259963a38f1a5bf3",
-      "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
-      "category": "国际政治",
-      "score": 78.1,
-      "score_breakdown": {
-        "coverage": 16.1,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 20.2,
-        "credibility": 9.9,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-16T19:34:00+00:00",
-      "last_updated": "2026-12-17T00:24:05+00:00",
-      "source_count": 3,
-      "article_count": 4,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "court",
-        "supreme",
-        "jean",
-        "carroll",
-        "trump",
-        "review",
-        "hear",
-        "president"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的4篇报道，当前关注的国际政治事件为“US Supreme Court to review DOJ push to shield Trump from defamation verdict”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "US",
-          "Supreme Court",
-          "New Jersey",
-          "Jean Carroll",
-          "Trump",
-          "DOJ"
-        ],
-        "latest_progress": [
-          "12月17日 00:24 UTC，Al Jazeera报道：“US Supreme Court takes up New Jersey magazine cap in major gun-rights test”。",
-          "12月16日 21:50 UTC，BBC World报道：“US Supreme Court to review E Jean Carroll judgement against Trump”。",
-          "12月16日 20:59 UTC，Al Jazeera报道：“US Supreme Court to review DOJ push to shield Trump from defamation verdict”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_9f98cfee611f5ea5e0f7",
-          "url": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
-          "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
-          "summary": "Justices of the high court have agreed to review the 10-round magazine limit after an appeals court struck it down.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-17T00:24:05+00:00",
-          "fetched_at": "2026-12-17T02:24:06.651224+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_41bc622aa5c53daf5f91",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_campaign=rss&at_medium=RSS",
-          "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-          "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-16T21:50:42+00:00",
-          "fetched_at": "2026-12-17T02:24:05.926660+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg"
-        },
-        {
-          "article_id": "art_3f90d4c203cb940ccfb5",
-          "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
-          "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
-          "summary": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-16T20:59:38+00:00",
-          "fetched_at": "2026-12-17T02:24:06.652186+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_9c4e555c443d246a7847",
-          "url": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-top-1022-rdf",
-          "title": "US Supreme Court to hear Trump appeal in E. Jean Carroll case",
-          "summary": "The US president was ordered to pay $83 million in damages for defaming the writer by denying her claim that he had sexually assaulted her.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-16T19:34:00+00:00",
-          "fetched_at": "2026-12-17T02:24:06.258326+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_e513c95360af021e9e28",
-      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-      "category": "军事安全",
-      "score": 70.5,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 19.6,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-16T17:45:34+00:00",
-      "last_updated": "2026-12-16T23:35:16+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "BBC World",
-        "NPR World"
-      ],
-      "regions": [
-        "Europe",
-        "North America"
-      ],
-      "keywords": [
-        "prisoners",
-        "cuba",
-        "political",
-        "including",
-        "pressure",
-        "releasing",
-        "more",
-        "than"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、NPR World等来源的2篇报道，当前关注的军事安全事件为“Cuba says it is releasing more than 700 prisoners ahead of Christmas”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Cuba",
-          "Trump",
-          "Christmas"
-        ],
-        "latest_progress": [
-          "12月16日 23:35 UTC，NPR World报道：“Cuba frees 700 prisoners as Trump turns up pressure”。",
-          "12月16日 17:45 UTC，BBC World报道：“Cuba says it is releasing more than 700 prisoners ahead of Christmas”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_ed79f47f237d832c4d8a",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-          "canonical_url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-          "title": "Cuba frees 700 prisoners as Trump turns up pressure",
-          "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-16T23:35:16+00:00",
-          "fetched_at": "2026-12-17T02:24:06.432571+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_78502c411560a80586f2",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_campaign=rss&at_medium=RSS",
-          "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-          "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-16T17:45:34+00:00",
-          "fetched_at": "2026-12-17T02:24:05.926935+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_4be80ae7fa67a121532f",
-      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-      "category": "国际政治",
-      "score": 70.2,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 16.5,
-        "credibility": 9.7,
-        "impact": 11.0,
-        "velocity": 3.3
-      },
-      "first_seen": "2026-12-16T05:47:00+00:00",
-      "last_updated": "2026-12-16T19:26:16+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "BBC World",
-        "DW Top Stories",
-        "NPR World"
-      ],
-      "regions": [
-        "Europe",
-        "North America"
-      ],
-      "keywords": [
-        "alex",
-        "charged",
-        "agent",
-        "pretti",
-        "murder",
-        "killing",
-        "killed",
-        "pretti's"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的3篇报道，当前关注的国际政治事件为“US immigration agent charged in Alex Pretti's death continues to avoid arrest”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "US",
-          "Alex Pretti",
-          "Officer",
-          "And",
-          "ICE"
-        ],
-        "latest_progress": [
-          "12月16日 19:26 UTC，BBC World报道：“US immigration agent charged in Alex Pretti's death continues to avoid arrest”。",
-          "12月16日 12:21 UTC，NPR World报道：“Officer charged with murder in death of Alex Pretti. And, takeaways from G20”。",
-          "12月16日 05:47 UTC，DW Top Stories报道：“US: ICE agent who killed Alex Pretti charged with murder”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_25ce72d15abd4c784f3f",
-          "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_campaign=rss&at_medium=RSS",
-          "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-          "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-16T19:26:16+00:00",
-          "fetched_at": "2026-12-17T02:24:05.926836+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg"
-        },
-        {
-          "article_id": "art_f670447966ddc4939f14",
-          "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-          "canonical_url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-          "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-          "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-16T12:21:39+00:00",
-          "fetched_at": "2026-12-17T02:24:06.432862+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_7bdc399a8f902f5f8b02",
-          "url": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-top-1022-rdf",
-          "title": "US: ICE agent who killed Alex Pretti charged with murder",
-          "summary": "Pretti's killing prompted a nationwide outcry. He was one of several people killed by immigration and border patrol agents during President Trump's \"Operation Metro Surge.\"",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-16T05:47:00+00:00",
-          "fetched_at": "2026-12-17T02:24:06.259537+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_1243243eda84f786ee91",
-      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-      "category": "军事安全",
-      "score": 68.1,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 17.6,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 4.6
-      },
-      "first_seen": "2026-12-16T14:31:00+00:00",
-      "last_updated": "2026-12-16T21:04:10+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "war",
-        "iran",
-        "poverty",
-        "militarizing",
-        "classrooms",
-        "iranian",
-        "state",
-        "airs"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Pentagon approves first conscientious objector discharge of the Iran war”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Pentagon",
-          "Iran"
-        ],
-        "latest_progress": [
-          "12月16日 21:04 UTC，Al Jazeera报道：“Pentagon approves first conscientious objector discharge of the Iran war”。",
-          "12月16日 14:31 UTC，DW Top Stories报道：“Iran: How war and poverty are militarizing classrooms”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_ee5cd3c87fb33729ac7a",
-          "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
-          "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-          "summary": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-16T21:04:10+00:00",
-          "fetched_at": "2026-12-17T02:24:06.652104+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_57e1079b27041c1fc91a",
-          "url": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-top-1022-rdf",
-          "title": "Iran: How war and poverty are militarizing classrooms",
-          "summary": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-16T14:31:00+00:00",
-          "fetched_at": "2026-12-17T02:24:06.258746+00:00",
+          "fetched_at": "2026-12-17T09:48:28.999070+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -565,23 +280,24 @@
     },
     {
       "event_id": "evt_14e350e8a718c1e0db53",
-      "title": "India-US trade deal: What's at stake for the Indian economy?",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
       "category": "经济金融",
-      "score": 65.2,
+      "score": 74.2,
       "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 7.2,
+        "coverage": 16.1,
+        "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 14.4,
-        "credibility": 8.8,
+        "recency": 19.1,
+        "credibility": 9.1,
         "impact": 11.7,
-        "velocity": 4.2
+        "velocity": 2.4
       },
       "first_seen": "2026-12-16T05:30:00+00:00",
-      "last_updated": "2026-12-16T16:12:00+00:00",
-      "source_count": 2,
-      "article_count": 3,
+      "last_updated": "2026-12-17T06:22:05+00:00",
+      "source_count": 3,
+      "article_count": 4,
       "sources": [
+        "BBC World",
         "DW Top Stories",
         "thehindu.com"
       ],
@@ -593,26 +309,28 @@
         "trade",
         "india",
         "deal",
-        "agreement",
-        "sees",
-        "focus",
-        "tech",
-        "energy"
+        "sign",
+        "global",
+        "ties",
+        "tariff",
+        "agreement"
       ],
       "analysis": {
-        "what_happened": "据DW Top Stories、thehindu.com等来源的3篇报道，当前关注的经济金融事件为“India-US trade deal: What's at stake for the Indian economy?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、DW Top Stories、thehindu.com等来源的4篇报道，当前关注的经济金融事件为“India and EU sign 'mother of all deals' as Trump reshapes global trade”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
         "participants": [
-          "European Union",
           "India",
+          "EU",
+          "Trump",
+          "European Union",
           "US",
           "What",
           "Indian"
         ],
         "latest_progress": [
+          "12月17日 06:22 UTC，BBC World报道：“India and EU sign 'mother of all deals' as Trump reshapes global trade”。",
           "12月16日 16:12 UTC，DW Top Stories报道：“European Union and India sign 'landmark' trade deal”。",
-          "12月16日 14:27 UTC，DW Top Stories报道：“India-US trade deal: What's at stake for the Indian economy?”。",
-          "12月16日 05:30 UTC，thehindu.com报道：“India sees focus on tech , energy in U . S . ties after concluding trade deal talks”。"
+          "12月16日 14:27 UTC，DW Top Stories报道：“India-US trade deal: What's at stake for the Indian economy?”。"
         ],
         "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
         "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
@@ -625,6 +343,21 @@
       },
       "articles": [
         {
+          "article_id": "art_6a1b70fc6be9e2fd82c3",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_campaign=rss&at_medium=RSS",
+          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-17T06:22:05+00:00",
+          "fetched_at": "2026-12-17T09:48:28.697966+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg"
+        },
+        {
           "article_id": "art_2a6c033f41440d8e9327",
           "url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-top-1022-rdf",
           "canonical_url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-top-1022-rdf",
@@ -633,7 +366,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-16T16:12:00+00:00",
-          "fetched_at": "2026-12-17T02:24:06.258679+00:00",
+          "fetched_at": "2026-12-17T09:48:28.999137+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -648,7 +381,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-16T14:27:00+00:00",
-          "fetched_at": "2026-12-17T02:24:06.258818+00:00",
+          "fetched_at": "2026-12-17T09:48:28.999285+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -663,7 +396,7 @@
           "source": "thehindu.com",
           "source_type": "gdelt",
           "published_at": "2026-12-16T05:30:00+00:00",
-          "fetched_at": "2026-12-17T02:23:50.222447+00:00",
+          "fetched_at": "2026-12-17T09:47:28.244276+00:00",
           "language": "English",
           "region": "India",
           "source_weight": 0.75,
@@ -672,69 +405,109 @@
       ]
     },
     {
-      "event_id": "evt_f5993cbc6108315ca7b0",
-      "title": "Security Council fails to break deadlock over next UN secretary-general",
-      "category": "军事安全",
-      "score": 62.5,
+      "event_id": "evt_4cb116f0a8bc56f2fc01",
+      "title": "Philippines votes to impeach Vice President Sara Duterte",
+      "category": "国际政治",
+      "score": 73.8,
       "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.5,
-        "credibility": 10.0,
-        "impact": 13.0,
+        "coverage": 13.9,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 21.8,
+        "credibility": 9.8,
+        "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-17T01:48:50+00:00",
-      "last_updated": "2026-12-17T01:48:50+00:00",
-      "source_count": 1,
-      "article_count": 1,
+      "first_seen": "2026-12-17T09:04:16+00:00",
+      "last_updated": "2026-12-17T09:35:43+00:00",
+      "source_count": 2,
+      "article_count": 3,
       "sources": [
-        "Al Jazeera"
+        "Al Jazeera",
+        "DW Top Stories"
       ],
       "regions": [
+        "Europe",
         "Middle East"
       ],
       "keywords": [
-        "security",
-        "council",
-        "fails",
-        "break",
-        "deadlock",
-        "next",
-        "secretary-general",
-        "wednesday's"
+        "duterte",
+        "sara",
+        "president",
+        "philippine",
+        "senate",
+        "impeach",
+        "vice",
+        "votes"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Security Council fails to break deadlock over next UN secretary-general”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的3篇报道，当前关注的国际政治事件为“Philippines votes to impeach Vice President Sara Duterte”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Security Council",
-          "UN"
+          "Philippines",
+          "Vice President Sara Duterte",
+          "Philippine",
+          "VP",
+          "Sara Duterte",
+          "Senate",
+          "Philippine Senate",
+          "Sarah Duterte"
         ],
         "latest_progress": [
-          "12月17日 01:48 UTC，Al Jazeera报道：“Security Council fails to break deadlock over next UN secretary-general”。"
+          "12月17日 09:35 UTC，Al Jazeera报道：“Philippines votes to impeach Vice President Sara Duterte”。",
+          "12月17日 09:14 UTC，DW Top Stories报道：“Philippine VP Sara Duterte impeached by Senate, ousted from office”。",
+          "12月17日 09:04 UTC，Al Jazeera报道：“Philippine Senate votes to impeach VP Sarah Duterte”。"
         ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_597d8c7a5ed15094afd7",
-          "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
-          "title": "Security Council fails to break deadlock over next UN secretary-general",
-          "summary": "Wednesday's straw poll reflects divisions among the Security Council's five permanent members.",
+          "article_id": "art_c91d96f39a384767abc9",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
+          "title": "Philippines votes to impeach Vice President Sara Duterte",
+          "summary": "The Philippine Senate voted to impeach Vice President Sara Duterte, with 14 of the 20 senators present backing the move.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-17T01:48:50+00:00",
-          "fetched_at": "2026-12-17T02:24:06.650789+00:00",
+          "published_at": "2026-12-17T09:35:43+00:00",
+          "fetched_at": "2026-12-17T09:48:29.137899+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_ef4045e208c4336611ba",
+          "url": "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-top-1022-rdf",
+          "title": "Philippine VP Sara Duterte impeached by Senate, ousted from office",
+          "summary": "Vice President Sara Duterte faced impeachment over alleged accumulation of unexplained wealth. The move makes Duterte ineligible to be the next president of the Philippines.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-17T09:14:00+00:00",
+          "fetched_at": "2026-12-17T09:48:28.997905+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_eeceb03519d9231c65ff",
+          "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+          "title": "Philippine Senate votes to impeach VP Sarah Duterte",
+          "summary": "Fifteen of the 20 senators present vote to remove Duterte from office.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-17T09:04:16+00:00",
+          "fetched_at": "2026-12-17T09:48:29.138305+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -743,51 +516,54 @@
       ]
     },
     {
-      "event_id": "evt_3d5b9d446b236b53a70c",
-      "title": "邓雪霏 ： 持续筑牢国家粮食安全 压舱石 _ 观点评论 _ 财经 _ 中金在线",
+      "event_id": "evt_e513c95360af021e9e28",
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
       "category": "军事安全",
-      "score": 62.3,
+      "score": 73.2,
       "score_breakdown": {
-        "coverage": 17.9,
+        "coverage": 13.9,
         "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 9.2,
-        "credibility": 7.5,
+        "region_diversity": 5.0,
+        "recency": 21.6,
+        "credibility": 9.7,
         "impact": 13.0,
-        "velocity": 5.0
+        "velocity": 2.9
       },
-      "first_seen": "2026-12-16T05:30:00+00:00",
-      "last_updated": "2026-12-16T05:30:00+00:00",
+      "first_seen": "2026-12-16T17:45:34+00:00",
+      "last_updated": "2026-12-17T09:21:11+00:00",
       "source_count": 2,
-      "article_count": 5,
+      "article_count": 3,
       "sources": [
-        "news.cnfol.com",
-        "qstheory.cn"
+        "BBC World",
+        "NPR World"
       ],
       "regions": [
-        "China"
+        "Europe",
+        "North America"
       ],
       "keywords": [
-        "观点",
-        "点评",
-        "评论",
-        "财经",
-        "中金",
-        "金在",
-        "在线",
-        "立足"
+        "prisoners",
+        "cuba",
+        "pressure",
+        "political",
+        "more",
+        "than",
+        "including",
+        "military"
       ],
       "analysis": {
-        "what_happened": "据news.cnfol.com、qstheory.cn等来源的5篇报道，当前关注的军事安全事件为“邓雪霏 ： 持续筑牢国家粮食安全 压舱石 _ 观点评论 _ 财经 _ 中金在线”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、NPR World等来源的3篇报道，当前关注的军事安全事件为“Cuba says it is releasing more than 700 prisoners ahead of Christmas”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "news.cnfol.com",
-          "qstheory.cn"
+          "Amid",
+          "Cuba",
+          "Trump",
+          "Christmas"
         ],
         "latest_progress": [
-          "12月16日 05:30 UTC，news.cnfol.com报道：“邓雪霏 ： 持续筑牢国家粮食安全 压舱石 _ 观点评论 _ 财经 _ 中金在线”。",
-          "12月16日 05:30 UTC，news.cnfol.com报道：“全球贸易深度调整中再创新高 _ 观点评论 _ 财经 _ 中金在线”。",
-          "12月16日 05:30 UTC，news.cnfol.com报道：“王海军 ： 坚持系统观念增强物流体系韧性 _ 观点评论 _ 财经 _ 中金在线”。"
+          "12月17日 09:21 UTC，NPR World报道：“Amid U.S. pressure, Cuba agrees to release over 700 prisoners”。",
+          "12月16日 23:35 UTC，NPR World报道：“Cuba frees 700 prisoners as Trump turns up pressure”。",
+          "12月16日 17:45 UTC，BBC World报道：“Cuba says it is releasing more than 700 prisoners ahead of Christmas”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -800,166 +576,151 @@
       },
       "articles": [
         {
-          "article_id": "art_97030cea5c7affa8ef6c",
-          "url": "https://news.cnfol.com/guandianpinglun/20261216/32447741.shtml",
-          "canonical_url": "https://news.cnfol.com/guandianpinglun/20261216/32447741.shtml",
-          "title": "邓雪霏 ： 持续筑牢国家粮食安全 压舱石 _ 观点评论 _ 财经 _ 中金在线",
-          "summary": "",
-          "source": "news.cnfol.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-16T05:30:00+00:00",
-          "fetched_at": "2026-12-17T02:23:50.221256+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": "https://images.cnfol.com/wx.jpg"
-        },
-        {
-          "article_id": "art_215a0c347795746dd869",
-          "url": "https://news.cnfol.com/guandianpinglun/20261216/32447738.shtml",
-          "canonical_url": "https://news.cnfol.com/guandianpinglun/20261216/32447738.shtml",
-          "title": "全球贸易深度调整中再创新高 _ 观点评论 _ 财经 _ 中金在线",
-          "summary": "",
-          "source": "news.cnfol.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-16T05:30:00+00:00",
-          "fetched_at": "2026-12-17T02:23:50.222047+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": "https://images.cnfol.com/wx.jpg"
-        },
-        {
-          "article_id": "art_e4896052b8bf4d45799a",
-          "url": "https://news.cnfol.com/guandianpinglun/20261216/32447740.shtml",
-          "canonical_url": "https://news.cnfol.com/guandianpinglun/20261216/32447740.shtml",
-          "title": "王海军 ： 坚持系统观念增强物流体系韧性 _ 观点评论 _ 财经 _ 中金在线",
-          "summary": "",
-          "source": "news.cnfol.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-16T05:30:00+00:00",
-          "fetched_at": "2026-12-17T02:24:05.631345+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": "https://images.cnfol.com/wx.jpg"
-        },
-        {
-          "article_id": "art_9c2ba374a325bd651bfb",
-          "url": "https://news.cnfol.com/guandianpinglun/20261216/32447739.shtml",
-          "canonical_url": "https://news.cnfol.com/guandianpinglun/20261216/32447739.shtml",
-          "title": "立足百年变局推进高水平对外开放 _ 观点评论 _ 财经 _ 中金在线",
-          "summary": "",
-          "source": "news.cnfol.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-16T05:30:00+00:00",
-          "fetched_at": "2026-12-17T02:24:05.631757+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": "https://images.cnfol.com/wx.jpg"
-        },
-        {
-          "article_id": "art_ce2cdbd4ade23ede672f",
-          "url": "https://www.qstheory.cn/20261216/9af3464b5a4f4923b034ad19f721b160/c.html",
-          "canonical_url": "https://www.qstheory.cn/20261216/9af3464b5a4f4923b034ad19f721b160/c.html",
-          "title": "立足百年变局推进高水平对外开放",
-          "summary": "",
-          "source": "qstheory.cn",
-          "source_type": "gdelt",
-          "published_at": "2026-12-16T05:30:00+00:00",
-          "fetched_at": "2026-12-17T02:24:05.632144+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
+          "article_id": "art_a56bdd78f46ba1cea564",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+          "canonical_url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+          "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+          "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-17T09:21:11+00:00",
+          "fetched_at": "2026-12-17T09:48:29.073735+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
           "image_url": null
+        },
+        {
+          "article_id": "art_ed79f47f237d832c4d8a",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+          "canonical_url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+          "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+          "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-16T23:35:16+00:00",
+          "fetched_at": "2026-12-17T09:48:29.073830+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_78502c411560a80586f2",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_campaign=rss&at_medium=RSS",
+          "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+          "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-16T17:45:34+00:00",
+          "fetched_at": "2026-12-17T09:48:28.698869+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_d138616dfb1bee7e57ed",
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "category": "军事安全",
-      "score": 61.8,
+      "event_id": "evt_6d6e032d99ffeed13246",
+      "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
+      "category": "科技AI",
+      "score": 72.2,
       "score_breakdown": {
-        "coverage": 11.0,
+        "coverage": 13.9,
         "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 13.3,
+        "region_diversity": 5.0,
+        "recency": 21.6,
         "credibility": 9.8,
-        "impact": 13.0,
+        "impact": 9.8,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-16T11:26:00+00:00",
-      "last_updated": "2026-12-16T14:22:58+00:00",
+      "first_seen": "2026-12-17T04:07:00+00:00",
+      "last_updated": "2026-12-17T09:20:46+00:00",
       "source_count": 2,
-      "article_count": 2,
+      "article_count": 3,
       "sources": [
-        "BBC World",
+        "Al Jazeera",
         "DW Top Stories"
       ],
       "regions": [
-        "Europe"
+        "Europe",
+        "Middle East"
       ],
       "keywords": [
-        "prisoner",
-        "swap",
-        "record",
-        "russia's",
-        "strikes",
-        "envoys",
-        "belarus",
-        "largest"
+        "nvidia",
+        "chips",
+        "california",
+        "stolen",
+        "police",
+        "chase",
+        "missing",
+        "high-speed"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的3篇报道，当前关注的科技AI事件为“California police recover $200m in stolen Nvidia chips in freeway chase”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
         "participants": [
-          "US",
-          "Kushner",
-          "Witkoff",
-          "Ukraine",
-          "Russia"
+          "High",
+          "Nvidia",
+          "California"
         ],
         "latest_progress": [
-          "12月16日 14:22 UTC，BBC World报道：“US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap”。",
-          "12月16日 11:26 UTC，DW Top Stories报道：“Ukraine: US hails record prisoner swap as Russia's strikes continue”。"
+          "12月17日 09:20 UTC，Al Jazeera报道：“High-speed chase uncovers $200m in stolen Nvidia chips”。",
+          "12月17日 05:01 UTC，Al Jazeera报道：“California police recover $200m in stolen Nvidia chips in freeway chase”。",
+          "12月17日 04:07 UTC，DW Top Stories报道：“$200 million of Nvidia chips found in stolen trucks in California”。"
         ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
+        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
         "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
+          "产品与模型实际能力",
+          "监管与出口限制",
+          "企业资本开支和商业化数据"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_c50e8f9182609455c415",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_campaign=rss&at_medium=RSS",
-          "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-          "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-          "source": "BBC World",
+          "article_id": "art_5c5cdc9126a26b152352",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss",
+          "title": "High-speed chase uncovers $200m in stolen Nvidia chips",
+          "summary": "Police in California recovered more than $200m worth of Nvidia chips following a high-speed chase.",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-16T14:22:58+00:00",
-          "fetched_at": "2026-12-17T02:24:05.926471+00:00",
+          "published_at": "2026-12-17T09:20:46+00:00",
+          "fetched_at": "2026-12-17T09:48:29.138105+00:00",
           "language": "en",
-          "region": "Europe",
+          "region": "Middle East",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg"
+          "image_url": null
         },
         {
-          "article_id": "art_20b00aeaa136b0d5a051",
-          "url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-top-1022-rdf",
-          "title": "Ukraine: US hails record prisoner swap as Russia's strikes continue",
-          "summary": "US envoys visiting Belarus hailed a record Russia-Ukraine prisoner swap as a breakthrough. Meanwhile, deadly missile strikes underscored how far the two sides remain from peace.",
+          "article_id": "art_a794acb2f466562d81ca",
+          "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
+          "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
+          "summary": "Police say they are investigating if cases of Nvidia chips going missing in California are related.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-17T05:01:19+00:00",
+          "fetched_at": "2026-12-17T09:48:29.139742+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_a6177807b987bd354c0a",
+          "url": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-top-1022-rdf",
+          "title": "$200 million of Nvidia chips found in stolen trucks in California",
+          "summary": "Two men have been arrested in connection with the haul uncovered near Los Angeles earlier in December. It's not the first time an Nvidia chip shipment has gone missing in California.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-16T11:26:00+00:00",
-          "fetched_at": "2026-12-17T02:24:06.258979+00:00",
+          "published_at": "2026-12-17T04:07:00+00:00",
+          "fetched_at": "2026-12-17T09:48:28.998467+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -968,21 +729,111 @@
       ]
     },
     {
-      "event_id": "evt_f69611d2175a45342a71",
-      "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+      "event_id": "evt_b51cca8aaa23536dfc82",
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "category": "国际政治",
+      "score": 64.2,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 17.5,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 2.4
+      },
+      "first_seen": "2026-12-16T16:02:12+00:00",
+      "last_updated": "2026-12-17T04:17:18+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "BBC World"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "israel",
+        "attacks",
+        "arabs",
+        "gadi",
+        "eisenkot",
+        "condemns",
+        "racist'",
+        "anti-government"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的国际政治事件为“Israel PM condemns 'racist' attacks on Arabs at anti-government protest”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Arabs",
+          "Israel Israel",
+          "PM"
+        ],
+        "latest_progress": [
+          "12月17日 04:17 UTC，Al Jazeera报道：“Arabs bear the brunt of anti-govt protests in Israel”。",
+          "12月16日 16:02 UTC，BBC World报道：“Israel PM condemns 'racist' attacks on Arabs at anti-government protest”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_e709cab5d571d5987385",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
+          "title": "Arabs bear the brunt of anti-govt protests in Israel",
+          "summary": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-17T04:17:18+00:00",
+          "fetched_at": "2026-12-17T09:48:29.139987+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_6c6f0cbe98030158f7f4",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_campaign=rss&at_medium=RSS",
+          "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+          "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-16T16:02:12+00:00",
+          "fetched_at": "2026-12-17T09:48:28.699608+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdbd/live/945e3830-f962-11f1-8195-9b194497d3ab.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_0adb34bc3f18db2eb974",
+      "title": "US House rejects $1.15 trillion defence bill for third time",
       "category": "军事安全",
-      "score": 60.9,
+      "score": 61.9,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 19.9,
+        "recency": 20.8,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-17T00:00:00+00:00",
-      "last_updated": "2026-12-17T00:00:00+00:00",
+      "first_seen": "2026-12-17T08:28:33+00:00",
+      "last_updated": "2026-12-17T08:28:33+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
@@ -992,25 +843,24 @@
         "Middle East"
       ],
       "keywords": [
-        "houthi",
-        "attack",
-        "saudi",
-        "power",
-        "plant",
-        "limited",
-        "outage",
-        "iran"
+        "bill",
+        "time",
+        "house",
+        "rejects",
+        "trillion",
+        "defence",
+        "third",
+        "row"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Iran war live: Houthi attack on Saudi power plant causes limited outage”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“US House rejects $1.15 trillion defence bill for third time”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Iran",
-          "Houthi",
-          "Saudi"
+          "US",
+          "House"
         ],
         "latest_progress": [
-          "12月17日 00:00 UTC，Al Jazeera报道：“Iran war live: Houthi attack on Saudi power plant causes limited outage”。"
+          "12月17日 08:28 UTC，Al Jazeera报道：“US House rejects $1.15 trillion defence bill for third time”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -1023,19 +873,161 @@
       },
       "articles": [
         {
-          "article_id": "art_7815d3d24942d34b1a7c",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-          "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-          "summary": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
+          "article_id": "art_f52c82affb7cc4ea32c3",
+          "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
+          "title": "US House rejects $1.15 trillion defence bill for third time",
+          "summary": "Row over US-Iran war funding could block passage of the bill for the first time in 65 years.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-17T00:00:00+00:00",
-          "fetched_at": "2026-12-17T02:24:06.651493+00:00",
+          "published_at": "2026-12-17T08:28:33+00:00",
+          "fetched_at": "2026-12-17T09:48:29.138566+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e37fcb9ed935344202e6",
+      "title": "Nigeria hit by nationwide blackout after power grid collapse",
+      "category": "能源资源",
+      "score": 60.9,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.8,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-17T09:33:39+00:00",
+      "last_updated": "2026-12-17T09:33:39+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "nigeria",
+        "grid",
+        "collapse",
+        "hit",
+        "nationwide",
+        "blackout",
+        "power",
+        "exposes"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World等来源的1篇报道，当前关注的能源资源事件为“Nigeria hit by nationwide blackout after power grid collapse”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "能源与关键资源供需变化会传导至通胀、工业成本和国家安全。",
+        "participants": [
+          "Nigeria"
+        ],
+        "latest_progress": [
+          "12月17日 09:33 UTC，BBC World报道：“Nigeria hit by nationwide blackout after power grid collapse”。"
+        ],
+        "china_impact": "关注进口成本、供应稳定性、战略储备以及新能源产业链影响。",
+        "market_impact": "油气、金属、电力及相关运输和化工资产可能率先反应。",
+        "watch_indicators": [
+          "产量与库存",
+          "运输设施运行",
+          "现货、期货与运费变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_6380b927897e74af03b5",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_campaign=rss&at_medium=RSS",
+          "title": "Nigeria hit by nationwide blackout after power grid collapse",
+          "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-17T09:33:39+00:00",
+          "fetched_at": "2026-12-17T09:48:28.698272+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9e0/live/511ada10-f9e4-11f1-a09e-9fd21af0fd87.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_62023b60b5b69999265f",
+      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+      "category": "国际政治",
+      "score": 60.6,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.5,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-17T09:14:43+00:00",
+      "last_updated": "2026-12-17T09:14:43+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "south",
+        "africa",
+        "g20",
+        "criticises",
+        "nigeria",
+        "kenya",
+        "silence",
+        "exclusion"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World等来源的1篇报道，当前关注的国际政治事件为“South Africa criticises Nigeria and Kenya over silence at G20 exclusion”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "South Africa",
+          "Nigeria",
+          "Kenya"
+        ],
+        "latest_progress": [
+          "12月17日 09:14 UTC，BBC World报道：“South Africa criticises Nigeria and Kenya over silence at G20 exclusion”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_18f4b37da6df7ff1a554",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_campaign=rss&at_medium=RSS",
+          "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+          "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-17T09:14:43+00:00",
+          "fetched_at": "2026-12-17T09:48:28.698621+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/186d/live/67bae720-f9f2-11f1-a051-a35bc9f6d60d.jpg"
         }
       ]
     }
