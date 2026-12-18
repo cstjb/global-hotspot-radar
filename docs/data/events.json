@@ -1,31 +1,36 @@
 {
-  "generated_at": "2026-12-18T00:34:11.340515+00:00",
+  "generated_at": "2026-12-18T06:35:13.337389+00:00",
   "event_count": 10,
   "run": {
-    "status": "success",
-    "articles_fetched": 185,
-    "articles_unique": 176,
-    "errors": []
+    "status": "partial",
+    "articles_fetched": 135,
+    "articles_unique": 135,
+    "errors": [
+      {
+        "source": "GDELT: (conflict OR election OR economy OR technolog",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
+      }
+    ]
   },
   "events": [
     {
       "event_id": "evt_3b5960f2246874134ece",
-      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "category": "国际政治",
-      "score": 91.3,
+      "score": 85.4,
       "score_breakdown": {
-        "coverage": 22.0,
+        "coverage": 17.9,
         "source_diversity": 14.4,
         "region_diversity": 7.5,
-        "recency": 21.4,
-        "credibility": 9.9,
+        "recency": 21.2,
+        "credibility": 9.8,
         "impact": 11.0,
-        "velocity": 5.0
+        "velocity": 3.4
       },
       "first_seen": "2026-12-17T07:52:54+00:00",
-      "last_updated": "2026-12-17T23:57:19+00:00",
+      "last_updated": "2026-12-18T05:44:39+00:00",
       "source_count": 4,
-      "article_count": 8,
+      "article_count": 5,
       "sources": [
         "Al Jazeera",
         "BBC World",
@@ -38,32 +43,32 @@
         "North America"
       ],
       "keywords": [
-        "epstein",
-        "trump",
         "veto",
+        "epstein",
         "bill",
-        "files",
-        "president",
+        "trump",
         "trump's",
-        "congress"
+        "president",
+        "files",
+        "law"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的8篇报道，当前关注的国际政治事件为“Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的5篇报道，当前关注的国际政治事件为“Trump says he has 'nothing to hide' after Congress overrides Epstein files veto”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "New Epstein",
-          "US",
-          "Congress",
           "Trump",
+          "Congress",
           "Epstein",
-          "What",
-          "Analysis",
-          "Republican"
+          "Republicans",
+          "US",
+          "And",
+          "SCOTUS",
+          "DOJ"
         ],
         "latest_progress": [
-          "12月17日 23:57 UTC，BBC World报道：“New Epstein files bill becomes law after US Congress overrides Trump veto”。",
-          "12月17日 22:16 UTC，Al Jazeera报道：“Trump blasts Congress for overriding his Epstein files bill”。",
-          "12月17日 20:26 UTC，Al Jazeera报道：“Congress overrides Trump’s Epstein files veto: What happens next?”。"
+          "12月18日 05:44 UTC，BBC World报道：“Trump says he has 'nothing to hide' after Congress overrides Epstein files veto”。",
+          "12月18日 01:01 UTC，Al Jazeera报道：“Republicans defy Trump and override veto to release Epstein files”。",
+          "12月17日 19:15 UTC，DW Top Stories报道：“US Congress overrides Trump's veto of Epstein files bill”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -79,42 +84,27 @@
           "article_id": "art_6d86664f37c791274be9",
           "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_campaign=rss&at_medium=RSS",
-          "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
           "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-17T23:57:19+00:00",
-          "fetched_at": "2026-12-18T00:34:09.846027+00:00",
+          "published_at": "2026-12-18T05:44:39+00:00",
+          "fetched_at": "2026-12-18T06:35:11.594269+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
         },
         {
-          "article_id": "art_2752c02950d987aeddd8",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
-          "title": "Trump blasts Congress for overriding his Epstein files bill",
-          "summary": "President Donald Trump criticised Congress after lawmakers overrode his veto.",
+          "article_id": "art_460e07b557bc5b4ab38f",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+          "title": "Republicans defy Trump and override veto to release Epstein files",
+          "summary": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-17T22:16:29+00:00",
-          "fetched_at": "2026-12-18T00:34:10.026049+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_366d58deb72b2568fee3",
-          "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-          "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-          "summary": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-17T20:26:51+00:00",
-          "fetched_at": "2026-12-18T00:34:10.026585+00:00",
+          "published_at": "2026-12-18T01:01:40+00:00",
+          "fetched_at": "2026-12-18T06:35:12.426993+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -129,40 +119,10 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-17T19:15:00+00:00",
-          "fetched_at": "2026-12-18T00:34:09.900075+00:00",
+          "fetched_at": "2026-12-18T06:35:11.966317+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_97d0c2f175e1af326767",
-          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_campaign=rss&at_medium=RSS",
-          "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-          "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-17T18:26:09+00:00",
-          "fetched_at": "2026-12-18T00:34:09.848086+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e299/live/1f44b540-fa45-11f1-9e1b-4d8e13ed65dd.jpg"
-        },
-        {
-          "article_id": "art_ef1950fd9670f617d966",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-          "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-          "summary": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-17T18:09:44+00:00",
-          "fetched_at": "2026-12-18T00:34:10.027590+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
           "image_url": null
         },
         {
@@ -174,7 +134,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-17T12:13:24+00:00",
-          "fetched_at": "2026-12-18T00:34:09.990823+00:00",
+          "fetched_at": "2026-12-18T06:35:12.235494+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -189,7 +149,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-17T07:52:54+00:00",
-          "fetched_at": "2026-12-18T00:34:09.847689+00:00",
+          "fetched_at": "2026-12-18T06:35:11.595565+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -198,58 +158,55 @@
       ]
     },
     {
-      "event_id": "evt_e7ebd21ee1713cd54bd2",
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "event_id": "evt_97695c16ed6bc68f7c71",
+      "title": "Cuba strengthens defences as US military pressure mounts",
       "category": "军事安全",
-      "score": 78.6,
+      "score": 69.9,
       "score_breakdown": {
         "coverage": 13.9,
-        "source_diversity": 10.8,
+        "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 21.1,
-        "credibility": 9.8,
+        "recency": 19.6,
+        "credibility": 9.7,
         "impact": 13.0,
-        "velocity": 5.0
+        "velocity": 1.6
       },
-      "first_seen": "2026-12-17T20:21:47+00:00",
-      "last_updated": "2026-12-17T23:36:00+00:00",
-      "source_count": 3,
+      "first_seen": "2026-12-16T23:35:16+00:00",
+      "last_updated": "2026-12-18T03:46:28+00:00",
+      "source_count": 2,
       "article_count": 3,
       "sources": [
         "Al Jazeera",
-        "BBC World",
-        "DW Top Stories"
+        "NPR World"
       ],
       "regions": [
-        "Europe",
-        "Middle East"
+        "Middle East",
+        "North America"
       ],
       "keywords": [
-        "nvidia",
-        "commerce",
-        "lutnick",
-        "hearing",
-        "secretary",
-        "hurting",
-        "your",
-        "country"
+        "cuba",
+        "pressure",
+        "military",
+        "prisoners",
+        "havana",
+        "trump",
+        "political",
+        "possible"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、NPR World等来源的3篇报道，当前关注的军事安全事件为“Cuba strengthens defences as US military pressure mounts”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
+          "Cuba",
           "US",
-          "Commerce",
-          "Howard Lutnick",
-          "Nvidia",
-          "China",
-          "You",
-          "Lutnick"
+          "Is Cuba",
+          "Trump",
+          "Havana Cuba"
         ],
         "latest_progress": [
-          "12月17日 23:36 UTC，DW Top Stories报道：“US Commerce chief Howard Lutnick denies criticism over Nvidia scandal”。",
-          "12月17日 23:22 UTC，BBC World报道：“US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing”。",
-          "12月17日 20:21 UTC，Al Jazeera报道：“‘You’re hurting your country’: Lutnick grilled over Nvidia scandal”。"
+          "12月18日 03:46 UTC，Al Jazeera报道：“Cuba strengthens defences as US military pressure mounts”。",
+          "12月17日 09:21 UTC，NPR World报道：“Is Cuba next? Trump ramps up pressure on Havana”。",
+          "12月16日 23:35 UTC，NPR World报道：“Cuba frees 700 prisoners as Trump turns up pressure”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -262,246 +219,138 @@
       },
       "articles": [
         {
-          "article_id": "art_a12f28e1202bdc973e74",
-          "url": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-top-1022-rdf",
-          "title": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
-          "summary": "In a bad-tempered Senate hearing, Howard Lutnick denied he was \"soft\" on national security and rejected calls to resign for a failure of oversight of Nvidia chip sales to China.",
-          "source": "DW Top Stories",
+          "article_id": "art_bb1bb2fc11cf54ec14ae",
+          "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
+          "title": "Cuba strengthens defences as US military pressure mounts",
+          "summary": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-17T23:36:00+00:00",
-          "fetched_at": "2026-12-18T00:34:09.899810+00:00",
+          "published_at": "2026-12-18T03:46:28+00:00",
+          "fetched_at": "2026-12-18T06:35:12.426461+00:00",
           "language": "en",
-          "region": "Europe",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_42678f6a394adb85b607",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
+          "canonical_url": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
+          "title": "Is Cuba next? Trump ramps up pressure on Havana",
+          "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-17T09:21:11+00:00",
+          "fetched_at": "2026-12-18T06:35:12.235698+00:00",
+          "language": "en",
+          "region": "North America",
           "source_weight": 0.95,
           "image_url": null
         },
         {
-          "article_id": "art_8fa13c2aa2191d836fa1",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_campaign=rss&at_medium=RSS",
-          "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-          "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-          "source": "BBC World",
+          "article_id": "art_ed79f47f237d832c4d8a",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+          "canonical_url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+          "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+          "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
+          "source": "NPR World",
           "source_type": "rss",
-          "published_at": "2026-12-17T23:22:33+00:00",
-          "fetched_at": "2026-12-18T00:34:09.846453+00:00",
+          "published_at": "2026-12-16T23:35:16+00:00",
+          "fetched_at": "2026-12-18T06:35:12.235773+00:00",
           "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg"
-        },
-        {
-          "article_id": "art_a27edceed2a36f0dad1b",
-          "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
-          "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
-          "summary": "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-17T20:21:47+00:00",
-          "fetched_at": "2026-12-18T00:34:10.026831+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
+          "region": "North America",
+          "source_weight": 0.95,
           "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_14e350e8a718c1e0db53",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "category": "经济金融",
-      "score": 72.7,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 7.5,
-        "recency": 18.5,
-        "credibility": 9.2,
-        "impact": 11.7,
-        "velocity": 1.2
-      },
-      "first_seen": "2026-12-16T05:30:00+00:00",
-      "last_updated": "2026-12-17T20:26:51+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "thehindu.com"
-      ],
-      "regions": [
-        "Europe",
-        "India",
-        "Middle East"
-      ],
-      "keywords": [
-        "india",
-        "trade",
-        "deal",
-        "sign",
-        "ties",
-        "global",
-        "landmark",
-        "sees"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、thehindu.com等来源的3篇报道，当前关注的经济金融事件为“India and EU sign 'mother of all deals' as Trump reshapes global trade”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
-        "participants": [
-          "India",
-          "EU",
-          "Trump"
-        ],
-        "latest_progress": [
-          "12月17日 20:26 UTC，Al Jazeera报道：“India and the EU sign landmark free trade agreement”。",
-          "12月17日 06:22 UTC，BBC World报道：“India and EU sign 'mother of all deals' as Trump reshapes global trade”。",
-          "12月16日 05:30 UTC，thehindu.com报道：“India sees focus on tech , energy in U . S . ties after concluding trade deal talks”。"
-        ],
-        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
-        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
-        "watch_indicators": [
-          "央行与财政部门表态",
-          "通胀和就业数据",
-          "利率、汇率与资金流向"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_ed06d4411170bb056e85",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-          "title": "India and the EU sign landmark free trade agreement",
-          "summary": "Deal will eventually affect billions of dollars in goods.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-17T20:26:51+00:00",
-          "fetched_at": "2026-12-18T00:34:10.026670+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_6a1b70fc6be9e2fd82c3",
-          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_campaign=rss&at_medium=RSS",
-          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-          "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-17T06:22:05+00:00",
-          "fetched_at": "2026-12-18T00:34:09.847610+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg"
-        },
-        {
-          "article_id": "art_c697d1b7354b454c6cba",
-          "url": "https://www.thehindu.com/news/national/india-sees-focus-on-tech-energy-in-us-ties-after-concluding-trade-deal-talks/article71820991.ece",
-          "canonical_url": "https://www.thehindu.com/news/national/india-sees-focus-on-tech-energy-in-us-ties-after-concluding-trade-deal-talks/article71820991.ece",
-          "title": "India sees focus on tech , energy in U . S . ties after concluding trade deal talks",
-          "summary": "",
-          "source": "thehindu.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-16T05:30:00+00:00",
-          "fetched_at": "2026-12-18T00:33:44.383948+00:00",
-          "language": "English",
-          "region": "India",
-          "source_weight": 0.75,
-          "image_url": "https://th-i.thgim.com/public/incoming/qmagxr/article71821007.ece/alternates/LANDSCAPE_1200/2026-12-15T200128Z_1461886018_RC2J8PATVQHC_RTRMADP_3_G20-SUMMIT.JPG"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_03da5adf23d7dcb66dc2",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "category": "能源资源",
-      "score": 69.8,
+      "event_id": "evt_17ae6bc78ee8285a7174",
+      "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
+      "category": "社会突发",
+      "score": 68.3,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 21.5,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 4.1
+        "recency": 18.7,
+        "credibility": 9.8,
+        "impact": 11.7,
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-17T16:38:34+00:00",
-      "last_updated": "2026-12-17T23:59:52+00:00",
+      "first_seen": "2026-12-18T01:52:00+00:00",
+      "last_updated": "2026-12-18T02:37:58+00:00",
       "source_count": 2,
       "article_count": 2,
       "sources": [
         "Al Jazeera",
-        "BBC World"
+        "DW Top Stories"
       ],
       "regions": [
         "Europe",
         "Middle East"
       ],
       "keywords": [
-        "countries",
-        "fund",
-        "five",
-        "first",
-        "climate",
-        "armenia",
-        "ivory",
-        "coast"
+        "liang",
+        "york",
+        "girl",
+        "jacky",
+        "murder",
+        "case",
+        "not",
+        "juvenile"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的能源资源事件为“Five countries first to receive cash from UN loss and damage climate fund”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "能源与关键资源供需变化会传导至通胀、工业成本和国家安全。",
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的社会突发事件为“How do New York’s juvenile justice laws apply to the case of Jacky Liang?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
         "participants": [
-          "Five",
-          "UN"
+          "New York",
+          "Jacky Liang"
         ],
         "latest_progress": [
-          "12月17日 23:59 UTC，Al Jazeera报道：“New climate fund approves first tranche of $84m for five countries”。",
-          "12月17日 16:38 UTC，BBC World报道：“Five countries first to receive cash from UN loss and damage climate fund”。"
+          "12月18日 02:37 UTC，Al Jazeera报道：“How do New York’s juvenile justice laws apply to the case of Jacky Liang?”。",
+          "12月18日 01:52 UTC，DW Top Stories报道：“New York: 15-year-old girl bailed in Jacky Liang murder case”。"
         ],
-        "china_impact": "关注进口成本、供应稳定性、战略储备以及新能源产业链影响。",
-        "market_impact": "油气、金属、电力及相关运输和化工资产可能率先反应。",
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
         "watch_indicators": [
-          "产量与库存",
-          "运输设施运行",
-          "现货、期货与运费变化"
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_22665e2cdfa929706600",
-          "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
-          "title": "New climate fund approves first tranche of $84m for five countries",
-          "summary": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+          "article_id": "art_e5e3a0a74812713b7e8c",
+          "url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang?traffic_source=rss",
+          "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
+          "summary": "Here is what to know about New York's juvenile justice laws and how they shape the cases of the three suspects.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-17T23:59:52+00:00",
-          "fetched_at": "2026-12-18T00:34:10.025658+00:00",
+          "published_at": "2026-12-18T02:37:58+00:00",
+          "fetched_at": "2026-12-18T06:35:12.426660+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_47904b30d75cbf6cf751",
-          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_campaign=rss&at_medium=RSS",
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-          "source": "BBC World",
+          "article_id": "art_abcc839f94e878f24ce8",
+          "url": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-top-1022-rdf",
+          "title": "New York: 15-year-old girl bailed in Jacky Liang murder case",
+          "summary": "A girl suspected of involvement in the death of Chinese cook Liang Jiecai has been released, pending trial. The teen is not accused of murder but of attempted assault, menacing and not paying for the subway.",
+          "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-17T16:38:34+00:00",
-          "fetched_at": "2026-12-18T00:34:09.846363+00:00",
+          "published_at": "2026-12-18T01:52:00+00:00",
+          "fetched_at": "2026-12-18T06:35:11.966101+00:00",
           "language": "en",
           "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg"
+          "source_weight": 0.95,
+          "image_url": null
         }
       ]
     },
@@ -509,12 +358,12 @@
       "event_id": "evt_ad156e9c313831b5dadf",
       "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
       "category": "国际政治",
-      "score": 68.1,
+      "score": 65.3,
       "score_breakdown": {
         "coverage": 13.9,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 12.7,
+        "recency": 9.9,
         "credibility": 9.7,
         "impact": 11.0,
         "velocity": 5.0
@@ -576,7 +425,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-17T11:20:14+00:00",
-          "fetched_at": "2026-12-18T00:34:09.846146+00:00",
+          "fetched_at": "2026-12-18T06:35:11.594726+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -591,7 +440,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-17T10:22:33+00:00",
-          "fetched_at": "2026-12-18T00:34:09.990938+00:00",
+          "fetched_at": "2026-12-18T06:35:12.235565+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -606,7 +455,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-17T09:14:00+00:00",
-          "fetched_at": "2026-12-18T00:34:09.901085+00:00",
+          "fetched_at": "2026-12-18T06:35:11.967052+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -615,270 +464,110 @@
       ]
     },
     {
-      "event_id": "evt_77ffa1f11bec0a45ee79",
-      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-      "category": "军事安全",
-      "score": 66.6,
+      "event_id": "evt_03da5adf23d7dcb66dc2",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "category": "能源资源",
+      "score": 65.0,
       "score_breakdown": {
         "coverage": 11.0,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.5,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 16.7,
         "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
+        "impact": 11.0,
+        "velocity": 4.1
       },
-      "first_seen": "2026-12-17T19:44:09+00:00",
-      "last_updated": "2026-12-18T00:00:00+00:00",
-      "source_count": 1,
+      "first_seen": "2026-12-17T16:38:34+00:00",
+      "last_updated": "2026-12-17T23:59:52+00:00",
+      "source_count": 2,
       "article_count": 2,
       "sources": [
-        "Al Jazeera"
+        "Al Jazeera",
+        "BBC World"
       ],
       "regions": [
+        "Europe",
         "Middle East"
       ],
       "keywords": [
-        "tankers",
-        "iran",
-        "war",
-        "eight",
-        "oil",
-        "since",
-        "record",
-        "attacks"
+        "countries",
+        "fund",
+        "five",
+        "first",
+        "climate",
+        "armenia",
+        "ivory",
+        "coast"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“Iran war live: Eight oil tankers hit in Hormuz in record single-day toll”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的能源资源事件为“Five countries first to receive cash from UN loss and damage climate fund”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "能源与关键资源供需变化会传导至通胀、工业成本和国家安全。",
         "participants": [
-          "Iran",
-          "Eight",
-          "Hormuz"
+          "Five",
+          "UN"
         ],
         "latest_progress": [
-          "12月18日 00:00 UTC，Al Jazeera报道：“Iran war live: Eight oil tankers hit in Hormuz in record single-day toll”。",
-          "12月17日 19:44 UTC，Al Jazeera报道：“Iran attacks most tankers in single day since start of war”。"
+          "12月17日 23:59 UTC，Al Jazeera报道：“New climate fund approves first tranche of $84m for five countries”。",
+          "12月17日 16:38 UTC，BBC World报道：“Five countries first to receive cash from UN loss and damage climate fund”。"
         ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "china_impact": "关注进口成本、供应稳定性、战略储备以及新能源产业链影响。",
+        "market_impact": "油气、金属、电力及相关运输和化工资产可能率先反应。",
         "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
+          "产量与库存",
+          "运输设施运行",
+          "现货、期货与运费变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_23e1750b3d911bbd9c3e",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-          "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-          "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+          "article_id": "art_22665e2cdfa929706600",
+          "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+          "title": "New climate fund approves first tranche of $84m for five countries",
+          "summary": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-18T00:00:00+00:00",
-          "fetched_at": "2026-12-18T00:34:10.025546+00:00",
+          "published_at": "2026-12-17T23:59:52+00:00",
+          "fetched_at": "2026-12-18T06:35:12.427246+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_f356e1c18873047cb7c9",
-          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-          "title": "Iran attacks most tankers in single day since start of war",
-          "summary": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
-          "source": "Al Jazeera",
+          "article_id": "art_47904b30d75cbf6cf751",
+          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_campaign=rss&at_medium=RSS",
+          "title": "Five countries first to receive cash from UN loss and damage climate fund",
+          "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+          "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-17T19:44:09+00:00",
-          "fetched_at": "2026-12-18T00:34:10.027078+00:00",
+          "published_at": "2026-12-17T16:38:34+00:00",
+          "fetched_at": "2026-12-18T06:35:11.594588+00:00",
           "language": "en",
-          "region": "Middle East",
+          "region": "Europe",
           "source_weight": 1.0,
-          "image_url": null
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_eab9d3276acd820ba9f4",
-      "title": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
-      "category": "国际政治",
-      "score": 63.5,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 20.3,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-17T18:28:15+00:00",
-      "last_updated": "2026-12-17T22:40:03+00:00",
-      "source_count": 1,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "saied",
-        "tunisians",
-        "against",
-        "anniversary",
-        "living",
-        "want",
-        "life",
-        "rally"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的国际政治事件为“‘We want life’: Tunisians rally against Saied on uprising anniversary”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Tunisians",
-          "Saied",
-          "Arab Spring",
-          "We"
-        ],
-        "latest_progress": [
-          "12月17日 22:40 UTC，Al Jazeera报道：“Tunisians march against Saied on Arab Spring’s 16th anniversary”。",
-          "12月17日 18:28 UTC，Al Jazeera报道：“‘We want life’: Tunisians rally against Saied on uprising anniversary”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_b7e6b29fcd0053f4be0c",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
-          "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
-          "summary": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-17T22:40:03+00:00",
-          "fetched_at": "2026-12-18T00:34:10.025867+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_ecfbaab7cee50203322a",
-          "url": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
-          "title": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
-          "summary": "Protesters denounce political repression, rising living costs and deteriorating public services.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-17T18:28:15+00:00",
-          "fetched_at": "2026-12-18T00:34:10.027425+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_f292c05003c081262e92",
-      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-      "category": "国际政治",
-      "score": 60.1,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.0,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-17T23:28:08+00:00",
-      "last_updated": "2026-12-17T23:28:08+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "canada",
-        "prime",
-        "minister",
-        "mark",
-        "carney",
-        "urges",
-        "preparedness",
-        "cyberattacks"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Canada",
-          "Prime Minister Mark Carney",
-          "AI"
-        ],
-        "latest_progress": [
-          "12月17日 23:28 UTC，Al Jazeera报道：“Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_1948868cf74f57878936",
-          "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-          "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-          "summary": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-17T23:28:08+00:00",
-          "fetched_at": "2026-12-18T00:34:10.025771+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_319f405833b33f486a31",
-      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+      "event_id": "evt_e18a37e934925490bf9b",
+      "title": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
       "category": "军事安全",
-      "score": 59.7,
+      "score": 62.6,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 18.7,
+        "recency": 21.6,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-17T20:39:15+00:00",
-      "last_updated": "2026-12-17T20:39:15+00:00",
+      "first_seen": "2026-12-18T06:07:13+00:00",
+      "last_updated": "2026-12-18T06:07:13+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
@@ -888,97 +577,26 @@
         "Middle East"
       ],
       "keywords": [
-        "israeli",
-        "syria",
-        "envoys",
-        "demand",
-        "withdrawal",
-        "peacekeepers",
-        "killed",
-        "security"
+        "netflix",
+        "wins",
+        "rights",
+        "fifa",
+        "confirms",
+        "broadcasting",
+        "cups",
+        "next"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“UN envoys demand Israeli withdrawal from Syria after peacekeepers killed”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "UN",
-          "Israeli",
-          "Syria"
-        ],
-        "latest_progress": [
-          "12月17日 20:39 UTC，Al Jazeera报道：“UN envoys demand Israeli withdrawal from Syria after peacekeepers killed”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_efa3ed92fbd0c663908c",
-          "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-          "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-          "summary": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-17T20:39:15+00:00",
-          "fetched_at": "2026-12-18T00:34:10.026410+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_b9865f1aa9253b18af7c",
-      "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-      "category": "军事安全",
-      "score": 59.6,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 18.5,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-17T20:27:04+00:00",
-      "last_updated": "2026-12-17T20:27:04+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "gulf",
-        "hotels",
-        "report",
-        "most",
-        "likely",
-        "broke",
-        "war",
-        "laws"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
+          "FIFA",
+          "Netflix",
           "US",
-          "Gulf",
-          "Report"
+          "World Cups"
         ],
         "latest_progress": [
-          "12月17日 20:27 UTC，Al Jazeera报道：“US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report”。"
+          "12月18日 06:07 UTC，Al Jazeera报道：“FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -991,15 +609,300 @@
       },
       "articles": [
         {
-          "article_id": "art_13c55b9a6ee17af7fbcc",
-          "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-          "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-          "summary": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
+          "article_id": "art_454403c326257dae7a8a",
+          "url": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
+          "title": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
+          "summary": "Netflix wins US rights for the next two editions of the men's World Cup after a bidding war with broadcaster Fox.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-17T20:27:04+00:00",
-          "fetched_at": "2026-12-18T00:34:10.026497+00:00",
+          "published_at": "2026-12-18T06:07:13+00:00",
+          "fetched_at": "2026-12-18T06:35:12.425854+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_56201eb4d96b329b127b",
+      "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+      "category": "军事安全",
+      "score": 60.5,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.5,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-18T03:39:16+00:00",
+      "last_updated": "2026-12-18T03:39:16+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "romania",
+        "foiled",
+        "multiple",
+        "russian-linked",
+        "sabotage",
+        "attempts",
+        "defence",
+        "ministry"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Romania says it foiled multiple Russian-linked sabotage attempts”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Romania",
+          "Russian"
+        ],
+        "latest_progress": [
+          "12月18日 03:39 UTC，Al Jazeera报道：“Romania says it foiled multiple Russian-linked sabotage attempts”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_f4f40da55c7d3d10b82e",
+          "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
+          "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+          "summary": "The Defence Ministry says targets included a key NATO airbase, drone and explosives makers, and energy sites.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-18T03:39:16+00:00",
+          "fetched_at": "2026-12-18T06:35:12.426524+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c07d6ff83916bc73d6f8",
+      "title": "Bondi attack may not have been preventable, Australia inquiry says",
+      "category": "军事安全",
+      "score": 60.4,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.9,
+        "credibility": 9.5,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-18T04:09:00+00:00",
+      "last_updated": "2026-12-18T04:09:00+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "bondi",
+        "attack",
+        "may",
+        "not",
+        "preventable",
+        "australia",
+        "inquiry",
+        "antisemitism"
+      ],
+      "analysis": {
+        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的军事安全事件为“Bondi attack may not have been preventable, Australia inquiry says”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Bondi",
+          "Australia"
+        ],
+        "latest_progress": [
+          "12月18日 04:09 UTC，DW Top Stories报道：“Bondi attack may not have been preventable, Australia inquiry says”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_996a7e699f5acfdcf628",
+          "url": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-top-1022-rdf",
+          "title": "Bondi attack may not have been preventable, Australia inquiry says",
+          "summary": "The antisemitism probe found that there were no intelligence failures before the Hanukkah massacre at Australia's Bondi Beach last year.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-18T04:09:00+00:00",
+          "fetched_at": "2026-12-18T06:35:11.966038+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_3ee7319cf280180f2a0d",
+      "title": "Can AI Break the Locks Protecting Your Data?",
+      "category": "科技AI",
+      "score": 59.2,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.4,
+        "credibility": 10.0,
+        "impact": 9.8,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-18T05:57:59+00:00",
+      "last_updated": "2026-12-18T05:57:59+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "can",
+        "break",
+        "locks",
+        "protecting",
+        "your",
+        "data",
+        "labs",
+        "say"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的科技AI事件为“Can AI Break the Locks Protecting Your Data?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
+        "participants": [
+          "Can",
+          "AI",
+          "Break",
+          "Locks Protecting Your Data"
+        ],
+        "latest_progress": [
+          "12月18日 05:57 UTC，Al Jazeera报道：“Can AI Break the Locks Protecting Your Data?”。"
+        ],
+        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
+        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
+        "watch_indicators": [
+          "产品与模型实际能力",
+          "监管与出口限制",
+          "企业资本开支和商业化数据"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_ae06a6a952f959c377b4",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss",
+          "title": "Can AI Break the Locks Protecting Your Data?",
+          "summary": "AI labs say they've found weaknesses in some of the cryptography that protects the internet.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-18T05:57:59+00:00",
+          "fetched_at": "2026-12-18T06:35:12.426069+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_2bae30861982b2649fc0",
+      "title": "Israelis block roads in violent anti-government protests",
+      "category": "国际政治",
+      "score": 58.7,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.7,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-18T03:53:14+00:00",
+      "last_updated": "2026-12-18T03:53:14+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "roads",
+        "anti-government",
+        "israelis",
+        "block",
+        "violent",
+        "protests",
+        "israeli",
+        "police"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“Israelis block roads in violent anti-government protests”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Israelis"
+        ],
+        "latest_progress": [
+          "12月18日 03:53 UTC，Al Jazeera报道：“Israelis block roads in violent anti-government protests”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_ace30cae40137ca2de50",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+          "title": "Israelis block roads in violent anti-government protests",
+          "summary": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-18T03:53:14+00:00",
+          "fetched_at": "2026-12-18T06:35:12.426395+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
