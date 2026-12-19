@@ -1,28 +1,119 @@
 {
-  "generated_at": "2026-12-19T18:25:58.968418+00:00",
+  "generated_at": "2026-12-19T22:08:22.171154+00:00",
   "event_count": 10,
   "run": {
     "status": "partial",
-    "articles_fetched": 132,
-    "articles_unique": 132,
+    "articles_fetched": 128,
+    "articles_unique": 128,
     "errors": [
       {
-        "source": "GDELT: (conflict OR election OR economy OR technolog",
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
+        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
       }
     ]
   },
   "events": [
     {
+      "event_id": "evt_b4634b6660f2245f1d52",
+      "title": "Police fire tear gas as anti-government protests sweep France",
+      "category": "国际政治",
+      "score": 70.8,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 21.8,
+        "credibility": 9.8,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T18:44:00+00:00",
+      "last_updated": "2026-12-19T21:53:46+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "france",
+        "protests",
+        "hundreds",
+        "arrested",
+        "cost-of-living",
+        "across",
+        "police",
+        "tear"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Police fire tear gas as anti-government protests sweep France”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Police",
+          "France France",
+          "Hundreds",
+          "Christmas"
+        ],
+        "latest_progress": [
+          "12月19日 21:53 UTC，Al Jazeera报道：“Police fire tear gas as anti-government protests sweep France”。",
+          "12月19日 18:44 UTC，DW Top Stories报道：“France: Hundreds arrested in cost-of-living protests before Christmas”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_d3a1d58249f95884a404",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+          "title": "Police fire tear gas as anti-government protests sweep France",
+          "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T21:53:46+00:00",
+          "fetched_at": "2026-12-19T22:08:20.939261+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_60309796e4191f315e03",
+          "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-top-1022-rdf",
+          "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
+          "summary": "Some 70,000 officers were deployed across France due to fears of a repeat of the violence and looting seen during cost-of-living protests in October.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-19T18:44:00+00:00",
+          "fetched_at": "2026-12-19T22:08:20.565900+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
       "event_id": "evt_8541a301bcd1b607a184",
       "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
       "category": "国际政治",
-      "score": 72.8,
+      "score": 70.0,
       "score_breakdown": {
         "coverage": 13.9,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 19.2,
+        "recency": 16.5,
         "credibility": 9.8,
         "impact": 11.0,
         "velocity": 3.0
@@ -83,7 +174,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-19T15:11:18+00:00",
-          "fetched_at": "2026-12-19T18:25:57.658542+00:00",
+          "fetched_at": "2026-12-19T22:08:20.941076+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -98,7 +189,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-19T01:54:00+00:00",
-          "fetched_at": "2026-12-19T18:25:57.431642+00:00",
+          "fetched_at": "2026-12-19T22:08:20.567034+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -113,7 +204,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-19T00:12:39+00:00",
-          "fetched_at": "2026-12-19T18:25:56.788075+00:00",
+          "fetched_at": "2026-12-19T22:08:19.791197+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -122,23 +213,111 @@
       ]
     },
     {
-      "event_id": "evt_e7d8346a28f98f903829",
-      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-      "category": "军事安全",
-      "score": 71.2,
+      "event_id": "evt_c3a9a17f06be41c5a76e",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "category": "能源资源",
+      "score": 67.9,
       "score_breakdown": {
-        "coverage": 16.1,
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 2.5,
+        "recency": 21.4,
+        "credibility": 9.8,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T19:07:20+00:00",
+      "last_updated": "2026-12-19T21:30:00+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "mine",
+        "anglo",
+        "copper",
+        "chile",
+        "american",
+        "ordered",
+        "operations",
+        "spill"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的能源资源事件为“Anglo American copper mine in Chile ordered to suspend operations after spill”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "能源与关键资源供需变化会传导至通胀、工业成本和国家安全。",
+        "participants": [
+          "Chile",
+          "Anglo American"
+        ],
+        "latest_progress": [
+          "12月19日 21:30 UTC，DW Top Stories报道：“Chile suspends Anglo American copper mine after pollution spill”。",
+          "12月19日 19:07 UTC，BBC World报道：“Anglo American copper mine in Chile ordered to suspend operations after spill”。"
+        ],
+        "china_impact": "关注进口成本、供应稳定性、战略储备以及新能源产业链影响。",
+        "market_impact": "油气、金属、电力及相关运输和化工资产可能率先反应。",
+        "watch_indicators": [
+          "产量与库存",
+          "运输设施运行",
+          "现货、期货与运费变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_705c694c00efe7969e10",
+          "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-top-1022-rdf",
+          "title": "Chile suspends Anglo American copper mine after pollution spill",
+          "summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-19T21:30:00+00:00",
+          "fetched_at": "2026-12-19T22:08:20.565624+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_4030b1dbfec3f1fb3284",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_campaign=rss&at_medium=RSS",
+          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+          "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-19T19:07:20+00:00",
+          "fetched_at": "2026-12-19T22:08:19.790536+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_5c6bb027a882c98239dc",
+      "title": "Israel imposes sweeping movement restrictions across West Bank",
+      "category": "军事安全",
+      "score": 66.0,
+      "score_breakdown": {
+        "coverage": 11.0,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 21.0,
+        "recency": 20.9,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-19T12:27:30+00:00",
-      "last_updated": "2026-12-19T17:20:20+00:00",
+      "first_seen": "2026-12-19T15:11:58+00:00",
+      "last_updated": "2026-12-19T20:52:16+00:00",
       "source_count": 1,
-      "article_count": 4,
+      "article_count": 2,
       "sources": [
         "Al Jazeera"
       ],
@@ -146,31 +325,115 @@
         "Middle East"
       ],
       "keywords": [
-        "peacekeepers",
-        "israeli",
-        "strike",
-        "killed",
-        "nepal",
-        "syria",
-        "accountability",
-        "israel"
+        "west",
+        "bank",
+        "israel",
+        "occupied",
+        "operation",
+        "across",
+        "jerusalem",
+        "daily"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的4篇报道，当前关注的军事安全事件为“Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“Israel imposes sweeping movement restrictions across West Bank”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Israel",
+          "West Bank Jerusalem Daily",
+          "West Bank"
+        ],
+        "latest_progress": [
+          "12月19日 20:52 UTC，Al Jazeera报道：“Israel imposes sweeping movement restrictions across West Bank”。",
+          "12月19日 15:11 UTC，Al Jazeera报道：“Jerusalem Daily: Israel tightens grip on occupied West Bank”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_c2490b29f95477e507b0",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+          "title": "Israel imposes sweeping movement restrictions across West Bank",
+          "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T20:52:16+00:00",
+          "fetched_at": "2026-12-19T22:08:20.939583+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_3bead2c0fcbce038eb13",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+          "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+          "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T15:11:58+00:00",
+          "fetched_at": "2026-12-19T22:08:20.940994+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_8b9f14747cc4d9ff242b",
+      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "category": "军事安全",
+      "score": 63.1,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 18.0,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T15:45:05+00:00",
+      "last_updated": "2026-12-19T17:20:20+00:00",
+      "source_count": 1,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "killed",
+        "israeli",
+        "strike",
+        "southern",
+        "lebanon",
+        "peacekeepers",
+        "gaza",
+        "mother"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
           "Gaza",
           "Israeli",
           "Lebanon",
-          "UN",
-          "Nepal",
-          "Syria",
-          "Israel"
+          "UN"
         ],
         "latest_progress": [
           "12月19日 17:20 UTC，Al Jazeera报道：“Gaza family mourns mother and daughter killed in Israeli strike”。",
-          "12月19日 15:45 UTC，Al Jazeera报道：“Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit”。",
-          "12月19日 13:41 UTC，Al Jazeera报道：“Nepal, Syria press Israel for accountability over peacekeepers’ deaths”。"
+          "12月19日 15:45 UTC，Al Jazeera报道：“Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -191,7 +454,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-19T17:20:20+00:00",
-          "fetched_at": "2026-12-19T18:25:57.657909+00:00",
+          "fetched_at": "2026-12-19T22:08:20.940628+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -206,37 +469,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-19T15:45:05+00:00",
-          "fetched_at": "2026-12-19T18:25:57.658294+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_6887224221f7e95db280",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-          "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-          "summary": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T13:41:45+00:00",
-          "fetched_at": "2026-12-19T18:25:57.659029+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_43f472abf278f9209f48",
-          "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-          "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-          "summary": "Nepal's FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T12:27:30+00:00",
-          "fetched_at": "2026-12-19T18:25:57.659906+00:00",
+          "fetched_at": "2026-12-19T22:08:20.940910+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -245,21 +478,21 @@
       ]
     },
     {
-      "event_id": "evt_e1519c47b1bc4462f273",
-      "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
-      "category": "军事安全",
-      "score": 64.3,
+      "event_id": "evt_3caf1cf33e82c16b152a",
+      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "category": "产业供应链",
+      "score": 62.7,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 19.2,
+        "recency": 20.2,
         "credibility": 10.0,
-        "impact": 13.0,
+        "impact": 10.4,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-19T11:08:04+00:00",
-      "last_updated": "2026-12-19T15:11:58+00:00",
+      "first_seen": "2026-12-19T17:19:35+00:00",
+      "last_updated": "2026-12-19T20:02:06+00:00",
       "source_count": 1,
       "article_count": 2,
       "sources": [
@@ -269,27 +502,112 @@
         "Middle East"
       ],
       "keywords": [
-        "occupied",
-        "west",
-        "bank",
-        "israel",
-        "operation",
-        "across",
-        "scale",
-        "launched"
+        "strikes",
+        "saudi",
+        "saudi-led",
+        "hit",
+        "sanaa",
+        "houthis",
+        "power",
+        "stations"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“What is the scale of Israel’s ‘operation’ in the occupied West Bank?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的产业供应链事件为“Houthis claim strikes on Saudi power stations, urge port evacuations”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "生产、物流或贸易规则变化可能造成跨行业交付与成本冲击。",
         "participants": [
-          "Jerusalem Daily",
-          "Israel",
-          "West Bank What",
-          "West Bank"
+          "Houthis",
+          "Saudi",
+          "Sanaa"
         ],
         "latest_progress": [
-          "12月19日 15:11 UTC，Al Jazeera报道：“Jerusalem Daily: Israel tightens grip on occupied West Bank”。",
-          "12月19日 11:08 UTC，Al Jazeera报道：“What is the scale of Israel’s ‘operation’ in the occupied West Bank?”。"
+          "12月19日 20:02 UTC，Al Jazeera报道：“Houthis claim strikes on Saudi power stations, urge port evacuations”。",
+          "12月19日 17:19 UTC，Al Jazeera报道：“Saudi-led strikes hit Sanaa as Houthis target Saudi power stations”。"
+        ],
+        "china_impact": "关注出口订单、关键零部件供给、航运成本及产业链迁移。",
+        "market_impact": "制造、航运、港口和受影响行业公司的盈利预期可能变化。",
+        "watch_indicators": [
+          "港口和工厂运行率",
+          "交货周期与运价",
+          "企业订单及库存"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_ebbd9f84d90dd5e3098d",
+          "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+          "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+          "summary": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T20:02:06+00:00",
+          "fetched_at": "2026-12-19T22:08:20.939803+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_7035cb76fb8b7d48f839",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+          "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+          "summary": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T17:19:35+00:00",
+          "fetched_at": "2026-12-19T22:08:20.940720+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_7cd262417406eaa0b242",
+      "title": "Three survivors rescued after US boat strike in Pacific",
+      "category": "军事安全",
+      "score": 62.2,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.1,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T21:10:29+00:00",
+      "last_updated": "2026-12-19T21:10:29+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "three",
+        "survivors",
+        "rescued",
+        "strike",
+        "pacific",
+        "boat",
+        "military",
+        "vessel"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Three survivors rescued after US boat strike in Pacific”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "US",
+          "Pacific"
+        ],
+        "latest_progress": [
+          "12月19日 21:10 UTC，Al Jazeera报道：“Three survivors rescued after US boat strike in Pacific”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -302,30 +620,15 @@
       },
       "articles": [
         {
-          "article_id": "art_3bead2c0fcbce038eb13",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-          "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-          "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+          "article_id": "art_8799887db440f1821ff9",
+          "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+          "title": "Three survivors rescued after US boat strike in Pacific",
+          "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-19T15:11:58+00:00",
-          "fetched_at": "2026-12-19T18:25:57.658413+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_9fd7051a11412b792f28",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
-          "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
-          "summary": "Israel has launched a major military operation across the occupied West Bank, citing alleged ‘security threats'.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T11:08:04+00:00",
-          "fetched_at": "2026-12-19T18:25:57.660655+00:00",
+          "published_at": "2026-12-19T21:10:29+00:00",
+          "fetched_at": "2026-12-19T22:08:20.939375+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -334,15 +637,158 @@
       ]
     },
     {
-      "event_id": "evt_c3ffdd1fc57203d3dbc6",
-      "title": "Sudan war still world's largest humanitarian crisis",
+      "event_id": "evt_15e21b762ddb30f7ed81",
+      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
       "category": "军事安全",
-      "score": 61.1,
+      "score": 62.0,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.6,
+        "recency": 20.9,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T20:56:48+00:00",
+      "last_updated": "2026-12-19T20:56:48+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "cuba",
+        "leader",
+        "warns",
+        "hell",
+        "earth",
+        "attacked",
+        "tensions",
+        "rise"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Cuba",
+          "US"
+        ],
+        "latest_progress": [
+          "12月19日 20:56 UTC，Al Jazeera报道：“Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_c6acee3841259f1930c2",
+          "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+          "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+          "summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T20:56:48+00:00",
+          "fetched_at": "2026-12-19T22:08:20.939481+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_526bae3c61d60144eb0f",
+      "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+      "category": "军事安全",
+      "score": 59.8,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.3,
+        "credibility": 9.5,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T18:57:00+00:00",
+      "last_updated": "2026-12-19T18:57:00+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "clashes",
+        "supporters",
+        "ousted",
+        "hasina",
+        "bangladesh",
+        "killed",
+        "between",
+        "security"
+      ],
+      "analysis": {
+        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的军事安全事件为“Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Bangladesh",
+          "PM",
+          "Hasina"
+        ],
+        "latest_progress": [
+          "12月19日 18:57 UTC，DW Top Stories报道：“Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_d28e715e6e396872386d",
+          "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-top-1022-rdf",
+          "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+          "summary": "The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-19T18:57:00+00:00",
+          "fetched_at": "2026-12-19T22:08:20.565821+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c3ffdd1fc57203d3dbc6",
+      "title": "Sudan war still world's largest humanitarian crisis",
+      "category": "军事安全",
+      "score": 58.2,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 17.6,
         "credibility": 9.5,
         "impact": 13.0,
         "velocity": 5.0
@@ -395,497 +841,10 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-19T16:49:00+00:00",
-          "fetched_at": "2026-12-19T18:25:57.429999+00:00",
+          "fetched_at": "2026-12-19T22:08:20.566053+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_1689ab4ede5a1b0dbd24",
-      "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-      "category": "社会突发",
-      "score": 60.3,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 20.5,
-        "credibility": 10.0,
-        "impact": 11.7,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T16:46:55+00:00",
-      "last_updated": "2026-12-19T16:46:55+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "protest",
-        "israel",
-        "death",
-        "penalty",
-        "law",
-        "embassy",
-        "palestinian",
-        "prisoners"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的社会突发事件为“‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
-        "participants": [
-          "Palestinian",
-          "Israel"
-        ],
-        "latest_progress": [
-          "12月19日 16:46 UTC，Al Jazeera报道：“‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy”。"
-        ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
-        "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_b8cb26016c3b638cf0fa",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-          "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-          "summary": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T16:46:55+00:00",
-          "fetched_at": "2026-12-19T18:25:57.658173+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_c13678da8b248651089c",
-      "title": "Gas station explosion injures several and destroys cars in Nigeria",
-      "category": "能源资源",
-      "score": 60.1,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.1,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T17:22:24+00:00",
-      "last_updated": "2026-12-19T17:22:24+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "gas",
-        "station",
-        "explosion",
-        "injures",
-        "several",
-        "destroys",
-        "cars",
-        "nigeria"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的能源资源事件为“Gas station explosion injures several and destroys cars in Nigeria”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "能源与关键资源供需变化会传导至通胀、工业成本和国家安全。",
-        "participants": [
-          "Gas",
-          "Nigeria"
-        ],
-        "latest_progress": [
-          "12月19日 17:22 UTC，Al Jazeera报道：“Gas station explosion injures several and destroys cars in Nigeria”。"
-        ],
-        "china_impact": "关注进口成本、供应稳定性、战略储备以及新能源产业链影响。",
-        "market_impact": "油气、金属、电力及相关运输和化工资产可能率先反应。",
-        "watch_indicators": [
-          "产量与库存",
-          "运输设施运行",
-          "现货、期货与运费变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_ed660e6db98a68530377",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-          "title": "Gas station explosion injures several and destroys cars in Nigeria",
-          "summary": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T17:22:24+00:00",
-          "fetched_at": "2026-12-19T18:25:57.657769+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_3caf1cf33e82c16b152a",
-      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-      "category": "能源资源",
-      "score": 60.1,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.0,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T17:19:35+00:00",
-      "last_updated": "2026-12-19T17:19:35+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "saudi-led",
-        "hit",
-        "sanaa",
-        "strikes",
-        "houthis",
-        "target",
-        "saudi",
-        "power"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的能源资源事件为“Saudi-led strikes hit Sanaa as Houthis target Saudi power stations”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "能源与关键资源供需变化会传导至通胀、工业成本和国家安全。",
-        "participants": [
-          "Saudi",
-          "Sanaa",
-          "Houthis"
-        ],
-        "latest_progress": [
-          "12月19日 17:19 UTC，Al Jazeera报道：“Saudi-led strikes hit Sanaa as Houthis target Saudi power stations”。"
-        ],
-        "china_impact": "关注进口成本、供应稳定性、战略储备以及新能源产业链影响。",
-        "market_impact": "油气、金属、电力及相关运输和化工资产可能率先反应。",
-        "watch_indicators": [
-          "产量与库存",
-          "运输设施运行",
-          "现货、期货与运费变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_7035cb76fb8b7d48f839",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-          "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-          "summary": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T17:19:35+00:00",
-          "fetched_at": "2026-12-19T18:25:57.658040+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_9191288005a71eedbf7a",
-      "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
-      "category": "国际政治",
-      "score": 60.1,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 16.9,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T11:17:13+00:00",
-      "last_updated": "2026-12-19T12:10:09+00:00",
-      "source_count": 1,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "kataib",
-        "hezbollah",
-        "iraq",
-        "seizes",
-        "weapons",
-        "inside",
-        "push",
-        "disarm"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的国际政治事件为“Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Displaced Iraqis",
-          "Kataib Hezbollah",
-          "Iraq",
-          "Inside"
-        ],
-        "latest_progress": [
-          "12月19日 12:10 UTC，Al Jazeera报道：“Displaced Iraqis return home as Kataib Hezbollah withdraws”。",
-          "12月19日 11:17 UTC，Al Jazeera报道：“Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_d90583875718e7d2c7e7",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
-          "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
-          "summary": "Fighters from Iran-backed Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Nasr in central Iraq.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T12:10:09+00:00",
-          "fetched_at": "2026-12-19T18:25:57.660025+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_d9abc1d5799ca44ab199",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
-          "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
-          "summary": "Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the Iran-aligned group: Why now?",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T11:17:13+00:00",
-          "fetched_at": "2026-12-19T18:25:57.660530+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_3b5960f2246874134ece",
-      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-      "category": "国际政治",
-      "score": 60.1,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 8.4,
-        "credibility": 9.7,
-        "impact": 11.0,
-        "velocity": 1.3
-      },
-      "first_seen": "2026-12-17T07:52:54+00:00",
-      "last_updated": "2026-12-18T19:17:00+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "BBC World",
-        "DW Top Stories",
-        "NPR World"
-      ],
-      "regions": [
-        "Europe",
-        "North America"
-      ],
-      "keywords": [
-        "veto",
-        "epstein",
-        "bill",
-        "president",
-        "trump",
-        "trump's",
-        "before",
-        "become"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的3篇报道，当前关注的国际政治事件为“Watch: Moment Trump's last-minute veto of Epstein bill is read to House”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "What",
-          "Epstein",
-          "Congress",
-          "Trump",
-          "And",
-          "SCOTUS",
-          "DOJ",
-          "Jean Carroll"
-        ],
-        "latest_progress": [
-          "12月18日 19:17 UTC，DW Top Stories报道：“What will happen to Epstein files after Congress overrides Trump veto?”。",
-          "12月17日 12:13 UTC，NPR World报道：“Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case”。",
-          "12月17日 07:52 UTC，BBC World报道：“Watch: Moment Trump's last-minute veto of Epstein bill is read to House”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_28e16bf594db3ad04146",
-          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-top-1022-rdf",
-          "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-          "summary": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-18T19:17:00+00:00",
-          "fetched_at": "2026-12-19T18:25:57.432028+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_cce5e86fb37bc7eb7868",
-          "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-          "canonical_url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-          "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-          "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-17T12:13:24+00:00",
-          "fetched_at": "2026-12-19T18:25:57.546513+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_d8db87bca3dd2192dc1b",
-          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_campaign=rss&at_medium=RSS",
-          "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-          "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-17T07:52:54+00:00",
-          "fetched_at": "2026-12-19T18:25:56.789038+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb20/live/537b7d30-fa22-11f1-91c1-c7d81c9d339a.png"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_2beb344fe70b130d5867",
-      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-      "category": "军事安全",
-      "score": 59.0,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 18.0,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T13:33:31+00:00",
-      "last_updated": "2026-12-19T13:33:31+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "israel",
-        "groups",
-        "funding",
-        "five",
-        "palestinian",
-        "armed",
-        "accused",
-        "gaza"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Is Israel funding five Palestinian armed groups accused of Gaza war crimes?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Is Israel",
-          "Palestinian",
-          "Gaza"
-        ],
-        "latest_progress": [
-          "12月19日 13:33 UTC，Al Jazeera报道：“Is Israel funding five Palestinian armed groups accused of Gaza war crimes?”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_acc42eeea294dabda7e0",
-          "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-          "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-          "summary": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T13:33:31+00:00",
-          "fetched_at": "2026-12-19T18:25:57.659148+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
           "image_url": null
         }
       ]
