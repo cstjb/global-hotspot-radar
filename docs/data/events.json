@@ -1,11 +1,15 @@
 {
-  "generated_at": "2026-12-19T07:54:58.722493+00:00",
+  "generated_at": "2026-12-19T14:10:51.148020+00:00",
   "event_count": 10,
   "run": {
     "status": "partial",
-    "articles_fetched": 128,
-    "articles_unique": 128,
+    "articles_fetched": 78,
+    "articles_unique": 78,
     "errors": [
+      {
+        "source": "GDELT: (conflict OR election OR economy OR technolog",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
+      },
       {
         "source": "GDELT: (geopolitics OR security OR supply chain OR a",
         "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
@@ -14,52 +18,55 @@
   },
   "events": [
     {
-      "event_id": "evt_411df23b6ba49cd92400",
-      "title": "Rubio clears way to deport Somali refugees without permanent residence",
+      "event_id": "evt_5f3730da1a5900c656ab",
+      "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
       "category": "军事安全",
-      "score": 72.1,
+      "score": 69.5,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 21.2,
-        "credibility": 9.8,
+        "coverage": 13.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.6,
+        "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-19T04:57:37+00:00",
-      "last_updated": "2026-12-19T07:00:00+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-19T08:53:59+00:00",
+      "last_updated": "2026-12-19T13:41:45+00:00",
+      "source_count": 1,
+      "article_count": 3,
       "sources": [
-        "Al Jazeera",
-        "DW Top Stories"
+        "Al Jazeera"
       ],
       "regions": [
-        "Europe",
         "Middle East"
       ],
       "keywords": [
-        "refugees",
-        "deport",
-        "somali",
-        "green",
-        "cards",
-        "somalis",
-        "rubio",
-        "clears"
+        "syria",
+        "peacekeepers",
+        "accountability",
+        "nepali",
+        "killed",
+        "israel",
+        "four",
+        "nepal"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Rubio clears way to deport Somali refugees without permanent residence”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的3篇报道，当前关注的军事安全事件为“Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Trump",
-          "Somali",
-          "Rubio"
+          "Nepal",
+          "Syria",
+          "Israel",
+          "Israeli",
+          "We",
+          "Families",
+          "Nepali"
         ],
         "latest_progress": [
-          "12月19日 07:00 UTC，DW Top Stories报道：“Trump administration moves to deport 4,400 Somali refugees”。",
-          "12月19日 04:57 UTC，Al Jazeera报道：“Rubio clears way to deport Somali refugees without permanent residence”。"
+          "12月19日 13:41 UTC，Al Jazeera报道：“Nepal, Syria press Israel for accountability over peacekeepers’ deaths”。",
+          "12月19日 12:27 UTC，Al Jazeera报道：“Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers”。",
+          "12月19日 08:53 UTC，Al Jazeera报道：“‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -72,30 +79,45 @@
       },
       "articles": [
         {
-          "article_id": "art_27a7939fe4afba1230d3",
-          "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-top-1022-rdf",
-          "title": "Trump administration moves to deport 4,400 Somali refugees",
-          "summary": "The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities \"have refused to process.\"",
-          "source": "DW Top Stories",
+          "article_id": "art_6887224221f7e95db280",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+          "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+          "summary": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-19T07:00:00+00:00",
-          "fetched_at": "2026-12-19T07:54:57.185291+00:00",
+          "published_at": "2026-12-19T13:41:45+00:00",
+          "fetched_at": "2026-12-19T14:10:50.240062+00:00",
           "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_fe72d3538f3d313d8be8",
-          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
-          "title": "Rubio clears way to deport Somali refugees without permanent residence",
-          "summary": "US State Department deems Somali refugees who lack green cards a potential threat to national security.",
+          "article_id": "art_43f472abf278f9209f48",
+          "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+          "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+          "summary": "Nepal's FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-19T04:57:37+00:00",
-          "fetched_at": "2026-12-19T07:54:57.456640+00:00",
+          "published_at": "2026-12-19T12:27:30+00:00",
+          "fetched_at": "2026-12-19T14:10:50.240773+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_a77ee83bd79665257222",
+          "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+          "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+          "summary": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T08:53:59+00:00",
+          "fetched_at": "2026-12-19T14:10:50.241779+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -104,55 +126,156 @@
       ]
     },
     {
-      "event_id": "evt_a98f36b2ae9532831355",
-      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
-      "category": "国际政治",
-      "score": 69.9,
+      "event_id": "evt_be444ef4bc39ed3f37d0",
+      "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+      "category": "军事安全",
+      "score": 67.4,
       "score_breakdown": {
         "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 7.5,
-        "recency": 15.8,
-        "credibility": 9.7,
-        "impact": 11.0,
-        "velocity": 1.2
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.4,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-17T10:22:33+00:00",
-      "last_updated": "2026-12-18T23:54:45+00:00",
-      "source_count": 3,
+      "first_seen": "2026-12-19T08:31:49+00:00",
+      "last_updated": "2026-12-19T11:08:04+00:00",
+      "source_count": 1,
       "article_count": 3,
       "sources": [
-        "Al Jazeera",
-        "DW Top Stories",
-        "NPR World"
+        "Al Jazeera"
       ],
       "regions": [
-        "Europe",
-        "Middle East",
-        "North America"
+        "Middle East"
       ],
       "keywords": [
-        "philippine",
-        "sara",
-        "duterte",
-        "impeachment",
-        "senators",
-        "guilty",
-        "unexplained",
-        "wealth"
+        "occupied",
+        "west",
+        "bank",
+        "across",
+        "israeli",
+        "israel",
+        "operation",
+        "forces"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories、NPR World等来源的3篇报道，当前关注的国际政治事件为“Sara Duterte’s impeachment is no victory for Philippine democracy”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据Al Jazeera等来源的3篇报道，当前关注的军事安全事件为“Israeli army shuts roads, tightens restrictions across occupied West Bank”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Sara Duterte",
-          "Philippine",
-          "What Sara Duterte"
+          "What",
+          "Israel",
+          "West Bank",
+          "West Bank Israeli"
         ],
         "latest_progress": [
-          "12月18日 23:54 UTC，Al Jazeera报道：“Sara Duterte’s impeachment is no victory for Philippine democracy”。",
-          "12月18日 13:35 UTC，DW Top Stories报道：“What Sara Duterte's ouster means for Philippine politics”。",
-          "12月17日 10:22 UTC，NPR World报道：“Philippine senators find Sara Duterte guilty of having unexplained wealth”。"
+          "12月19日 11:08 UTC，Al Jazeera报道：“What is the scale of Israel’s ‘operation’ in the occupied West Bank?”。",
+          "12月19日 08:41 UTC，Al Jazeera报道：“Israel launches large-scale ‘military operation’ in occupied West Bank”。",
+          "12月19日 08:31 UTC，Al Jazeera报道：“Israeli army shuts roads, tightens restrictions across occupied West Bank”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_9fd7051a11412b792f28",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
+          "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
+          "summary": "Israel has launched a major military operation across the occupied West Bank, citing alleged ‘security threats'.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T11:08:04+00:00",
+          "fetched_at": "2026-12-19T14:10:50.241293+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_1bfa2b5de9845d3a6429",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+          "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+          "summary": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T08:41:21+00:00",
+          "fetched_at": "2026-12-19T14:10:50.241878+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_2290efeeb918f26f2530",
+          "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+          "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+          "summary": "Israeli forces close 50 checkpoints and restrict movement across the territory, claiming unspecified 'security threats'.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T08:31:49+00:00",
+          "fetched_at": "2026-12-19T14:10:50.241975+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_9191288005a71eedbf7a",
+      "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+      "category": "国际政治",
+      "score": 63.4,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.2,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T11:17:13+00:00",
+      "last_updated": "2026-12-19T12:10:09+00:00",
+      "source_count": 1,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "kataib",
+        "hezbollah",
+        "iraq",
+        "seizes",
+        "weapons",
+        "inside",
+        "push",
+        "disarm"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的国际政治事件为“Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Displaced Iraqis",
+          "Kataib Hezbollah",
+          "Iraq",
+          "Inside"
+        ],
+        "latest_progress": [
+          "12月19日 12:10 UTC，Al Jazeera报道：“Displaced Iraqis return home as Kataib Hezbollah withdraws”。",
+          "12月19日 11:17 UTC，Al Jazeera报道：“Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -165,48 +288,105 @@
       },
       "articles": [
         {
-          "article_id": "art_997e478aa10e79ecdb84",
-          "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
-          "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
-          "summary": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
+          "article_id": "art_d90583875718e7d2c7e7",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+          "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
+          "summary": "Fighters from Iran-backed Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Nasr in central Iraq.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-18T23:54:45+00:00",
-          "fetched_at": "2026-12-19T07:54:57.458059+00:00",
+          "published_at": "2026-12-19T12:10:09+00:00",
+          "fetched_at": "2026-12-19T14:10:50.240869+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_9e39161bcea6e9b300d3",
-          "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-top-1022-rdf",
-          "title": "What Sara Duterte's ouster means for Philippine politics",
-          "summary": "The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But \"Dutertismo,\" the political movement her family has inspired, is far from over. Ana P. Santos reports.",
-          "source": "DW Top Stories",
+          "article_id": "art_d9abc1d5799ca44ab199",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
+          "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
+          "summary": "Prime Minister Ali al-Zaidi has dissolved three PMF brigades tied to the Iran-aligned group: Why now?",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-18T13:35:00+00:00",
-          "fetched_at": "2026-12-19T07:54:57.186313+00:00",
+          "published_at": "2026-12-19T11:17:13+00:00",
+          "fetched_at": "2026-12-19T14:10:50.241202+00:00",
           "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
-        },
+        }
+      ]
+    },
+    {
+      "event_id": "evt_2beb344fe70b130d5867",
+      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+      "category": "军事安全",
+      "score": 62.5,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.4,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T13:33:31+00:00",
+      "last_updated": "2026-12-19T13:33:31+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "israel",
+        "groups",
+        "funding",
+        "five",
+        "palestinian",
+        "armed",
+        "accused",
+        "gaza"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Is Israel funding five Palestinian armed groups accused of Gaza war crimes?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Is Israel",
+          "Palestinian",
+          "Gaza"
+        ],
+        "latest_progress": [
+          "12月19日 13:33 UTC，Al Jazeera报道：“Is Israel funding five Palestinian armed groups accused of Gaza war crimes?”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
         {
-          "article_id": "art_8b9b61dacaeeaaa93536",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-          "canonical_url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-          "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-          "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
-          "source": "NPR World",
+          "article_id": "art_acc42eeea294dabda7e0",
+          "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+          "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+          "summary": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-17T10:22:33+00:00",
-          "fetched_at": "2026-12-19T07:54:57.307424+00:00",
+          "published_at": "2026-12-19T13:33:31+00:00",
+          "fetched_at": "2026-12-19T14:10:50.240177+00:00",
           "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
         }
       ]
@@ -215,12 +395,12 @@
       "event_id": "evt_3b5960f2246874134ece",
       "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
       "category": "国际政治",
-      "score": 64.7,
+      "score": 61.7,
       "score_breakdown": {
         "coverage": 13.9,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 13.0,
+        "recency": 10.0,
         "credibility": 9.7,
         "impact": 11.0,
         "velocity": 1.3
@@ -285,7 +465,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-18T19:17:00+00:00",
-          "fetched_at": "2026-12-19T07:54:57.185817+00:00",
+          "fetched_at": "2026-12-19T14:10:50.062523+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -300,7 +480,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-17T12:13:24+00:00",
-          "fetched_at": "2026-12-19T07:54:57.307328+00:00",
+          "fetched_at": "2026-12-19T14:10:50.119938+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -315,7 +495,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-17T07:52:54+00:00",
-          "fetched_at": "2026-12-19T07:54:54.917439+00:00",
+          "fetched_at": "2026-12-19T14:10:49.672037+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -324,51 +504,353 @@
       ]
     },
     {
-      "event_id": "evt_8541a301bcd1b607a184",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "category": "国际政治",
-      "score": 63.6,
+      "event_id": "evt_fa78bd16c44dfd60720a",
+      "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+      "category": "军事安全",
+      "score": 61.1,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
+        "coverage": 6.9,
+        "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 17.1,
-        "credibility": 9.8,
-        "impact": 11.0,
+        "recency": 20.6,
+        "credibility": 9.5,
+        "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-19T00:12:39+00:00",
-      "last_updated": "2026-12-19T01:54:00+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-19T12:34:00+00:00",
+      "last_updated": "2026-12-19T12:34:00+00:00",
+      "source_count": 1,
+      "article_count": 1,
       "sources": [
-        "BBC World",
         "DW Top Stories"
       ],
       "regions": [
         "Europe"
       ],
       "keywords": [
-        "soldier",
-        "capture",
-        "fraud",
-        "bet",
-        "maduro's",
-        "using",
-        "venezuelan",
-        "polymarket"
+        "niger",
+        "expulsion",
+        "mahamid",
+        "arabs",
+        "leaves",
+        "future",
+        "uncertain",
+        "all"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的军事安全事件为“Niger: Expulsion of Mahamid Arabs leaves future uncertain for all”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "US",
-          "Polymarket",
-          "Maduro"
+          "Niger",
+          "Expulsion",
+          "Mahamid Arabs"
         ],
         "latest_progress": [
-          "12月19日 01:54 UTC，DW Top Stories报道：“US soldier convicted of fraud for Polymarket bets on Maduro's capture”。",
-          "12月19日 00:12 UTC，BBC World报道：“US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster”。"
+          "12月19日 12:34 UTC，DW Top Stories报道：“Niger: Expulsion of Mahamid Arabs leaves future uncertain for all”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_d35c4befadb1daf9c181",
+          "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-top-1022-rdf",
+          "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+          "summary": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-19T12:34:00+00:00",
+          "fetched_at": "2026-12-19T14:10:50.061509+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a16eed4bb43bfbf5a4df",
+      "title": "Berlin Christmas market attack reshaped how Germany confronts terror",
+      "category": "军事安全",
+      "score": 60.2,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.1,
+        "credibility": 9.5,
+        "impact": 13.0,
+        "velocity": 1.5
+      },
+      "first_seen": "2026-12-18T14:59:00+00:00",
+      "last_updated": "2026-12-19T10:48:00+00:00",
+      "source_count": 1,
+      "article_count": 2,
+      "sources": [
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "christmas",
+        "attack",
+        "market",
+        "germany",
+        "terror",
+        "berlin",
+        "since",
+        "years"
+      ],
+      "analysis": {
+        "what_happened": "据DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Berlin Christmas market attack reshaped how Germany confronts terror”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Germany",
+          "Berlin",
+          "Christmas",
+          "Berlin Christmas"
+        ],
+        "latest_progress": [
+          "12月19日 10:48 UTC，DW Top Stories报道：“Germany news: Berlin marks 10 years since Christmas market attack”。",
+          "12月18日 14:59 UTC，DW Top Stories报道：“Berlin Christmas market attack reshaped how Germany confronts terror”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_8e25ca96400823505c1d",
+          "url": "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-top-1022-rdf",
+          "title": "Germany news: Berlin marks 10 years since Christmas market attack",
+          "summary": "Germany is honoring the victims of a terror attack on Christmas revelers 10 years ago. Chancellor Friedrich Merz says it \"left deep wounds.\" DW has more.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-19T10:48:00+00:00",
+          "fetched_at": "2026-12-19T14:10:50.061696+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_06f0e181a2688e7139f7",
+          "url": "https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988?maca=en-rss-en-top-1022-rdf",
+          "title": "Berlin Christmas market attack reshaped how Germany confronts terror",
+          "summary": "How has Germany's security situation evolved in the decade since the terror attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016?",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-18T14:59:00+00:00",
+          "fetched_at": "2026-12-19T14:10:50.062785+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a7235a8f6896349daf21",
+      "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+      "category": "军事安全",
+      "score": 60.0,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 18.9,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T10:35:14+00:00",
+      "last_updated": "2026-12-19T10:35:14+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "israeli",
+        "gaza",
+        "air",
+        "attack",
+        "central",
+        "kills",
+        "mother",
+        "teenage"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Israeli air attack on central Gaza kills mother and her teenage daughter”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Israeli",
+          "Gaza"
+        ],
+        "latest_progress": [
+          "12月19日 10:35 UTC，Al Jazeera报道：“Israeli air attack on central Gaza kills mother and her teenage daughter”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_3b7fd407178c1f5b9369",
+          "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+          "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+          "summary": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T10:35:14+00:00",
+          "fetched_at": "2026-12-19T14:10:50.241539+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_574c72dd99dd454c6f88",
+      "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+      "category": "产业供应链",
+      "score": 59.8,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.4,
+        "credibility": 10.0,
+        "impact": 10.4,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T13:29:43+00:00",
+      "last_updated": "2026-12-19T13:29:43+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "iran",
+        "targets",
+        "ship-to-ship",
+        "transfers",
+        "can",
+        "drive",
+        "down",
+        "hormuz"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的产业供应链事件为“Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "生产、物流或贸易规则变化可能造成跨行业交付与成本冲击。",
+        "participants": [
+          "Iran",
+          "Hormuz"
+        ],
+        "latest_progress": [
+          "12月19日 13:29 UTC，Al Jazeera报道：“Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?”。"
+        ],
+        "china_impact": "关注出口订单、关键零部件供给、航运成本及产业链迁移。",
+        "market_impact": "制造、航运、港口和受影响行业公司的盈利预期可能变化。",
+        "watch_indicators": [
+          "港口和工厂运行率",
+          "交货周期与运价",
+          "企业订单及库存"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_71ed4273f20c2a7db03c",
+          "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
+          "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+          "summary": "The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T13:29:43+00:00",
+          "fetched_at": "2026-12-19T14:10:50.240287+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ad52843be8787c79e1d2",
+      "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+      "category": "国际政治",
+      "score": 59.7,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.6,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T12:35:33+00:00",
+      "last_updated": "2026-12-19T12:35:33+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "senior",
+        "iranian",
+        "scholar",
+        "iraq",
+        "legitimacy",
+        "obeying",
+        "prime",
+        "minister"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Senior Iranian",
+          "Iraq",
+          "PM",
+          "US"
+        ],
+        "latest_progress": [
+          "12月19日 12:35 UTC，Al Jazeera报道：“Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -381,454 +863,15 @@
       },
       "articles": [
         {
-          "article_id": "art_3f597c61c9a83db5ca8f",
-          "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-top-1022-rdf",
-          "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
-          "summary": "A US soldier was accused of using his knowledge of plans to capture Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-19T01:54:00+00:00",
-          "fetched_at": "2026-12-19T07:54:57.185482+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_f8c1318493be047392e4",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_campaign=rss&at_medium=RSS",
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-          "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-19T00:12:39+00:00",
-          "fetched_at": "2026-12-19T07:54:54.916139+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_f94d3cfd1b73546baa34",
-      "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
-      "category": "军事安全",
-      "score": 62.1,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.5,
-        "credibility": 9.5,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T07:24:00+00:00",
-      "last_updated": "2026-12-19T07:24:00+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "surveillance",
-        "viktor",
-        "orban",
-        "weaved",
-        "repressive",
-        "web",
-        "state",
-        "hungary"
-      ],
-      "analysis": {
-        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的军事安全事件为“Viktor Orban weaved a repressive web of state surveillance in Hungary”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Viktor Orban",
-          "Hungary"
-        ],
-        "latest_progress": [
-          "12月19日 07:24 UTC，DW Top Stories报道：“Viktor Orban weaved a repressive web of state surveillance in Hungary”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_dac287b771adb3c56dba",
-          "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-top-1022-rdf",
-          "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
-          "summary": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-19T07:24:00+00:00",
-          "fetched_at": "2026-12-19T07:54:57.185177+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_c41caee60d3337a8c94e",
-      "title": "Hull City under investigation by regulator over stadium security disclosure",
-      "category": "军事安全",
-      "score": 61.8,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 20.8,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T06:32:13+00:00",
-      "last_updated": "2026-12-19T06:32:13+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "hull",
-        "stadium",
-        "city",
-        "under",
-        "investigation",
-        "regulator",
-        "security",
-        "disclosure"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Hull City under investigation by regulator over stadium security disclosure”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Hull City"
-        ],
-        "latest_progress": [
-          "12月19日 06:32 UTC，Al Jazeera报道：“Hull City under investigation by regulator over stadium security disclosure”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_021a5b5050f849cfe777",
-          "url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
-          "title": "Hull City under investigation by regulator over stadium security disclosure",
-          "summary": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
+          "article_id": "art_bb067c45d519dae7c830",
+          "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+          "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
+          "summary": "Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-19T06:32:13+00:00",
-          "fetched_at": "2026-12-19T07:54:57.456127+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_ddae37059d773663926d",
-      "title": "‘I just want my son’: Families of Indian miners reject compensation offer",
-      "category": "社会突发",
-      "score": 61.0,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.3,
-        "credibility": 10.0,
-        "impact": 11.7,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T07:07:34+00:00",
-      "last_updated": "2026-12-19T07:07:34+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "indian",
-        "miners",
-        "compensation",
-        "just",
-        "want",
-        "son",
-        "families",
-        "reject"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的社会突发事件为“‘I just want my son’: Families of Indian miners reject compensation offer”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
-        "participants": [
-          "Families",
-          "Indian"
-        ],
-        "latest_progress": [
-          "12月19日 07:07 UTC，Al Jazeera报道：“‘I just want my son’: Families of Indian miners reject compensation offer”。"
-        ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
-        "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_841e3fad842bd6472def",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss",
-          "title": "‘I just want my son’: Families of Indian miners reject compensation offer",
-          "summary": "The loved ones of Indian miners who are still missing after an explosion last Sunday have rejected compensation.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T07:07:34+00:00",
-          "fetched_at": "2026-12-19T07:54:57.455905+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_be567bd5fb5adcde4586",
-      "title": "Hegseth casts himself apart from ‘boring’ conservatives",
-      "category": "军事安全",
-      "score": 60.8,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 19.8,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T05:20:28+00:00",
-      "last_updated": "2026-12-19T05:20:28+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "hegseth",
-        "casts",
-        "himself",
-        "apart",
-        "boring",
-        "conservatives",
-        "defense",
-        "secretary"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Hegseth casts himself apart from ‘boring’ conservatives”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Hegseth"
-        ],
-        "latest_progress": [
-          "12月19日 05:20 UTC，Al Jazeera报道：“Hegseth casts himself apart from ‘boring’ conservatives”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_9d8389b45662781341af",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
-          "title": "Hegseth casts himself apart from ‘boring’ conservatives",
-          "summary": "US Defense Secretary Pete Hegseth delivered a campaign-style speech at Turning Point USA’s AmericaFest.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T05:20:28+00:00",
-          "fetched_at": "2026-12-19T07:54:57.456525+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_aa07b696b88e75ec5e51",
-      "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
-      "category": "军事安全",
-      "score": 60.4,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 19.4,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T04:54:24+00:00",
-      "last_updated": "2026-12-19T04:54:24+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "judge",
-        "use",
-        "bars",
-        "guantanamo",
-        "hold",
-        "immigrants",
-        "awaiting",
-        "deportation"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“US judge bars use of Guantanamo to hold immigrants awaiting deportation”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "US",
-          "Guantanamo"
-        ],
-        "latest_progress": [
-          "12月19日 04:54 UTC，Al Jazeera报道：“US judge bars use of Guantanamo to hold immigrants awaiting deportation”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_7a4ecfb026b23710f9b1",
-          "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
-          "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
-          "summary": "Federal law does not permit Homeland Security to use overseas sites as immigration detention centres, judge rules.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T04:54:24+00:00",
-          "fetched_at": "2026-12-19T07:54:57.456748+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_5abb6f1c4bbb0486b649",
-      "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
-      "category": "经济金融",
-      "score": 59.5,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 19.8,
-        "credibility": 10.0,
-        "impact": 11.7,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T05:22:54+00:00",
-      "last_updated": "2026-12-19T05:22:54+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "women",
-        "shielding",
-        "families",
-        "collapse",
-        "yemeni",
-        "take",
-        "low-paid",
-        "jobs"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的经济金融事件为“‘Shielding families from collapse’: Yemeni women take on low-paid jobs”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
-        "participants": [
-          "Shielding",
-          "Yemeni"
-        ],
-        "latest_progress": [
-          "12月19日 05:22 UTC，Al Jazeera报道：“‘Shielding families from collapse’: Yemeni women take on low-paid jobs”。"
-        ],
-        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
-        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
-        "watch_indicators": [
-          "央行与财政部门表态",
-          "通胀和就业数据",
-          "利率、汇率与资金流向"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_a7a9b6a93d3967583fa9",
-          "url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
-          "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
-          "summary": "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T05:22:54+00:00",
-          "fetched_at": "2026-12-19T07:54:57.456430+00:00",
+          "published_at": "2026-12-19T12:35:33+00:00",
+          "fetched_at": "2026-12-19T14:10:50.240682+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
