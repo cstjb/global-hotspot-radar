@@ -1,40 +1,144 @@
 {
-  "generated_at": "2026-12-19T14:10:51.148020+00:00",
+  "generated_at": "2026-12-19T18:25:58.968418+00:00",
   "event_count": 10,
   "run": {
     "status": "partial",
-    "articles_fetched": 78,
-    "articles_unique": 78,
+    "articles_fetched": 132,
+    "articles_unique": 132,
     "errors": [
       {
         "source": "GDELT: (conflict OR election OR economy OR technolog",
         "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
-      },
-      {
-        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
       }
     ]
   },
   "events": [
     {
-      "event_id": "evt_5f3730da1a5900c656ab",
-      "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-      "category": "军事安全",
-      "score": 69.5,
+      "event_id": "evt_8541a301bcd1b607a184",
+      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+      "category": "国际政治",
+      "score": 72.8,
       "score_breakdown": {
         "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 19.2,
+        "credibility": 9.8,
+        "impact": 11.0,
+        "velocity": 3.0
+      },
+      "first_seen": "2026-12-19T00:12:39+00:00",
+      "last_updated": "2026-12-19T15:11:18+00:00",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "soldier",
+        "fraud",
+        "capture",
+        "polymarket",
+        "wire",
+        "bet",
+        "maduro's",
+        "gannon"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的国际政治事件为“US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "US",
+          "Nicolas Maduro Polymarket",
+          "Polymarket",
+          "Maduro"
+        ],
+        "latest_progress": [
+          "12月19日 15:11 UTC，Al Jazeera报道：“US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others”。",
+          "12月19日 01:54 UTC，DW Top Stories报道：“US soldier convicted of fraud for Polymarket bets on Maduro's capture”。",
+          "12月19日 00:12 UTC，BBC World报道：“US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_2478fc1811f39224a13d",
+          "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+          "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+          "summary": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T15:11:18+00:00",
+          "fetched_at": "2026-12-19T18:25:57.658542+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_3f597c61c9a83db5ca8f",
+          "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-top-1022-rdf",
+          "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
+          "summary": "A US soldier was accused of using his knowledge of plans to capture Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-19T01:54:00+00:00",
+          "fetched_at": "2026-12-19T18:25:57.431642+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_f8c1318493be047392e4",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_campaign=rss&at_medium=RSS",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+          "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-19T00:12:39+00:00",
+          "fetched_at": "2026-12-19T18:25:56.788075+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e7d8346a28f98f903829",
+      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "category": "军事安全",
+      "score": 71.2,
+      "score_breakdown": {
+        "coverage": 16.1,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 21.6,
+        "recency": 21.0,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-19T08:53:59+00:00",
-      "last_updated": "2026-12-19T13:41:45+00:00",
+      "first_seen": "2026-12-19T12:27:30+00:00",
+      "last_updated": "2026-12-19T17:20:20+00:00",
       "source_count": 1,
-      "article_count": 3,
+      "article_count": 4,
       "sources": [
         "Al Jazeera"
       ],
@@ -42,31 +146,31 @@
         "Middle East"
       ],
       "keywords": [
-        "syria",
         "peacekeepers",
-        "accountability",
-        "nepali",
+        "israeli",
+        "strike",
         "killed",
-        "israel",
-        "four",
-        "nepal"
+        "nepal",
+        "syria",
+        "accountability",
+        "israel"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的3篇报道，当前关注的军事安全事件为“Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的4篇报道，当前关注的军事安全事件为“Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
+          "Gaza",
+          "Israeli",
+          "Lebanon",
+          "UN",
           "Nepal",
           "Syria",
-          "Israel",
-          "Israeli",
-          "We",
-          "Families",
-          "Nepali"
+          "Israel"
         ],
         "latest_progress": [
-          "12月19日 13:41 UTC，Al Jazeera报道：“Nepal, Syria press Israel for accountability over peacekeepers’ deaths”。",
-          "12月19日 12:27 UTC，Al Jazeera报道：“Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers”。",
-          "12月19日 08:53 UTC，Al Jazeera报道：“‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria”。"
+          "12月19日 17:20 UTC，Al Jazeera报道：“Gaza family mourns mother and daughter killed in Israeli strike”。",
+          "12月19日 15:45 UTC，Al Jazeera报道：“Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit”。",
+          "12月19日 13:41 UTC，Al Jazeera报道：“Nepal, Syria press Israel for accountability over peacekeepers’ deaths”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -79,6 +183,36 @@
       },
       "articles": [
         {
+          "article_id": "art_dc9853b36b51ed178615",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+          "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+          "summary": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T17:20:20+00:00",
+          "fetched_at": "2026-12-19T18:25:57.657909+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_265f613ac6fc764d1591",
+          "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+          "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+          "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T15:45:05+00:00",
+          "fetched_at": "2026-12-19T18:25:57.658294+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
           "article_id": "art_6887224221f7e95db280",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
           "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
@@ -87,7 +221,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-19T13:41:45+00:00",
-          "fetched_at": "2026-12-19T14:10:50.240062+00:00",
+          "fetched_at": "2026-12-19T18:25:57.659029+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -102,22 +236,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-19T12:27:30+00:00",
-          "fetched_at": "2026-12-19T14:10:50.240773+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_a77ee83bd79665257222",
-          "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
-          "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-          "summary": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T08:53:59+00:00",
-          "fetched_at": "2026-12-19T14:10:50.241779+00:00",
+          "fetched_at": "2026-12-19T18:25:57.659906+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -126,23 +245,23 @@
       ]
     },
     {
-      "event_id": "evt_be444ef4bc39ed3f37d0",
-      "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+      "event_id": "evt_e1519c47b1bc4462f273",
+      "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
       "category": "军事安全",
-      "score": 67.4,
+      "score": 64.3,
       "score_breakdown": {
-        "coverage": 13.9,
+        "coverage": 11.0,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 19.4,
+        "recency": 19.2,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-19T08:31:49+00:00",
-      "last_updated": "2026-12-19T11:08:04+00:00",
+      "first_seen": "2026-12-19T11:08:04+00:00",
+      "last_updated": "2026-12-19T15:11:58+00:00",
       "source_count": 1,
-      "article_count": 3,
+      "article_count": 2,
       "sources": [
         "Al Jazeera"
       ],
@@ -153,25 +272,24 @@
         "occupied",
         "west",
         "bank",
-        "across",
-        "israeli",
         "israel",
         "operation",
-        "forces"
+        "across",
+        "scale",
+        "launched"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的3篇报道，当前关注的军事安全事件为“Israeli army shuts roads, tightens restrictions across occupied West Bank”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“What is the scale of Israel’s ‘operation’ in the occupied West Bank?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "What",
+          "Jerusalem Daily",
           "Israel",
-          "West Bank",
-          "West Bank Israeli"
+          "West Bank What",
+          "West Bank"
         ],
         "latest_progress": [
-          "12月19日 11:08 UTC，Al Jazeera报道：“What is the scale of Israel’s ‘operation’ in the occupied West Bank?”。",
-          "12月19日 08:41 UTC，Al Jazeera报道：“Israel launches large-scale ‘military operation’ in occupied West Bank”。",
-          "12月19日 08:31 UTC，Al Jazeera报道：“Israeli army shuts roads, tightens restrictions across occupied West Bank”。"
+          "12月19日 15:11 UTC，Al Jazeera报道：“Jerusalem Daily: Israel tightens grip on occupied West Bank”。",
+          "12月19日 11:08 UTC，Al Jazeera报道：“What is the scale of Israel’s ‘operation’ in the occupied West Bank?”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -184,6 +302,21 @@
       },
       "articles": [
         {
+          "article_id": "art_3bead2c0fcbce038eb13",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+          "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+          "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T15:11:58+00:00",
+          "fetched_at": "2026-12-19T18:25:57.658413+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
           "article_id": "art_9fd7051a11412b792f28",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
           "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
@@ -192,37 +325,291 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-19T11:08:04+00:00",
-          "fetched_at": "2026-12-19T14:10:50.241293+00:00",
+          "fetched_at": "2026-12-19T18:25:57.660655+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
-        },
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c3ffdd1fc57203d3dbc6",
+      "title": "Sudan war still world's largest humanitarian crisis",
+      "category": "军事安全",
+      "score": 61.1,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.6,
+        "credibility": 9.5,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T16:49:00+00:00",
+      "last_updated": "2026-12-19T16:49:00+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "sudan",
+        "war",
+        "humanitarian",
+        "still",
+        "world's",
+        "largest",
+        "crisis",
+        "looks"
+      ],
+      "analysis": {
+        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的军事安全事件为“Sudan war still world's largest humanitarian crisis”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Sudan"
+        ],
+        "latest_progress": [
+          "12月19日 16:49 UTC，DW Top Stories报道：“Sudan war still world's largest humanitarian crisis”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
         {
-          "article_id": "art_1bfa2b5de9845d3a6429",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
-          "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-          "summary": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
+          "article_id": "art_b3bf7f32cc44eb4b0e9a",
+          "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-top-1022-rdf",
+          "title": "Sudan war still world's largest humanitarian crisis",
+          "summary": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-19T16:49:00+00:00",
+          "fetched_at": "2026-12-19T18:25:57.429999+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1689ab4ede5a1b0dbd24",
+      "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+      "category": "社会突发",
+      "score": 60.3,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.5,
+        "credibility": 10.0,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T16:46:55+00:00",
+      "last_updated": "2026-12-19T16:46:55+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "protest",
+        "israel",
+        "death",
+        "penalty",
+        "law",
+        "embassy",
+        "palestinian",
+        "prisoners"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的社会突发事件为“‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "participants": [
+          "Palestinian",
+          "Israel"
+        ],
+        "latest_progress": [
+          "12月19日 16:46 UTC，Al Jazeera报道：“‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy”。"
+        ],
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "watch_indicators": [
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_b8cb26016c3b638cf0fa",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+          "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+          "summary": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-19T08:41:21+00:00",
-          "fetched_at": "2026-12-19T14:10:50.241878+00:00",
+          "published_at": "2026-12-19T16:46:55+00:00",
+          "fetched_at": "2026-12-19T18:25:57.658173+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
-        },
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c13678da8b248651089c",
+      "title": "Gas station explosion injures several and destroys cars in Nigeria",
+      "category": "能源资源",
+      "score": 60.1,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.1,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T17:22:24+00:00",
+      "last_updated": "2026-12-19T17:22:24+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "gas",
+        "station",
+        "explosion",
+        "injures",
+        "several",
+        "destroys",
+        "cars",
+        "nigeria"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的能源资源事件为“Gas station explosion injures several and destroys cars in Nigeria”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "能源与关键资源供需变化会传导至通胀、工业成本和国家安全。",
+        "participants": [
+          "Gas",
+          "Nigeria"
+        ],
+        "latest_progress": [
+          "12月19日 17:22 UTC，Al Jazeera报道：“Gas station explosion injures several and destroys cars in Nigeria”。"
+        ],
+        "china_impact": "关注进口成本、供应稳定性、战略储备以及新能源产业链影响。",
+        "market_impact": "油气、金属、电力及相关运输和化工资产可能率先反应。",
+        "watch_indicators": [
+          "产量与库存",
+          "运输设施运行",
+          "现货、期货与运费变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
         {
-          "article_id": "art_2290efeeb918f26f2530",
-          "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
-          "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
-          "summary": "Israeli forces close 50 checkpoints and restrict movement across the territory, claiming unspecified 'security threats'.",
+          "article_id": "art_ed660e6db98a68530377",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+          "title": "Gas station explosion injures several and destroys cars in Nigeria",
+          "summary": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-19T08:31:49+00:00",
-          "fetched_at": "2026-12-19T14:10:50.241975+00:00",
+          "published_at": "2026-12-19T17:22:24+00:00",
+          "fetched_at": "2026-12-19T18:25:57.657769+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_3caf1cf33e82c16b152a",
+      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "category": "能源资源",
+      "score": 60.1,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.0,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T17:19:35+00:00",
+      "last_updated": "2026-12-19T17:19:35+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "saudi-led",
+        "hit",
+        "sanaa",
+        "strikes",
+        "houthis",
+        "target",
+        "saudi",
+        "power"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的能源资源事件为“Saudi-led strikes hit Sanaa as Houthis target Saudi power stations”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "能源与关键资源供需变化会传导至通胀、工业成本和国家安全。",
+        "participants": [
+          "Saudi",
+          "Sanaa",
+          "Houthis"
+        ],
+        "latest_progress": [
+          "12月19日 17:19 UTC，Al Jazeera报道：“Saudi-led strikes hit Sanaa as Houthis target Saudi power stations”。"
+        ],
+        "china_impact": "关注进口成本、供应稳定性、战略储备以及新能源产业链影响。",
+        "market_impact": "油气、金属、电力及相关运输和化工资产可能率先反应。",
+        "watch_indicators": [
+          "产量与库存",
+          "运输设施运行",
+          "现货、期货与运费变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_7035cb76fb8b7d48f839",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+          "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+          "summary": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T17:19:35+00:00",
+          "fetched_at": "2026-12-19T18:25:57.658040+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -234,12 +621,12 @@
       "event_id": "evt_9191288005a71eedbf7a",
       "title": "Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups",
       "category": "国际政治",
-      "score": 63.4,
+      "score": 60.1,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.2,
+        "recency": 16.9,
         "credibility": 10.0,
         "impact": 11.0,
         "velocity": 5.0
@@ -296,7 +683,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-19T12:10:09+00:00",
-          "fetched_at": "2026-12-19T14:10:50.240869+00:00",
+          "fetched_at": "2026-12-19T18:25:57.660025+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -311,79 +698,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-19T11:17:13+00:00",
-          "fetched_at": "2026-12-19T14:10:50.241202+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_2beb344fe70b130d5867",
-      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-      "category": "军事安全",
-      "score": 62.5,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.4,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T13:33:31+00:00",
-      "last_updated": "2026-12-19T13:33:31+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "israel",
-        "groups",
-        "funding",
-        "five",
-        "palestinian",
-        "armed",
-        "accused",
-        "gaza"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Is Israel funding five Palestinian armed groups accused of Gaza war crimes?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Is Israel",
-          "Palestinian",
-          "Gaza"
-        ],
-        "latest_progress": [
-          "12月19日 13:33 UTC，Al Jazeera报道：“Is Israel funding five Palestinian armed groups accused of Gaza war crimes?”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_acc42eeea294dabda7e0",
-          "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-          "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-          "summary": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T13:33:31+00:00",
-          "fetched_at": "2026-12-19T14:10:50.240177+00:00",
+          "fetched_at": "2026-12-19T18:25:57.660530+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -395,12 +710,12 @@
       "event_id": "evt_3b5960f2246874134ece",
       "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
       "category": "国际政治",
-      "score": 61.7,
+      "score": 60.1,
       "score_breakdown": {
         "coverage": 13.9,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 10.0,
+        "recency": 8.4,
         "credibility": 9.7,
         "impact": 11.0,
         "velocity": 1.3
@@ -465,7 +780,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-18T19:17:00+00:00",
-          "fetched_at": "2026-12-19T14:10:50.062523+00:00",
+          "fetched_at": "2026-12-19T18:25:57.432028+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -480,7 +795,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-17T12:13:24+00:00",
-          "fetched_at": "2026-12-19T14:10:50.119938+00:00",
+          "fetched_at": "2026-12-19T18:25:57.546513+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -495,7 +810,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-17T07:52:54+00:00",
-          "fetched_at": "2026-12-19T14:10:49.672037+00:00",
+          "fetched_at": "2026-12-19T18:25:56.789038+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -504,182 +819,21 @@
       ]
     },
     {
-      "event_id": "evt_fa78bd16c44dfd60720a",
-      "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+      "event_id": "evt_2beb344fe70b130d5867",
+      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
       "category": "军事安全",
-      "score": 61.1,
+      "score": 59.0,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.6,
-        "credibility": 9.5,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T12:34:00+00:00",
-      "last_updated": "2026-12-19T12:34:00+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "niger",
-        "expulsion",
-        "mahamid",
-        "arabs",
-        "leaves",
-        "future",
-        "uncertain",
-        "all"
-      ],
-      "analysis": {
-        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的军事安全事件为“Niger: Expulsion of Mahamid Arabs leaves future uncertain for all”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Niger",
-          "Expulsion",
-          "Mahamid Arabs"
-        ],
-        "latest_progress": [
-          "12月19日 12:34 UTC，DW Top Stories报道：“Niger: Expulsion of Mahamid Arabs leaves future uncertain for all”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_d35c4befadb1daf9c181",
-          "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-top-1022-rdf",
-          "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
-          "summary": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-19T12:34:00+00:00",
-          "fetched_at": "2026-12-19T14:10:50.061509+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_a16eed4bb43bfbf5a4df",
-      "title": "Berlin Christmas market attack reshaped how Germany confronts terror",
-      "category": "军事安全",
-      "score": 60.2,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 19.1,
-        "credibility": 9.5,
-        "impact": 13.0,
-        "velocity": 1.5
-      },
-      "first_seen": "2026-12-18T14:59:00+00:00",
-      "last_updated": "2026-12-19T10:48:00+00:00",
-      "source_count": 1,
-      "article_count": 2,
-      "sources": [
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "christmas",
-        "attack",
-        "market",
-        "germany",
-        "terror",
-        "berlin",
-        "since",
-        "years"
-      ],
-      "analysis": {
-        "what_happened": "据DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Berlin Christmas market attack reshaped how Germany confronts terror”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Germany",
-          "Berlin",
-          "Christmas",
-          "Berlin Christmas"
-        ],
-        "latest_progress": [
-          "12月19日 10:48 UTC，DW Top Stories报道：“Germany news: Berlin marks 10 years since Christmas market attack”。",
-          "12月18日 14:59 UTC，DW Top Stories报道：“Berlin Christmas market attack reshaped how Germany confronts terror”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_8e25ca96400823505c1d",
-          "url": "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-top-1022-rdf",
-          "title": "Germany news: Berlin marks 10 years since Christmas market attack",
-          "summary": "Germany is honoring the victims of a terror attack on Christmas revelers 10 years ago. Chancellor Friedrich Merz says it \"left deep wounds.\" DW has more.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-19T10:48:00+00:00",
-          "fetched_at": "2026-12-19T14:10:50.061696+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_06f0e181a2688e7139f7",
-          "url": "https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988?maca=en-rss-en-top-1022-rdf",
-          "title": "Berlin Christmas market attack reshaped how Germany confronts terror",
-          "summary": "How has Germany's security situation evolved in the decade since the terror attack on Berlin's Breitscheidplatz Christmas market on December 19, 2016?",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-18T14:59:00+00:00",
-          "fetched_at": "2026-12-19T14:10:50.062785+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_a7235a8f6896349daf21",
-      "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-      "category": "军事安全",
-      "score": 60.0,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 18.9,
+        "recency": 18.0,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-19T10:35:14+00:00",
-      "last_updated": "2026-12-19T10:35:14+00:00",
+      "first_seen": "2026-12-19T13:33:31+00:00",
+      "last_updated": "2026-12-19T13:33:31+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
@@ -689,24 +843,25 @@
         "Middle East"
       ],
       "keywords": [
-        "israeli",
-        "gaza",
-        "air",
-        "attack",
-        "central",
-        "kills",
-        "mother",
-        "teenage"
+        "israel",
+        "groups",
+        "funding",
+        "five",
+        "palestinian",
+        "armed",
+        "accused",
+        "gaza"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Israeli air attack on central Gaza kills mother and her teenage daughter”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Is Israel funding five Palestinian armed groups accused of Gaza war crimes?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Israeli",
+          "Is Israel",
+          "Palestinian",
           "Gaza"
         ],
         "latest_progress": [
-          "12月19日 10:35 UTC，Al Jazeera报道：“Israeli air attack on central Gaza kills mother and her teenage daughter”。"
+          "12月19日 13:33 UTC，Al Jazeera报道：“Is Israel funding five Palestinian armed groups accused of Gaza war crimes?”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -719,159 +874,15 @@
       },
       "articles": [
         {
-          "article_id": "art_3b7fd407178c1f5b9369",
-          "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
-          "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-          "summary": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
+          "article_id": "art_acc42eeea294dabda7e0",
+          "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+          "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+          "summary": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-19T10:35:14+00:00",
-          "fetched_at": "2026-12-19T14:10:50.241539+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_574c72dd99dd454c6f88",
-      "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-      "category": "产业供应链",
-      "score": 59.8,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.4,
-        "credibility": 10.0,
-        "impact": 10.4,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T13:29:43+00:00",
-      "last_updated": "2026-12-19T13:29:43+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "iran",
-        "targets",
-        "ship-to-ship",
-        "transfers",
-        "can",
-        "drive",
-        "down",
-        "hormuz"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的产业供应链事件为“Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "生产、物流或贸易规则变化可能造成跨行业交付与成本冲击。",
-        "participants": [
-          "Iran",
-          "Hormuz"
-        ],
-        "latest_progress": [
-          "12月19日 13:29 UTC，Al Jazeera报道：“Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?”。"
-        ],
-        "china_impact": "关注出口订单、关键零部件供给、航运成本及产业链迁移。",
-        "market_impact": "制造、航运、港口和受影响行业公司的盈利预期可能变化。",
-        "watch_indicators": [
-          "港口和工厂运行率",
-          "交货周期与运价",
-          "企业订单及库存"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_71ed4273f20c2a7db03c",
-          "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-          "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-          "summary": "The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T13:29:43+00:00",
-          "fetched_at": "2026-12-19T14:10:50.240287+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_ad52843be8787c79e1d2",
-      "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
-      "category": "国际政治",
-      "score": 59.7,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 20.6,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T12:35:33+00:00",
-      "last_updated": "2026-12-19T12:35:33+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "senior",
-        "iranian",
-        "scholar",
-        "iraq",
-        "legitimacy",
-        "obeying",
-        "prime",
-        "minister"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Senior Iranian",
-          "Iraq",
-          "PM",
-          "US"
-        ],
-        "latest_progress": [
-          "12月19日 12:35 UTC，Al Jazeera报道：“Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_bb067c45d519dae7c830",
-          "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
-          "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
-          "summary": "Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T12:35:33+00:00",
-          "fetched_at": "2026-12-19T14:10:50.240682+00:00",
+          "published_at": "2026-12-19T13:33:31+00:00",
+          "fetched_at": "2026-12-19T18:25:57.659148+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
