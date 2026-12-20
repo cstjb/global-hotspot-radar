@@ -1,28 +1,132 @@
 {
-  "generated_at": "2026-12-19T22:08:22.171154+00:00",
+  "generated_at": "2026-12-20T00:57:21.887746+00:00",
   "event_count": 10,
   "run": {
-    "status": "partial",
-    "articles_fetched": 128,
-    "articles_unique": 128,
-    "errors": [
-      {
-        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
-      }
-    ]
+    "status": "success",
+    "articles_fetched": 178,
+    "articles_unique": 167,
+    "errors": []
   },
   "events": [
+    {
+      "event_id": "evt_526bae3c61d60144eb0f",
+      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+      "category": "军事安全",
+      "score": 74.9,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 20.9,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T18:57:00+00:00",
+      "last_updated": "2026-12-19T23:46:30+00:00",
+      "source_count": 2,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "hasina",
+        "forces",
+        "supporters",
+        "security",
+        "bangladesh",
+        "ousted",
+        "killed",
+        "clashes"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Seven killed as Hasina’s supporters clash with Bangladeshi security forces”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Seven",
+          "Hasina",
+          "Bangladeshi",
+          "Sheikh Hasina",
+          "Bangladesh",
+          "PM"
+        ],
+        "latest_progress": [
+          "12月19日 23:46 UTC，Al Jazeera报道：“Seven killed as Hasina’s supporters clash with Bangladeshi security forces”。",
+          "12月19日 22:00 UTC，Al Jazeera报道：“Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests”。",
+          "12月19日 18:57 UTC，DW Top Stories报道：“Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_319e0f63081e49d88fb8",
+          "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+          "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+          "summary": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T23:46:30+00:00",
+          "fetched_at": "2026-12-20T00:57:20.408352+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_6654d2e12bc6ef85268d",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+          "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+          "summary": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-19T22:00:39+00:00",
+          "fetched_at": "2026-12-20T00:57:20.408762+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_d28e715e6e396872386d",
+          "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-top-1022-rdf",
+          "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+          "summary": "The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-19T18:57:00+00:00",
+          "fetched_at": "2026-12-20T00:57:20.055851+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
     {
       "event_id": "evt_b4634b6660f2245f1d52",
       "title": "Police fire tear gas as anti-government protests sweep France",
       "category": "国际政治",
-      "score": 70.8,
+      "score": 68.4,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 21.8,
+        "recency": 19.4,
         "credibility": 9.8,
         "impact": 11.0,
         "velocity": 5.0
@@ -81,7 +185,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-19T21:53:46+00:00",
-          "fetched_at": "2026-12-19T22:08:20.939261+00:00",
+          "fetched_at": "2026-12-20T00:57:20.408856+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -96,7 +200,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-19T18:44:00+00:00",
-          "fetched_at": "2026-12-19T22:08:20.565900+00:00",
+          "fetched_at": "2026-12-20T00:57:20.055934+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -105,55 +209,52 @@
       ]
     },
     {
-      "event_id": "evt_8541a301bcd1b607a184",
-      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+      "event_id": "evt_607e18484c59678a7fd0",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "category": "国际政治",
-      "score": 70.0,
+      "score": 68.0,
       "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 16.5,
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 2.5,
+        "recency": 21.5,
         "credibility": 9.8,
         "impact": 11.0,
-        "velocity": 3.0
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-19T00:12:39+00:00",
-      "last_updated": "2026-12-19T15:11:18+00:00",
-      "source_count": 3,
-      "article_count": 3,
+      "first_seen": "2026-12-19T20:38:17+00:00",
+      "last_updated": "2026-12-20T00:26:00+00:00",
+      "source_count": 2,
+      "article_count": 2,
       "sources": [
-        "Al Jazeera",
         "BBC World",
         "DW Top Stories"
       ],
       "regions": [
-        "Europe",
-        "Middle East"
+        "Europe"
       ],
       "keywords": [
-        "soldier",
-        "fraud",
-        "capture",
-        "polymarket",
-        "wire",
-        "bet",
-        "maduro's",
-        "gannon"
+        "epstein",
+        "trump",
+        "files",
+        "first",
+        "melania",
+        "lies'",
+        "donald",
+        "jeffrey"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的国际政治事件为“US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“First Lady Melania Trump calls Republican's Epstein allegations 'lies'”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "US",
-          "Nicolas Maduro Polymarket",
-          "Polymarket",
-          "Maduro"
+          "Melania Trump",
+          "Epstein",
+          "First Lady Melania Trump",
+          "Republican"
         ],
         "latest_progress": [
-          "12月19日 15:11 UTC，Al Jazeera报道：“US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others”。",
-          "12月19日 01:54 UTC，DW Top Stories报道：“US soldier convicted of fraud for Polymarket bets on Maduro's capture”。",
-          "12月19日 00:12 UTC，BBC World报道：“US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal”。"
+          "12月20日 00:26 UTC，DW Top Stories报道：“Melania Trump accuses lawmaker of 'lies' about Epstein files”。",
+          "12月19日 20:38 UTC，BBC World报道：“First Lady Melania Trump calls Republican's Epstein allegations 'lies'”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -166,49 +267,34 @@
       },
       "articles": [
         {
-          "article_id": "art_2478fc1811f39224a13d",
-          "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-          "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-          "summary": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T15:11:18+00:00",
-          "fetched_at": "2026-12-19T22:08:20.941076+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_3f597c61c9a83db5ca8f",
-          "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-top-1022-rdf",
-          "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
-          "summary": "A US soldier was accused of using his knowledge of plans to capture Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.",
+          "article_id": "art_0978f2e2baca67e17a8e",
+          "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-top-1022-rdf",
+          "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+          "summary": "The US First Lady's rebuke comes days after Congress voted to override President Donald Trump's veto of legislation concerning the release of additional files related to the late sex offender Jeffrey Epstein.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-19T01:54:00+00:00",
-          "fetched_at": "2026-12-19T22:08:20.567034+00:00",
+          "published_at": "2026-12-20T00:26:00+00:00",
+          "fetched_at": "2026-12-20T00:57:20.055561+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
         },
         {
-          "article_id": "art_f8c1318493be047392e4",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_campaign=rss&at_medium=RSS",
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-          "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+          "article_id": "art_fc743960cb339979b8e8",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_campaign=rss&at_medium=RSS",
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-19T00:12:39+00:00",
-          "fetched_at": "2026-12-19T22:08:19.791197+00:00",
+          "published_at": "2026-12-19T20:38:17+00:00",
+          "fetched_at": "2026-12-20T00:57:19.659572+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
         }
       ]
     },
@@ -216,12 +302,12 @@
       "event_id": "evt_c3a9a17f06be41c5a76e",
       "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
       "category": "能源资源",
-      "score": 67.9,
+      "score": 65.5,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 2.5,
-        "recency": 21.4,
+        "recency": 19.0,
         "credibility": 9.8,
         "impact": 11.0,
         "velocity": 5.0
@@ -277,7 +363,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-19T21:30:00+00:00",
-          "fetched_at": "2026-12-19T22:08:20.565624+00:00",
+          "fetched_at": "2026-12-20T00:57:20.055671+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -292,7 +378,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-19T19:07:20+00:00",
-          "fetched_at": "2026-12-19T22:08:19.790536+00:00",
+          "fetched_at": "2026-12-20T00:57:19.659171+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -301,21 +387,21 @@
       ]
     },
     {
-      "event_id": "evt_5c6bb027a882c98239dc",
-      "title": "Israel imposes sweeping movement restrictions across West Bank",
-      "category": "军事安全",
-      "score": 66.0,
+      "event_id": "evt_15e21b762ddb30f7ed81",
+      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+      "category": "国际政治",
+      "score": 64.4,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.9,
+        "recency": 21.2,
         "credibility": 10.0,
-        "impact": 13.0,
+        "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-19T15:11:58+00:00",
-      "last_updated": "2026-12-19T20:52:16+00:00",
+      "first_seen": "2026-12-19T20:56:48+00:00",
+      "last_updated": "2026-12-20T00:05:33+00:00",
       "source_count": 1,
       "article_count": 2,
       "sources": [
@@ -325,62 +411,64 @@
         "Middle East"
       ],
       "keywords": [
-        "west",
-        "bank",
-        "israel",
-        "occupied",
-        "operation",
-        "across",
-        "jerusalem",
-        "daily"
+        "warns",
+        "hell",
+        "earth",
+        "miguel",
+        "diaz-canel",
+        "cuban",
+        "president",
+        "cuba"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“Israel imposes sweeping movement restrictions across West Bank”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的国际政治事件为“Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Israel",
-          "West Bank Jerusalem Daily",
-          "West Bank"
+          "Cuban",
+          "Hell",
+          "Earth",
+          "US",
+          "Cuba"
         ],
         "latest_progress": [
-          "12月19日 20:52 UTC，Al Jazeera报道：“Israel imposes sweeping movement restrictions across West Bank”。",
-          "12月19日 15:11 UTC，Al Jazeera报道：“Jerusalem Daily: Israel tightens grip on occupied West Bank”。"
+          "12月20日 00:05 UTC，Al Jazeera报道：“Cuban president warns of ‘Hell on Earth’ if US invades”。",
+          "12月19日 20:56 UTC，Al Jazeera报道：“Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise”。"
         ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_c2490b29f95477e507b0",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-          "title": "Israel imposes sweeping movement restrictions across West Bank",
-          "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
+          "article_id": "art_1be756e5ec7641577f62",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+          "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+          "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-19T20:52:16+00:00",
-          "fetched_at": "2026-12-19T22:08:20.939583+00:00",
+          "published_at": "2026-12-20T00:05:33+00:00",
+          "fetched_at": "2026-12-20T00:57:20.407872+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_3bead2c0fcbce038eb13",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-          "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-          "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+          "article_id": "art_c6acee3841259f1930c2",
+          "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+          "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+          "summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-19T15:11:58+00:00",
-          "fetched_at": "2026-12-19T22:08:20.940994+00:00",
+          "published_at": "2026-12-19T20:56:48+00:00",
+          "fetched_at": "2026-12-20T00:57:20.409046+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -389,23 +477,23 @@
       ]
     },
     {
-      "event_id": "evt_8b9f14747cc4d9ff242b",
-      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "event_id": "evt_81e2e89f0aaebb7dd809",
+      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
       "category": "军事安全",
-      "score": 63.1,
+      "score": 62.2,
       "score_breakdown": {
-        "coverage": 11.0,
+        "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 18.0,
+        "recency": 21.1,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-19T15:45:05+00:00",
-      "last_updated": "2026-12-19T17:20:20+00:00",
+      "first_seen": "2026-12-20T00:00:26+00:00",
+      "last_updated": "2026-12-20T00:00:26+00:00",
       "source_count": 1,
-      "article_count": 2,
+      "article_count": 1,
       "sources": [
         "Al Jazeera"
       ],
@@ -413,27 +501,25 @@
         "Middle East"
       ],
       "keywords": [
-        "killed",
-        "israeli",
-        "strike",
-        "southern",
-        "lebanon",
-        "peacekeepers",
-        "gaza",
-        "mother"
+        "iran",
+        "war",
+        "tehran",
+        "warns",
+        "greater",
+        "risks",
+        "fighting",
+        "resumes"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Gaza",
-          "Israeli",
-          "Lebanon",
-          "UN"
+          "Iran",
+          "Tehran",
+          "US"
         ],
         "latest_progress": [
-          "12月19日 17:20 UTC，Al Jazeera报道：“Gaza family mourns mother and daughter killed in Israeli strike”。",
-          "12月19日 15:45 UTC，Al Jazeera报道：“Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit”。"
+          "12月20日 00:00 UTC，Al Jazeera报道：“Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -446,33 +532,161 @@
       },
       "articles": [
         {
-          "article_id": "art_dc9853b36b51ed178615",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-          "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-          "summary": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
+          "article_id": "art_4f2dcfa93f2a5c20c638",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+          "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+          "summary": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-19T17:20:20+00:00",
-          "fetched_at": "2026-12-19T22:08:20.940628+00:00",
+          "published_at": "2026-12-20T00:00:26+00:00",
+          "fetched_at": "2026-12-20T00:57:20.408123+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
-        },
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1c861d8ec810700ca0b3",
+      "title": "UN set for caretaker leader: Here’s what we know",
+      "category": "军事安全",
+      "score": 61.5,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.4,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T23:11:19+00:00",
+      "last_updated": "2026-12-19T23:11:19+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "leader",
+        "set",
+        "caretaker",
+        "here",
+        "know",
+        "members",
+        "security",
+        "council"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“UN set for caretaker leader: Here’s what we know”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "UN",
+          "Here"
+        ],
+        "latest_progress": [
+          "12月19日 23:11 UTC，Al Jazeera报道：“UN set for caretaker leader: Here’s what we know”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
         {
-          "article_id": "art_265f613ac6fc764d1591",
-          "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-          "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-          "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+          "article_id": "art_709e04de5aa670e5ad34",
+          "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+          "title": "UN set for caretaker leader: Here’s what we know",
+          "summary": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-19T15:45:05+00:00",
-          "fetched_at": "2026-12-19T22:08:20.940910+00:00",
+          "published_at": "2026-12-19T23:11:19+00:00",
+          "fetched_at": "2026-12-20T00:57:20.408542+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_266964b392c891a89926",
+      "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+      "category": "军事安全",
+      "score": 60.4,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.8,
+        "credibility": 9.5,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-19T22:27:10+00:00",
+      "last_updated": "2026-12-19T22:27:10+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "NPR World"
+      ],
+      "regions": [
+        "North America"
+      ],
+      "keywords": [
+        "reporting",
+        "darfur",
+        "region",
+        "rare",
+        "inside",
+        "sudan's",
+        "civil",
+        "war"
+      ],
+      "analysis": {
+        "what_happened": "据NPR World等来源的1篇报道，当前关注的军事安全事件为“Rare reporting from inside Sudan's Darfur region amid civil war”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Rare",
+          "Sudan",
+          "Darfur"
+        ],
+        "latest_progress": [
+          "12月19日 22:27 UTC，NPR World报道：“Rare reporting from inside Sudan's Darfur region amid civil war”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_c7a5ace93166dfea82a0",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+          "canonical_url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+          "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+          "summary": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-19T22:27:10+00:00",
+          "fetched_at": "2026-12-20T00:57:20.230409+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
           "image_url": null
         }
       ]
@@ -481,12 +695,12 @@
       "event_id": "evt_3caf1cf33e82c16b152a",
       "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
       "category": "产业供应链",
-      "score": 62.7,
+      "score": 60.4,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.2,
+        "recency": 17.9,
         "credibility": 10.0,
         "impact": 10.4,
         "velocity": 5.0
@@ -542,7 +756,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-19T20:02:06+00:00",
-          "fetched_at": "2026-12-19T22:08:20.939803+00:00",
+          "fetched_at": "2026-12-20T00:57:20.409353+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -557,7 +771,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-19T17:19:35+00:00",
-          "fetched_at": "2026-12-19T22:08:20.940720+00:00",
+          "fetched_at": "2026-12-20T00:57:20.410305+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -566,21 +780,21 @@
       ]
     },
     {
-      "event_id": "evt_7cd262417406eaa0b242",
-      "title": "Three survivors rescued after US boat strike in Pacific",
-      "category": "军事安全",
-      "score": 62.2,
+      "event_id": "evt_127669af11a23e207c37",
+      "title": "Anti-govt protests erupt in Israel",
+      "category": "国际政治",
+      "score": 60.3,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 21.1,
+        "recency": 21.2,
         "credibility": 10.0,
-        "impact": 13.0,
+        "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-19T21:10:29+00:00",
-      "last_updated": "2026-12-19T21:10:29+00:00",
+      "first_seen": "2026-12-20T00:04:24+00:00",
+      "last_updated": "2026-12-20T00:04:24+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
@@ -590,261 +804,48 @@
         "Middle East"
       ],
       "keywords": [
-        "three",
-        "survivors",
-        "rescued",
-        "strike",
-        "pacific",
-        "boat",
-        "military",
-        "vessel"
+        "anti-govt",
+        "protests",
+        "erupt",
+        "israel",
+        "former",
+        "israeli",
+        "prime",
+        "minister"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Three survivors rescued after US boat strike in Pacific”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“Anti-govt protests erupt in Israel”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "US",
-          "Pacific"
+          "Anti",
+          "Israel"
         ],
         "latest_progress": [
-          "12月19日 21:10 UTC，Al Jazeera报道：“Three survivors rescued after US boat strike in Pacific”。"
+          "12月20日 00:04 UTC，Al Jazeera报道：“Anti-govt protests erupt in Israel”。"
         ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_8799887db440f1821ff9",
-          "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-          "title": "Three survivors rescued after US boat strike in Pacific",
-          "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
+          "article_id": "art_ee17b3b0c9c8f52c51c3",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+          "title": "Anti-govt protests erupt in Israel",
+          "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-19T21:10:29+00:00",
-          "fetched_at": "2026-12-19T22:08:20.939375+00:00",
+          "published_at": "2026-12-20T00:04:24+00:00",
+          "fetched_at": "2026-12-20T00:57:20.407995+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_15e21b762ddb30f7ed81",
-      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-      "category": "军事安全",
-      "score": 62.0,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 20.9,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T20:56:48+00:00",
-      "last_updated": "2026-12-19T20:56:48+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "cuba",
-        "leader",
-        "warns",
-        "hell",
-        "earth",
-        "attacked",
-        "tensions",
-        "rise"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Cuba",
-          "US"
-        ],
-        "latest_progress": [
-          "12月19日 20:56 UTC，Al Jazeera报道：“Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_c6acee3841259f1930c2",
-          "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-          "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-          "summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-19T20:56:48+00:00",
-          "fetched_at": "2026-12-19T22:08:20.939481+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_526bae3c61d60144eb0f",
-      "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
-      "category": "军事安全",
-      "score": 59.8,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 19.3,
-        "credibility": 9.5,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T18:57:00+00:00",
-      "last_updated": "2026-12-19T18:57:00+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "clashes",
-        "supporters",
-        "ousted",
-        "hasina",
-        "bangladesh",
-        "killed",
-        "between",
-        "security"
-      ],
-      "analysis": {
-        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的军事安全事件为“Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Bangladesh",
-          "PM",
-          "Hasina"
-        ],
-        "latest_progress": [
-          "12月19日 18:57 UTC，DW Top Stories报道：“Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_d28e715e6e396872386d",
-          "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-top-1022-rdf",
-          "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
-          "summary": "The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-19T18:57:00+00:00",
-          "fetched_at": "2026-12-19T22:08:20.565821+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_c3ffdd1fc57203d3dbc6",
-      "title": "Sudan war still world's largest humanitarian crisis",
-      "category": "军事安全",
-      "score": 58.2,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 17.6,
-        "credibility": 9.5,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-19T16:49:00+00:00",
-      "last_updated": "2026-12-19T16:49:00+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "sudan",
-        "war",
-        "humanitarian",
-        "still",
-        "world's",
-        "largest",
-        "crisis",
-        "looks"
-      ],
-      "analysis": {
-        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的军事安全事件为“Sudan war still world's largest humanitarian crisis”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Sudan"
-        ],
-        "latest_progress": [
-          "12月19日 16:49 UTC，DW Top Stories报道：“Sudan war still world's largest humanitarian crisis”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_b3bf7f32cc44eb4b0e9a",
-          "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-top-1022-rdf",
-          "title": "Sudan war still world's largest humanitarian crisis",
-          "summary": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-19T16:49:00+00:00",
-          "fetched_at": "2026-12-19T22:08:20.566053+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
           "image_url": null
         }
       ]
