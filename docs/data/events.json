@@ -1,29 +1,34 @@
 {
-  "generated_at": "2026-12-21T07:19:56.392004+00:00",
+  "generated_at": "2026-12-21T17:56:19.211490+00:00",
   "event_count": 10,
   "run": {
-    "status": "success",
-    "articles_fetched": 178,
-    "articles_unique": 173,
-    "errors": []
+    "status": "partial",
+    "articles_fetched": 139,
+    "articles_unique": 139,
+    "errors": [
+      {
+        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
+      }
+    ]
   },
   "events": [
     {
       "event_id": "evt_f21c715aaf2f60158085",
       "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "category": "社会突发",
-      "score": 85.0,
+      "category": "国际政治",
+      "score": 81.2,
       "score_breakdown": {
         "coverage": 17.9,
         "source_diversity": 14.4,
         "region_diversity": 7.5,
-        "recency": 18.6,
+        "recency": 17.2,
         "credibility": 9.8,
-        "impact": 11.7,
-        "velocity": 5.0
+        "impact": 11.0,
+        "velocity": 3.4
       },
       "first_seen": "2026-12-20T13:41:34+00:00",
-      "last_updated": "2026-12-21T03:20:39+00:00",
+      "last_updated": "2026-12-21T11:59:08+00:00",
       "source_count": 4,
       "article_count": 5,
       "sources": [
@@ -42,39 +47,53 @@
         "supporters",
         "protest",
         "beirut",
-        "lebanese",
         "anti-government",
         "thousands",
-        "group"
+        "lebanese",
+        "government"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的5篇报道，当前关注的社会突发事件为“Tens of thousands of Hezbollah supporters stage mass protest in central Beirut”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的5篇报道，当前关注的国际政治事件为“Tens of thousands of Hezbollah supporters stage mass protest in central Beirut”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Tens",
+          "Thousands",
           "Hezbollah",
-          "Beirut Lebanon",
-          "PM",
-          "Beirut",
-          "Lebanese",
           "Lebanon",
-          "Beirut Hezbollah"
+          "Tens",
+          "Beirut Hezbollah",
+          "Beirut",
+          "Lebanese"
         ],
         "latest_progress": [
+          "12月21日 11:59 UTC，Al Jazeera报道：“Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm”。",
           "12月21日 03:20 UTC，BBC World报道：“Tens of thousands of Hezbollah supporters stage mass protest in central Beirut”。",
-          "12月20日 23:32 UTC，Al Jazeera报道：“Lebanon’s PM reacts after shooting death at Hezbollah protest”。",
           "12月20日 16:23 UTC，BBC World报道：“Hezbollah supporters protest in Beirut amid stand-off with Lebanese government”。"
         ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
+        {
+          "article_id": "art_c50cd16b2e7f28619cd3",
+          "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+          "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+          "summary": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-21T11:59:08+00:00",
+          "fetched_at": "2026-12-21T17:56:18.090001+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
         {
           "article_id": "art_9ecce7d652bf7b12989e",
           "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
@@ -84,26 +103,11 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-21T03:20:39+00:00",
-          "fetched_at": "2026-12-21T07:19:53.941866+00:00",
+          "fetched_at": "2026-12-21T17:56:17.085168+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "article_id": "art_b586fbdb2e5ea9127d79",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-          "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-          "summary": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-20T23:32:15+00:00",
-          "fetched_at": "2026-12-21T07:19:54.867979+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
         },
         {
           "article_id": "art_340fab213e5be5bdf9b6",
@@ -114,7 +118,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-20T16:23:27+00:00",
-          "fetched_at": "2026-12-21T07:19:53.942965+00:00",
+          "fetched_at": "2026-12-21T17:56:17.085884+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -129,7 +133,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-20T15:40:00+00:00",
-          "fetched_at": "2026-12-21T07:19:54.545440+00:00",
+          "fetched_at": "2026-12-21T17:56:17.728171+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -144,7 +148,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-20T13:41:34+00:00",
-          "fetched_at": "2026-12-21T07:19:54.730632+00:00",
+          "fetched_at": "2026-12-21T17:56:17.882268+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -153,426 +157,26 @@
       ]
     },
     {
-      "event_id": "evt_d21f5699a7cf19373d7a",
-      "title": "No holiday from hacks as cyber attacks hobble retailers",
-      "category": "科技AI",
-      "score": 73.2,
+      "event_id": "evt_07d9c065859f97dfed1c",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "category": "产业供应链",
+      "score": 79.0,
       "score_breakdown": {
         "coverage": 17.9,
-        "source_diversity": 18.0,
-        "region_diversity": 2.5,
-        "recency": 12.5,
-        "credibility": 7.5,
-        "impact": 9.8,
-        "velocity": 5.0
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 21.3,
+        "credibility": 9.8,
+        "impact": 10.4,
+        "velocity": 3.8
       },
-      "first_seen": "2026-12-20T17:45:00+00:00",
-      "last_updated": "2026-12-20T17:45:00+00:00",
-      "source_count": 5,
+      "first_seen": "2026-12-20T21:28:00+00:00",
+      "last_updated": "2026-12-21T17:08:05+00:00",
+      "source_count": 3,
       "article_count": 5,
       "sources": [
-        "areanews.com.au",
-        "armidaleexpress.com.au",
-        "katherinetimes.com.au",
-        "portnews.com.au",
-        "southernhighlandnews.com.au"
-      ],
-      "regions": [
-        "Australia"
-      ],
-      "keywords": [
-        "holiday",
-        "hacks",
-        "cyber",
-        "attacks",
-        "hobble",
-        "retailers"
-      ],
-      "analysis": {
-        "what_happened": "据areanews.com.au、armidaleexpress.com.au、katherinetimes.com.au、portnews.com.au等来源的5篇报道，当前关注的科技AI事件为“No holiday from hacks as cyber attacks hobble retailers”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
-        "participants": [
-          "No"
-        ],
-        "latest_progress": [
-          "12月20日 17:45 UTC，portnews.com.au报道：“No holiday from hacks as cyber attacks hobble retailers”。",
-          "12月20日 17:45 UTC，armidaleexpress.com.au报道：“No holiday from hacks as cyber attacks hobble retailers”。",
-          "12月20日 17:45 UTC，areanews.com.au报道：“No holiday from hacks as cyber attacks hobble retailers”。"
-        ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
-        "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_fe9c15b1cbc791f928b1",
-          "url": "https://www.portnews.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers/",
-          "canonical_url": "https://www.portnews.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers",
-          "title": "No holiday from hacks as cyber attacks hobble retailers",
-          "summary": "",
-          "source": "portnews.com.au",
-          "source_type": "gdelt",
-          "published_at": "2026-12-20T17:45:00+00:00",
-          "fetched_at": "2026-12-21T07:19:53.708079+00:00",
-          "language": "English",
-          "region": "Australia",
-          "source_weight": 0.75,
-          "image_url": "https://www.portnews.com.au/images/transform/v1/crop/frm/silverstone-feed-data/61b7d294-68e5-4a5e-8e07-842c67049c49.jpg/r0_90_800_510_w1200_h630_fmax.jpg"
-        },
-        {
-          "article_id": "art_8d3a05d6b7a773646b83",
-          "url": "https://www.armidaleexpress.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers/",
-          "canonical_url": "https://www.armidaleexpress.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers",
-          "title": "No holiday from hacks as cyber attacks hobble retailers",
-          "summary": "",
-          "source": "armidaleexpress.com.au",
-          "source_type": "gdelt",
-          "published_at": "2026-12-20T17:45:00+00:00",
-          "fetched_at": "2026-12-21T07:19:53.708124+00:00",
-          "language": "English",
-          "region": "Australia",
-          "source_weight": 0.75,
-          "image_url": "https://www.armidaleexpress.com.au/images/transform/v1/crop/frm/silverstone-feed-data/61b7d294-68e5-4a5e-8e07-842c67049c49.jpg/r0_90_800_510_w1200_h630_fmax.jpg"
-        },
-        {
-          "article_id": "art_bb6fe01102740caa61b0",
-          "url": "https://www.areanews.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers/",
-          "canonical_url": "https://www.areanews.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers",
-          "title": "No holiday from hacks as cyber attacks hobble retailers",
-          "summary": "",
-          "source": "areanews.com.au",
-          "source_type": "gdelt",
-          "published_at": "2026-12-20T17:45:00+00:00",
-          "fetched_at": "2026-12-21T07:19:53.708168+00:00",
-          "language": "English",
-          "region": "Australia",
-          "source_weight": 0.75,
-          "image_url": "https://www.areanews.com.au/images/transform/v1/crop/frm/silverstone-feed-data/61b7d294-68e5-4a5e-8e07-842c67049c49.jpg/r0_90_800_510_w1200_h630_fmax.jpg"
-        },
-        {
-          "article_id": "art_b49a94b3848acd55cf28",
-          "url": "https://www.katherinetimes.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers/",
-          "canonical_url": "https://www.katherinetimes.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers",
-          "title": "No holiday from hacks as cyber attacks hobble retailers",
-          "summary": "",
-          "source": "katherinetimes.com.au",
-          "source_type": "gdelt",
-          "published_at": "2026-12-20T17:45:00+00:00",
-          "fetched_at": "2026-12-21T07:19:53.708227+00:00",
-          "language": "English",
-          "region": "Australia",
-          "source_weight": 0.75,
-          "image_url": "https://www.katherinetimes.com.au/images/transform/v1/crop/frm/silverstone-feed-data/61b7d294-68e5-4a5e-8e07-842c67049c49.jpg/r0_90_800_510_w1200_h630_fmax.jpg"
-        },
-        {
-          "article_id": "art_8d094a6767ff43c8b885",
-          "url": "https://www.southernhighlandnews.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers/",
-          "canonical_url": "https://www.southernhighlandnews.com.au/story/9412567/no-holiday-from-hacks-as-cyber-attacks-hobble-retailers",
-          "title": "No holiday from hacks as cyber attacks hobble retailers",
-          "summary": "",
-          "source": "southernhighlandnews.com.au",
-          "source_type": "gdelt",
-          "published_at": "2026-12-20T17:45:00+00:00",
-          "fetched_at": "2026-12-21T07:19:53.708272+00:00",
-          "language": "English",
-          "region": "Australia",
-          "source_weight": 0.75,
-          "image_url": "https://www.southernhighlandnews.com.au/images/transform/v1/crop/frm/silverstone-feed-data/61b7d294-68e5-4a5e-8e07-842c67049c49.jpg/r0_90_800_510_w1200_h630_fmax.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_b4a76ad9d282f39dda7d",
-      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-      "category": "国际政治",
-      "score": 64.5,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.4,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-21T04:34:18+00:00",
-      "last_updated": "2026-12-21T06:39:41+00:00",
-      "source_count": 1,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "coalition",
-        "malaysia",
-        "anwar",
-        "ibrahim",
-        "barisan",
-        "nasional",
-        "all",
-        "ministers"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的国际政治事件为“Key political coalition pulls support for Malaysia PM Anwar Ibrahim”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Malaysia",
-          "PM",
-          "Key",
-          "Anwar Ibrahim"
-        ],
-        "latest_progress": [
-          "12月21日 06:39 UTC，Al Jazeera报道：“Malaysia’s PM under pressure after coalition partner quits”。",
-          "12月21日 04:34 UTC，Al Jazeera报道：“Key political coalition pulls support for Malaysia PM Anwar Ibrahim”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_6fe06a77bc0a389488d4",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
-          "title": "Malaysia’s PM under pressure after coalition partner quits",
-          "summary": "Malaysia’s Barisan Nasional coalition says it’s withdrawing all its ministers from the government of PM Anwar Ibrahim.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-21T06:39:41+00:00",
-          "fetched_at": "2026-12-21T07:19:54.866158+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_cbc354ee10e0244ff846",
-          "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-          "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-          "summary": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-21T04:34:18+00:00",
-          "fetched_at": "2026-12-21T07:19:54.866803+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_d043bc9eae292594b223",
-      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-      "category": "国际政治",
-      "score": 64.2,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.2,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 4.8
-      },
-      "first_seen": "2026-12-21T00:12:22+00:00",
-      "last_updated": "2026-12-21T06:24:40+00:00",
-      "source_count": 1,
-      "article_count": 2,
-      "sources": [
-        "BBC World"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "drones",
-        "india's",
-        "punjab",
-        "heroin",
-        "ferry",
-        "across",
-        "border",
-        "families"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World等来源的2篇报道，当前关注的国际政治事件为“'The young are dying': Drones carrying heroin plague skies of India's Punjab”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Drones",
-          "India",
-          "Punjab Drug",
-          "Punjab"
-        ],
-        "latest_progress": [
-          "12月21日 06:24 UTC，BBC World报道：“'The young are dying': Drones carrying heroin plague skies of India's Punjab”。",
-          "12月21日 00:12 UTC，BBC World报道：“Drug-carrying drones leave India's Punjab gripped by fear and addiction”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_1c74fb76dac006d3c260",
-          "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_campaign=rss&at_medium=RSS",
-          "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-          "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-21T06:24:40+00:00",
-          "fetched_at": "2026-12-21T07:19:53.942883+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b191/live/21fbdad0-fd0a-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "article_id": "art_e7833f4813bb04fe681e",
-          "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_campaign=rss&at_medium=RSS",
-          "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-          "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-21T00:12:22+00:00",
-          "fetched_at": "2026-12-21T07:19:53.942461+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07a8/live/589a6980-f9fe-11f1-83aa-1be806eb3ef7.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_4cd7c6ec3423fe2bacb9",
-      "title": "Many Americans balk at AI in a new poll ; Timothée Chalamet is right there with them",
-      "category": "科技AI",
-      "score": 64.0,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 21.0,
-        "credibility": 7.5,
-        "impact": 9.8,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-21T06:15:00+00:00",
-      "last_updated": "2026-12-21T06:15:00+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "wamc.org",
-        "wnyc.org"
-      ],
-      "regions": [
-        "United States"
-      ],
-      "keywords": [
-        "many",
-        "americans",
-        "balk",
-        "poll",
-        "timoth",
-        "chalamet",
-        "right",
-        "there"
-      ],
-      "analysis": {
-        "what_happened": "据wamc.org、wnyc.org等来源的2篇报道，当前关注的科技AI事件为“Many Americans balk at AI in a new poll ; Timothée Chalamet is right there with them”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
-        "participants": [
-          "Many Americans",
-          "AI",
-          "Chalamet"
-        ],
-        "latest_progress": [
-          "12月21日 06:15 UTC，wnyc.org报道：“Many Americans balk at AI in a new poll ; Timothée Chalamet is right there with them”。",
-          "12月21日 06:15 UTC，wamc.org报道：“Many Americans balk at AI in a new poll ; Timothée Chalamet is right there with them”。"
-        ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
-        "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_00f7b62e0bb0b9966a44",
-          "url": "https://wnyc.org/npr/nx-s1-6087209/timothee-chalamet-snl-ai",
-          "canonical_url": "https://wnyc.org/npr/nx-s1-6087209/timothee-chalamet-snl-ai",
-          "title": "Many Americans balk at AI in a new poll ; Timothée Chalamet is right there with them",
-          "summary": "",
-          "source": "wnyc.org",
-          "source_type": "gdelt",
-          "published_at": "2026-12-21T06:15:00+00:00",
-          "fetched_at": "2026-12-21T07:19:53.707553+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/5c/86/e4f049684e68812945da44249f27/gettyimages-2308470653.jpg"
-        },
-        {
-          "article_id": "art_b7fdbec269c0ce66a9b1",
-          "url": "https://www.wamc.org/2026-12-20/many-americans-balk-at-ai-in-a-new-poll-timothee-chalamet-is-right-there-with-them",
-          "canonical_url": "https://www.wamc.org/2026-12-20/many-americans-balk-at-ai-in-a-new-poll-timothee-chalamet-is-right-there-with-them",
-          "title": "Many Americans balk at AI in a new poll ; Timothée Chalamet is right there with them",
-          "summary": "",
-          "source": "wamc.org",
-          "source_type": "gdelt",
-          "published_at": "2026-12-21T06:15:00+00:00",
-          "fetched_at": "2026-12-21T07:19:53.707747+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/5c/86/e4f049684e68812945da44249f27/gettyimages-2308470653.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_cc58be13fef1caead5b8",
-      "title": "Copper mine in Chile still spilling contaminated water into river",
-      "category": "能源资源",
-      "score": 63.6,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 18.6,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 1.0
-      },
-      "first_seen": "2026-12-19T21:30:00+00:00",
-      "last_updated": "2026-12-21T03:15:23+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
         "Al Jazeera",
+        "BBC World",
         "DW Top Stories"
       ],
       "regions": [
@@ -580,62 +184,109 @@
         "Middle East"
       ],
       "keywords": [
-        "mine",
-        "chile",
-        "anglo",
-        "copper",
-        "american",
-        "pollution",
-        "spill",
-        "contaminated"
+        "serbia",
+        "factory",
+        "deadly",
+        "intelligence",
+        "help",
+        "blast",
+        "explosives",
+        "investigators"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的能源资源事件为“Copper mine in Chile still spilling contaminated water into river”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "能源与关键资源供需变化会传导至通胀、工业成本和国家安全。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的5篇报道，当前关注的产业供应链事件为“European investigators to help Serbia establish cause of deadly explosion”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "生产、物流或贸易规则变化可能造成跨行业交付与成本冲击。",
         "participants": [
-          "Copper",
-          "Chile",
-          "Anglo American"
+          "Russia",
+          "Serbia",
+          "EU",
+          "European"
         ],
         "latest_progress": [
-          "12月21日 03:15 UTC，Al Jazeera报道：“Copper mine in Chile still spilling contaminated water into river”。",
-          "12月19日 21:30 UTC，DW Top Stories报道：“Chile suspends Anglo American copper mine after pollution spill”。"
+          "12月21日 17:08 UTC，Al Jazeera报道：“Russia accused of involvement in deadly Serbia factory blasts”。",
+          "12月21日 14:34 UTC，Al Jazeera报道：“Russia rejects links to Serbia blast as EU investigators launch probe”。",
+          "12月21日 13:08 UTC，BBC World报道：“European investigators to help Serbia establish cause of deadly explosion”。"
         ],
-        "china_impact": "关注进口成本、供应稳定性、战略储备以及新能源产业链影响。",
-        "market_impact": "油气、金属、电力及相关运输和化工资产可能率先反应。",
+        "china_impact": "关注出口订单、关键零部件供给、航运成本及产业链迁移。",
+        "market_impact": "制造、航运、港口和受影响行业公司的盈利预期可能变化。",
         "watch_indicators": [
-          "产量与库存",
-          "运输设施运行",
-          "现货、期货与运费变化"
+          "港口和工厂运行率",
+          "交货周期与运价",
+          "企业订单及库存"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_8b30c584d051e754ecc6",
-          "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-          "title": "Copper mine in Chile still spilling contaminated water into river",
-          "summary": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
+          "article_id": "art_940df1e5165676ce021c",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+          "title": "Russia accused of involvement in deadly Serbia factory blasts",
+          "summary": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-21T03:15:23+00:00",
-          "fetched_at": "2026-12-21T07:19:54.867071+00:00",
+          "published_at": "2026-12-21T17:08:05+00:00",
+          "fetched_at": "2026-12-21T17:56:18.088603+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_705c694c00efe7969e10",
-          "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-top-1022-rdf",
-          "title": "Chile suspends Anglo American copper mine after pollution spill",
-          "summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
+          "article_id": "art_b898476e43959af58cd1",
+          "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+          "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+          "summary": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-21T14:34:22+00:00",
+          "fetched_at": "2026-12-21T17:56:18.089368+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_cc3ed5802b2151964abc",
+          "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_campaign=rss&at_medium=RSS",
+          "title": "European investigators to help Serbia establish cause of deadly explosion",
+          "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-21T13:08:30+00:00",
+          "fetched_at": "2026-12-21T17:56:17.084312+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg"
+        },
+        {
+          "article_id": "art_d7fe54722ba7cd8d5307",
+          "url": "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/eu-investigators-visit-serbia-to-review-blasts-at-explosives-factory/a-80270452?maca=en-rss-en-top-1022-rdf",
+          "title": "EU investigators visit Serbia to review blasts at explosives factory",
+          "summary": "Acting President Aleksandar Cupic said he had asked for international assistance to determine how the explosives plant was destroyed. Moscow has denied involvement despite US intelligence reports to the contrary.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-19T21:30:00+00:00",
-          "fetched_at": "2026-12-21T07:19:54.546064+00:00",
+          "published_at": "2026-12-21T12:45:00+00:00",
+          "fetched_at": "2026-12-21T17:56:17.727354+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_ac946ec324a1a6df02a0",
+          "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-top-1022-rdf",
+          "title": "Serbia to seek international help over arms factory blast",
+          "summary": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-20T21:28:00+00:00",
+          "fetched_at": "2026-12-21T17:56:17.728000+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -644,21 +295,113 @@
       ]
     },
     {
-      "event_id": "evt_d214e9185f36cd6906f4",
-      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-      "category": "社会突发",
-      "score": 61.8,
+      "event_id": "evt_39591ca9c26bb768dd09",
+      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "category": "军事安全",
+      "score": 65.1,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 15.2,
-        "credibility": 9.8,
-        "impact": 11.7,
-        "velocity": 1.9
+        "recency": 18.1,
+        "credibility": 9.5,
+        "impact": 13.0,
+        "velocity": 1.3
       },
-      "first_seen": "2026-12-20T06:45:00+00:00",
-      "last_updated": "2026-12-20T22:28:58+00:00",
+      "first_seen": "2026-12-20T14:12:40+00:00",
+      "last_updated": "2026-12-21T13:15:00+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "DW Top Stories",
+        "NPR World"
+      ],
+      "regions": [
+        "Europe",
+        "North America"
+      ],
+      "keywords": [
+        "christmas",
+        "pope",
+        "leo",
+        "vatican's",
+        "clerical",
+        "abuse",
+        "speech",
+        "welcomes"
+      ],
+      "analysis": {
+        "what_happened": "据DW Top Stories、NPR World等来源的2篇报道，当前关注的军事安全事件为“Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Pope Leo",
+          "Christmas",
+          "Pope",
+          "Cuba",
+          "Ukraine"
+        ],
+        "latest_progress": [
+          "12月21日 13:15 UTC，DW Top Stories报道：“Pope Leo urges action on clerical abuse in Christmas speech”。",
+          "12月20日 14:12 UTC，NPR World报道：“Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_4daaee6aef919ef3a235",
+          "url": "https://www.dw.com/en/pope-leo-urges-action-on-clerical-abuse-in-christmas-speech/a-80270515?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/pope-leo-urges-action-on-clerical-abuse-in-christmas-speech/a-80270515?maca=en-rss-en-top-1022-rdf",
+          "title": "Pope Leo urges action on clerical abuse in Christmas speech",
+          "summary": "Pope Leo addressed clerical abuse in his Christmas speech to the Vatican's senior leaders. It's a topic that seldom features in the Catholic leader's annual speeches.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-21T13:15:00+00:00",
+          "fetched_at": "2026-12-21T17:56:17.727295+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_7e02db33f5c928de2d44",
+          "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+          "canonical_url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+          "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+          "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-20T14:12:40+00:00",
+          "fetched_at": "2026-12-21T17:56:17.882200+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_6b145a3dd64fb05ffa64",
+      "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+      "category": "国际政治",
+      "score": 62.3,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 16.8,
+        "credibility": 9.8,
+        "impact": 11.0,
+        "velocity": 1.5
+      },
+      "first_seen": "2026-12-20T15:15:00+00:00",
+      "last_updated": "2026-12-21T11:25:43+00:00",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -670,62 +413,63 @@
         "Middle East"
       ],
       "keywords": [
-        "mine",
-        "coal",
-        "rescue",
-        "authorities",
-        "west",
-        "bengal",
-        "blast",
-        "week"
+        "eisenkot",
+        "netanyahu",
+        "violent",
+        "protests",
+        "violence",
+        "israel",
+        "won't",
+        "surrender'"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的社会突发事件为“Indian mine blast death toll rises to 50 as rescue enters final phase”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Netanyahu’s strategy: Turn violent protests into a path back to power”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Indian",
-          "India",
-          "Army"
+          "Netanyahu",
+          "Turn",
+          "Israel",
+          "Eisenkot"
         ],
         "latest_progress": [
-          "12月20日 22:28 UTC，Al Jazeera报道：“Indian mine blast death toll rises to 50 as rescue enters final phase”。",
-          "12月20日 06:45 UTC，DW Top Stories报道：“India news: Army divers join rescue efforts at coal mine”。"
+          "12月21日 11:25 UTC，Al Jazeera报道：“Netanyahu’s strategy: Turn violent protests into a path back to power”。",
+          "12月20日 15:15 UTC，DW Top Stories报道：“Israel: Eisenkot 'won't surrender' after violent far-right protests”。"
         ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_b72127dad92f375f3af9",
-          "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-          "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-          "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+          "article_id": "art_13cc82abcc7d65cca975",
+          "url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power?traffic_source=rss",
+          "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+          "summary": "As violence continues, analysts say Netanyahu seeks to vilify Arab alliance and topple Eisenkot.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-20T22:28:58+00:00",
-          "fetched_at": "2026-12-21T07:19:54.868151+00:00",
+          "published_at": "2026-12-21T11:25:43+00:00",
+          "fetched_at": "2026-12-21T17:56:18.090213+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_3a838a474de8637ef39a",
-          "url": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-top-1022-rdf",
-          "title": "India news: Army divers join rescue efforts at coal mine",
-          "summary": "Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week.",
+          "article_id": "art_29d2896216de3143f4b0",
+          "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-top-1022-rdf",
+          "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+          "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he \"will not surrender\" to violence.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-20T06:45:00+00:00",
-          "fetched_at": "2026-12-21T07:19:54.545931+00:00",
+          "published_at": "2026-12-20T15:15:00+00:00",
+          "fetched_at": "2026-12-21T17:56:17.728228+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -735,20 +479,20 @@
     },
     {
       "event_id": "evt_d11c397867070419eb33",
-      "title": "US braces for storm that could bring Christmas travel disruption",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
       "category": "社会突发",
-      "score": 60.4,
+      "score": 61.9,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 17.7,
+        "recency": 21.9,
         "credibility": 10.0,
         "impact": 11.7,
-        "velocity": 3.8
+        "velocity": 1.3
       },
       "first_seen": "2026-12-20T18:20:30+00:00",
-      "last_updated": "2026-12-21T02:09:25+00:00",
+      "last_updated": "2026-12-21T17:47:35+00:00",
       "source_count": 1,
       "article_count": 2,
       "sources": [
@@ -768,15 +512,16 @@
         "weather"
       ],
       "analysis": {
-        "what_happened": "据BBC World等来源的2篇报道，当前关注的社会突发事件为“US braces for storm that could bring Christmas travel disruption”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World等来源的2篇报道，当前关注的社会突发事件为“Thousands without power in northwest US as winter storm threatens Christmas travel”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
         "participants": [
+          "Thousands",
           "US",
           "Christmas",
           "Storm"
         ],
         "latest_progress": [
-          "12月21日 02:09 UTC，BBC World报道：“US braces for storm that could bring Christmas travel disruption”。",
+          "12月21日 17:47 UTC，BBC World报道：“Thousands without power in northwest US as winter storm threatens Christmas travel”。",
           "12月20日 18:20 UTC，BBC World报道：“Storm to cause 'problems with Christmas travel' in the US”。"
         ],
         "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
@@ -793,16 +538,16 @@
           "article_id": "art_1050c7e19edcfd8fb05e",
           "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_campaign=rss&at_medium=RSS",
-          "title": "US braces for storm that could bring Christmas travel disruption",
-          "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+          "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-21T02:09:25+00:00",
-          "fetched_at": "2026-12-21T07:19:53.942074+00:00",
+          "published_at": "2026-12-21T17:47:35+00:00",
+          "fetched_at": "2026-12-21T17:56:17.085098+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg"
         },
         {
           "article_id": "art_26b496ce563d26595071",
@@ -813,7 +558,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-20T18:20:30+00:00",
-          "fetched_at": "2026-12-21T07:19:53.942546+00:00",
+          "fetched_at": "2026-12-21T17:56:17.085623+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -822,21 +567,21 @@
       ]
     },
     {
-      "event_id": "evt_f2a57b7bf8a45c63cbe7",
-      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-      "category": "社会突发",
-      "score": 60.0,
+      "event_id": "evt_92b922aea03920a5647e",
+      "title": "At least three killed after Israel shells UNRWA building in Gaza",
+      "category": "军事安全",
+      "score": 61.4,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
         "recency": 20.3,
         "credibility": 10.0,
-        "impact": 11.7,
+        "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-21T05:20:53+00:00",
-      "last_updated": "2026-12-21T05:20:53+00:00",
+      "first_seen": "2026-12-21T16:01:21+00:00",
+      "last_updated": "2026-12-21T16:01:21+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
@@ -846,95 +591,26 @@
         "Middle East"
       ],
       "keywords": [
-        "death",
-        "toll",
-        "rises",
-        "ecuador",
-        "floods",
-        "linked",
-        "nino",
-        "torrential"
+        "killed",
+        "least",
+        "three",
+        "israel",
+        "shells",
+        "unrwa",
+        "building",
+        "gaza"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的社会突发事件为“Death toll rises to 19 in Ecuador floods linked to El Nino”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
-        "participants": [
-          "Death",
-          "Ecuador",
-          "El Nino"
-        ],
-        "latest_progress": [
-          "12月21日 05:20 UTC，Al Jazeera报道：“Death toll rises to 19 in Ecuador floods linked to El Nino”。"
-        ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
-        "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_82ea22e7cfa17bc2cf8b",
-          "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
-          "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-          "summary": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-21T05:20:53+00:00",
-          "fetched_at": "2026-12-21T07:19:54.866610+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_ffd254bc062a4ae6f0e6",
-      "title": "美媒 ： 共和党期盼 鲁比奥奇迹 ， 美驻华大使或接任国务卿 共和党内殷切期盼 _ 军事频道 _ 中华网",
-      "category": "军事安全",
-      "score": 59.6,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.0,
-        "credibility": 7.5,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-21T06:15:00+00:00",
-      "last_updated": "2026-12-21T06:15:00+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "military.china.com"
-      ],
-      "regions": [
-        "China"
-      ],
-      "keywords": [
-        "共和",
-        "和党",
-        "期盼",
-        "美媒",
-        "党期",
-        "鲁比",
-        "比奥",
-        "奥奇"
-      ],
-      "analysis": {
-        "what_happened": "据military.china.com等来源的1篇报道，当前关注的军事安全事件为“美媒 ： 共和党期盼 鲁比奥奇迹 ， 美驻华大使或接任国务卿 共和党内殷切期盼 _ 军事频道 _ 中华网”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“At least three killed after Israel shells UNRWA building in Gaza”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "military.china.com"
+          "At",
+          "Israel",
+          "UNRWA",
+          "Gaza"
         ],
         "latest_progress": [
-          "12月21日 06:15 UTC，military.china.com报道：“美媒 ： 共和党期盼 鲁比奥奇迹 ， 美驻华大使或接任国务卿 共和党内殷切期盼 _ 军事频道 _ 中华网”。"
+          "12月21日 16:01 UTC，Al Jazeera报道：“At least three killed after Israel shells UNRWA building in Gaza”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -947,18 +623,306 @@
       },
       "articles": [
         {
-          "article_id": "art_228533b8df0abffdf404",
-          "url": "https://military.china.com/news/13004177/20261221/50068087.html",
-          "canonical_url": "https://military.china.com/news/13004177/20261221/50068087.html",
-          "title": "美媒 ： 共和党期盼 鲁比奥奇迹 ， 美驻华大使或接任国务卿 共和党内殷切期盼 _ 军事频道 _ 中华网",
-          "summary": "",
-          "source": "military.china.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-21T06:15:00+00:00",
-          "fetched_at": "2026-12-21T07:19:39.166935+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
+          "article_id": "art_aa47daa9dcb696d208d4",
+          "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+          "title": "At least three killed after Israel shells UNRWA building in Gaza",
+          "summary": "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-21T16:01:21+00:00",
+          "fetched_at": "2026-12-21T17:56:18.089154+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_3dab9a957c86b2830bb4",
+      "title": "Sudan drone attack kills more than 40 civilians, says MSF",
+      "category": "军事安全",
+      "score": 61.2,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.1,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-21T15:48:12+00:00",
+      "last_updated": "2026-12-21T15:48:12+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "sudan",
+        "drone",
+        "attack",
+        "kills",
+        "more",
+        "than",
+        "civilians",
+        "msf"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Sudan drone attack kills more than 40 civilians, says MSF”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Sudan",
+          "MSF"
+        ],
+        "latest_progress": [
+          "12月21日 15:48 UTC，Al Jazeera报道：“Sudan drone attack kills more than 40 civilians, says MSF”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_93e5c0ea80e5050593bd",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
+          "title": "Sudan drone attack kills more than 40 civilians, says MSF",
+          "summary": "Sudan drone attack kills more than 40 civilians, says MSF",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-21T15:48:12+00:00",
+          "fetched_at": "2026-12-21T17:56:18.089298+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_33be3ed906a2ca7061f0",
+      "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+      "category": "社会突发",
+      "score": 60.8,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.0,
+        "credibility": 10.0,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-21T16:51:09+00:00",
+      "last_updated": "2026-12-21T16:51:09+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "israeli",
+        "jerusalem",
+        "daily",
+        "teens",
+        "chant",
+        "death",
+        "arabs",
+        "outside"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的社会突发事件为“Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "participants": [
+          "Jerusalem Daily",
+          "Israeli",
+          "Death",
+          "Arabs"
+        ],
+        "latest_progress": [
+          "12月21日 16:51 UTC，Al Jazeera报道：“Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy”。"
+        ],
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "watch_indicators": [
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_405b18018cbcdbfcadef",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+          "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+          "summary": "Pro-Netanyahu protests target Palestinian citizens of Israel, while Israeli forces continue raids in the West Bank.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-21T16:51:09+00:00",
+          "fetched_at": "2026-12-21T17:56:18.088769+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_710c73962a91c0e9fcf6",
+      "title": "France’s foreign minister briefly visits Gaza",
+      "category": "国际政治",
+      "score": 60.1,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.0,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-21T16:47:53+00:00",
+      "last_updated": "2026-12-21T16:47:53+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "foreign",
+        "minister",
+        "gaza",
+        "france",
+        "briefly",
+        "visits",
+        "french",
+        "visited"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“France’s foreign minister briefly visits Gaza”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "France",
+          "Gaza"
+        ],
+        "latest_progress": [
+          "12月21日 16:47 UTC，Al Jazeera报道：“France’s foreign minister briefly visits Gaza”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_d0634969a784b7b79035",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+          "title": "France’s foreign minister briefly visits Gaza",
+          "summary": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-21T16:47:53+00:00",
+          "fetched_at": "2026-12-21T17:56:18.088840+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_da1e46a1cb0d17dd85a4",
+      "title": "Is UK PM Andy Burnham on track to end homelessness?",
+      "category": "国际政治",
+      "score": 59.4,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.4,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-21T16:04:15+00:00",
+      "last_updated": "2026-12-21T16:04:15+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "andy",
+        "burnham",
+        "end",
+        "homelessness",
+        "track",
+        "prime",
+        "minister",
+        "pledged"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“Is UK PM Andy Burnham on track to end homelessness?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Is",
+          "UK",
+          "PM",
+          "Andy Burnham"
+        ],
+        "latest_progress": [
+          "12月21日 16:04 UTC，Al Jazeera报道：“Is UK PM Andy Burnham on track to end homelessness?”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_e10da655270577ca3173",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss",
+          "title": "Is UK PM Andy Burnham on track to end homelessness?",
+          "summary": "UK Prime Minister Andy Burnham pledged to end homelessness by Christmas when he took office in June.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-21T16:04:15+00:00",
+          "fetched_at": "2026-12-21T17:56:18.089083+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
         }
       ]
