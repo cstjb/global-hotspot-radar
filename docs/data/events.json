@@ -1,11 +1,15 @@
 {
-  "generated_at": "2026-12-23T02:19:39.111065+00:00",
+  "generated_at": "2026-12-23T09:58:58.753224+00:00",
   "event_count": 10,
   "run": {
     "status": "partial",
-    "articles_fetched": 136,
-    "articles_unique": 136,
+    "articles_fetched": 92,
+    "articles_unique": 92,
     "errors": [
+      {
+        "source": "GDELT: (conflict OR election OR economy OR technolog",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
+      },
       {
         "source": "GDELT: (geopolitics OR security OR supply chain OR a",
         "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
@@ -14,80 +18,127 @@
   },
   "events": [
     {
-      "event_id": "evt_3f82c04e0feb66773544",
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "category": "国际政治",
-      "score": 84.1,
+      "event_id": "evt_562e5b96d697ce890b21",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "category": "军事安全",
+      "score": 90.8,
       "score_breakdown": {
         "coverage": 20.8,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 21.5,
+        "source_diversity": 14.4,
+        "region_diversity": 7.5,
+        "recency": 20.2,
         "credibility": 9.9,
-        "impact": 11.0,
+        "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-22T20:01:27+00:00",
-      "last_updated": "2026-12-23T01:49:45+00:00",
-      "source_count": 3,
+      "first_seen": "2026-12-22T22:17:03+00:00",
+      "last_updated": "2026-12-23T07:55:25+00:00",
+      "source_count": 4,
       "article_count": 7,
       "sources": [
         "Al Jazeera",
         "BBC World",
-        "DW Top Stories"
+        "DW Top Stories",
+        "NPR World"
       ],
       "regions": [
         "Europe",
-        "Middle East"
+        "Middle East",
+        "North America"
       ],
       "keywords": [
-        "eisenkot",
         "trump",
-        "meets",
-        "israel",
-        "florida",
-        "first",
+        "eisenkot",
         "iran",
-        "donald"
+        "meeting",
+        "prime",
+        "minister",
+        "president",
+        "first"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的7篇报道，当前关注的国际政治事件为“New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的7篇报道，当前关注的军事安全事件为“No immediate plan for further military action in Iran, says Trump after Eisenkot meeting”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
+          "Did Trump",
+          "Eisenkot",
+          "Iran",
+          "No",
           "Trump",
           "Israel",
-          "Eisenkot",
-          "Iran Eisenkot",
-          "Trump Eisenkot",
-          "Mar",
-          "Lago",
-          "Trump Trump"
+          "Iran Trump",
+          "Iran Eisenkot"
         ],
         "latest_progress": [
-          "12月23日 01:49 UTC，Al Jazeera报道：“Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran”。",
-          "12月23日 01:20 UTC，Al Jazeera报道：“Eisenkot thanks ‘best friend of Israel’ Trump”。",
-          "12月22日 22:55 UTC，Al Jazeera报道：“Eisenkot arrives at Mar-a-Lago for first meeting with Trump”。"
+          "12月23日 07:55 UTC，Al Jazeera报道：“Did Trump and Eisenkot strike a chord on Iran war in first meeting?”。",
+          "12月23日 06:15 UTC，BBC World报道：“No immediate plan for further military action in Iran, says Trump after Eisenkot meeting”。",
+          "12月23日 06:11 UTC，NPR World报道：“Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran”。"
         ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
         "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
+          "article_id": "art_df182080b402abc765c3",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+          "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+          "summary": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-23T07:55:25+00:00",
+          "fetched_at": "2026-12-23T09:58:57.665950+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_9815e146eaf7aca280a5",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_campaign=rss&at_medium=RSS",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-23T06:15:28+00:00",
+          "fetched_at": "2026-12-23T09:58:56.389709+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "article_id": "art_eb2301312137b16fae68",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+          "canonical_url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+          "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-23T06:11:14+00:00",
+          "fetched_at": "2026-12-23T09:58:57.502190+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
           "article_id": "art_b8fab67589a852dc2bc4",
           "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
           "canonical_url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
           "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-          "summary": "US president meets Israel's Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.",
+          "summary": "US president says there is no immediate plan for military action against Iran after meeting Israel's new prime minister.",
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-23T01:49:45+00:00",
-          "fetched_at": "2026-12-23T02:19:36.855919+00:00",
+          "fetched_at": "2026-12-23T09:58:57.668467+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -102,37 +153,22 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-23T01:20:45+00:00",
-          "fetched_at": "2026-12-23T02:19:36.856149+00:00",
+          "fetched_at": "2026-12-23T09:58:57.668769+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_34c3310e20b92aacde26",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-          "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-          "summary": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-22T22:55:17+00:00",
-          "fetched_at": "2026-12-23T02:19:36.856750+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_131427a16b53330cb25b",
-          "url": "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-top-1022-rdf",
-          "title": "Trump meets new Israeli PM Eisenkot for first time",
-          "summary": "The two leaders met for the first time since Eisenkot took over as Israel's leader. Trump said that \"there's no immediate plan\" for a new attack on Iran.",
+          "article_id": "art_37d84177b579cf8aab45",
+          "url": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-top-1022-rdf",
+          "title": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks",
+          "summary": "US President Donald Trump played down the likelihood of fresh attacks against Iran after holding his first meeting with new Israeli Prime Minister Gadi Eisenkot. The two also discussed Gaza and Syria.",
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-22T22:22:00+00:00",
-          "fetched_at": "2026-12-23T02:19:36.502868+00:00",
+          "fetched_at": "2026-12-23T09:58:57.307176+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -147,60 +183,30 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-22T22:17:03+00:00",
-          "fetched_at": "2026-12-23T02:19:36.162183+00:00",
+          "fetched_at": "2026-12-23T09:58:56.391263+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "article_id": "art_c553ed0756bc379b8ab6",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
-          "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
-          "summary": "Israel’s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-22T20:27:52+00:00",
-          "fetched_at": "2026-12-23T02:19:36.857871+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_4dfd70a8cac18ecb5085",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
-          "title": "Live: Trump meets Israel’s Eisenkot, says ‘no immediate plan’ on Iran",
-          "summary": "Eisenkot met Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-22T20:01:27+00:00",
-          "fetched_at": "2026-12-23T02:19:36.857956+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
         }
       ]
     },
     {
       "event_id": "evt_03ac23c7621fbc00bf75",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
       "category": "军事安全",
-      "score": 79.9,
+      "score": 81.1,
       "score_breakdown": {
         "coverage": 16.1,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 20.2,
+        "recency": 21.5,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-22T20:38:00+00:00",
-      "last_updated": "2026-12-23T00:18:25+00:00",
+      "first_seen": "2026-12-23T06:02:00+00:00",
+      "last_updated": "2026-12-23T09:23:59+00:00",
       "source_count": 3,
       "article_count": 4,
       "sources": [
@@ -215,29 +221,30 @@
       "keywords": [
         "christmas",
         "ceasefire",
-        "ukraine",
         "russia",
-        "ahead",
+        "ukraine",
         "strikes",
         "kyiv",
-        "zaporizhzhia"
+        "killed",
+        "russian"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的4篇报道，当前关注的军事安全事件为“Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的4篇报道，当前关注的军事安全事件为“Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Russia",
+          "Russian",
           "Ukraine",
-          "Kyiv",
-          "Zaporizhzhia",
           "Christmas",
+          "Deadly Russian",
+          "Russia",
+          "Kyiv",
           "Could Russia",
           "Ukraine Christmas"
         ],
         "latest_progress": [
-          "12月23日 00:18 UTC，Al Jazeera报道：“Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire”。",
-          "12月22日 21:59 UTC，DW Top Stories报道：“Russia strikes Kyiv ahead of Christmas ceasefire — mayor”。",
-          "12月22日 21:32 UTC，BBC World报道：“Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire”。"
+          "12月23日 09:23 UTC，BBC World报道：“Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire”。",
+          "12月23日 09:22 UTC，Al Jazeera报道：“Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire”。",
+          "12月23日 06:21 UTC，DW Top Stories报道：“Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -250,49 +257,49 @@
       },
       "articles": [
         {
-          "article_id": "art_dc75a281135a5fa2a242",
-          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-          "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-          "summary": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+          "article_id": "art_b92c6da0f4265de9f859",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_campaign=rss&at_medium=RSS",
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "summary": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-23T09:23:59+00:00",
+          "fetched_at": "2026-12-23T09:58:56.389897+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a55/live/d66d9860-fead-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "article_id": "art_1fdc7ad8284c9572887d",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+          "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+          "summary": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-23T00:18:25+00:00",
-          "fetched_at": "2026-12-23T02:19:36.856558+00:00",
+          "published_at": "2026-12-23T09:22:23+00:00",
+          "fetched_at": "2026-12-23T09:58:57.665078+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_e028443edad6a71e8e4f",
-          "url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-top-1022-rdf",
-          "title": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
-          "summary": "Russian attacks on the southern Ukrainian city of Zaporizhzhia killed six people and wounded nine others, including a child, Ukraine’s State Emergency Service said.",
+          "article_id": "art_5fb02bfc306cb23f5e25",
+          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-top-1022-rdf",
+          "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+          "summary": "At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed it carried out a \"massive strike.\"",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-22T21:59:00+00:00",
-          "fetched_at": "2026-12-23T02:19:36.502973+00:00",
+          "published_at": "2026-12-23T06:21:00+00:00",
+          "fetched_at": "2026-12-23T09:58:57.306654+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
-        },
-        {
-          "article_id": "art_27682e83e69c55a5b783",
-          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_campaign=rss&at_medium=RSS",
-          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-          "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-22T21:32:03+00:00",
-          "fetched_at": "2026-12-23T02:19:36.161811+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg"
         },
         {
           "article_id": "art_ee251d6534e23e028faa",
@@ -302,8 +309,8 @@
           "summary": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-22T20:38:00+00:00",
-          "fetched_at": "2026-12-23T02:19:36.503210+00:00",
+          "published_at": "2026-12-23T06:02:00+00:00",
+          "fetched_at": "2026-12-23T09:58:57.306772+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -312,23 +319,23 @@
       ]
     },
     {
-      "event_id": "evt_a7bcea097e1e359ba900",
-      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-      "category": "军事安全",
-      "score": 75.9,
+      "event_id": "evt_d1ae5588f7b4bad4a957",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "category": "国际政治",
+      "score": 73.9,
       "score_breakdown": {
-        "coverage": 13.9,
+        "coverage": 16.1,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 20.0,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 3.4
+        "recency": 19.2,
+        "credibility": 9.9,
+        "impact": 11.0,
+        "velocity": 1.8
       },
-      "first_seen": "2026-12-22T10:48:00+00:00",
-      "last_updated": "2026-12-23T00:00:00+00:00",
+      "first_seen": "2026-12-21T22:13:31+00:00",
+      "last_updated": "2026-12-23T06:43:04+00:00",
       "source_count": 3,
-      "article_count": 3,
+      "article_count": 4,
       "sources": [
         "Al Jazeera",
         "BBC World",
@@ -339,280 +346,277 @@
         "Middle East"
       ],
       "keywords": [
-        "iraq",
-        "iran",
-        "killed",
-        "iranians",
-        "vows",
-        "revenge",
-        "iran's",
-        "drone"
+        "spacex",
+        "rocket",
+        "starship",
+        "catch",
+        "successfully",
+        "launch",
+        "historic",
+        "first"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Iran war live: IRGC says four Iranians killed in Iraq attack, vows response”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的4篇报道，当前关注的国际政治事件为“SpaceX successfully catches booster after Starship rocket launch”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Iran",
-          "IRGC",
-          "Iranians",
-          "Iraq",
-          "US",
-          "Iraq Iran"
+          "Mexican",
+          "Starship"
         ],
         "latest_progress": [
-          "12月23日 00:00 UTC，Al Jazeera报道：“Iran war live: IRGC says four Iranians killed in Iraq attack, vows response”。",
-          "12月22日 12:47 UTC，BBC World报道：“Iran blames US for deadly drone strike in Iraq”。",
-          "12月22日 10:48 UTC，DW Top Stories报道：“Iran vows revenge over 'assassinations' in Iraq”。"
+          "12月23日 06:43 UTC，Al Jazeera报道：“Mexican fisherman says SpaceX is hurting his catch”。",
+          "12月22日 21:25 UTC，DW Top Stories报道：“SpaceX achieves historic milestone in bid for fully reusable rockets”。",
+          "12月22日 20:13 UTC，BBC World报道：“SpaceX makes historic double catch of Starship rocket”。"
         ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_d1638f4b63624884a246",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-          "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-          "summary": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
+          "article_id": "art_7339b7e72a6fd713b85e",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
+          "title": "Mexican fisherman says SpaceX is hurting his catch",
+          "summary": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-23T00:00:00+00:00",
-          "fetched_at": "2026-12-23T02:19:36.856655+00:00",
+          "published_at": "2026-12-23T06:43:04+00:00",
+          "fetched_at": "2026-12-23T09:58:57.666556+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_6281767160f6f693946a",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_campaign=rss&at_medium=RSS",
-          "title": "Iran blames US for deadly drone strike in Iraq",
-          "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-22T12:47:13+00:00",
-          "fetched_at": "2026-12-23T02:19:36.162459+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a358/live/816f9800-fe02-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "article_id": "art_7d93e3b8278846aef226",
-          "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-top-1022-rdf",
-          "title": "Iran vows revenge over 'assassinations' in Iraq",
-          "summary": "Iran's top security official vowed revenge on those responsible for strikes in Iraq that killed Iranian figures. The US was reportedly behind the latest drone strike in a southern Iraqi governorate.",
+          "article_id": "art_d360e40602a78cde895e",
+          "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-top-1022-rdf",
+          "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
+          "summary": "SpaceX has successfully recovered both stages of its Starship rocket from a single mission for the first time, marking a major step toward reducing spaceflight costs.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-22T10:48:00+00:00",
-          "fetched_at": "2026-12-23T02:19:36.504109+00:00",
+          "published_at": "2026-12-22T21:25:00+00:00",
+          "fetched_at": "2026-12-23T09:58:57.307299+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
+        },
+        {
+          "article_id": "art_6e5caecfa90db143814e",
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_campaign=rss&at_medium=RSS",
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-22T20:13:34+00:00",
+          "fetched_at": "2026-12-23T09:58:56.390666+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "article_id": "art_ee53c4db445a5461b5f9",
+          "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_campaign=rss&at_medium=RSS",
+          "title": "SpaceX successfully catches booster after Starship rocket launch",
+          "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-21T22:13:31+00:00",
+          "fetched_at": "2026-12-23T09:58:56.393344+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_2555d142535336a95d87",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "category": "社会突发",
-      "score": 74.3,
+      "event_id": "evt_27a5c374478c309bb019",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "category": "国际政治",
+      "score": 66.3,
       "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 18.0,
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 2.5,
+        "recency": 20.6,
         "credibility": 9.8,
-        "impact": 11.7,
-        "velocity": 5.0
+        "impact": 11.0,
+        "velocity": 4.2
       },
-      "first_seen": "2026-12-22T16:46:00+00:00",
-      "last_updated": "2026-12-22T21:34:26+00:00",
-      "source_count": 3,
-      "article_count": 3,
+      "first_seen": "2026-12-23T01:18:57+00:00",
+      "last_updated": "2026-12-23T08:25:00+00:00",
+      "source_count": 2,
+      "article_count": 2,
       "sources": [
-        "Al Jazeera",
         "BBC World",
         "DW Top Stories"
       ],
       "regions": [
-        "Europe",
-        "Middle East"
+        "Europe"
       ],
       "keywords": [
-        "medical",
-        "team",
-        "death",
-        "maradona's",
-        "sentenced",
-        "members",
-        "maradona",
-        "prison"
+        "return",
+        "hasina",
+        "india-bangladesh",
+        "sheikh",
+        "tensions",
+        "simmer",
+        "signals",
+        "bid"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的社会突发事件为“Six members of Maradona's medical team guilty of contributing to his death”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“India-Bangladesh tensions simmer as Hasina signals bid to return”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Maradona",
-          "Six"
+          "India",
+          "Bangladesh",
+          "Sheikh Hasina",
+          "Hasina"
         ],
         "latest_progress": [
-          "12月22日 21:34 UTC，Al Jazeera报道：“Maradona’s medical team sentenced over football legend’s death”。",
-          "12月22日 17:58 UTC，BBC World报道：“Six members of Maradona's medical team guilty of contributing to his death”。",
-          "12月22日 16:46 UTC，DW Top Stories报道：“Maradona's personal doctor sentenced to 10 years in prison”。"
+          "12月23日 08:25 UTC，DW Top Stories报道：“India-Bangladesh ties turn icy as ​Sheikh Hasina plans return”。",
+          "12月23日 01:18 UTC，BBC World报道：“India-Bangladesh tensions simmer as Hasina signals bid to return”。"
         ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_4be4325f27cc247e0034",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
-          "title": "Maradona’s medical team sentenced over football legend’s death",
-          "summary": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-22T21:34:26+00:00",
-          "fetched_at": "2026-12-23T02:19:36.857193+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_f8fe1c81841127bf24d5",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_campaign=rss&at_medium=RSS",
-          "title": "Six members of Maradona's medical team guilty of contributing to his death",
-          "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-22T17:58:06+00:00",
-          "fetched_at": "2026-12-23T02:19:36.161906+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg"
-        },
-        {
-          "article_id": "art_fd030c4cf8528ebb55d3",
-          "url": "https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-top-1022-rdf",
-          "title": "Maradona's personal doctor sentenced to 10 years in prison",
-          "summary": "Six members of Maradona's medical team were convicted over the star's death. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.",
+          "article_id": "art_5e6069af8d0815b9328c",
+          "url": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-top-1022-rdf",
+          "title": "India-Bangladesh ties turn icy as ​Sheikh Hasina plans return",
+          "summary": "Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal. Follow DW for the latest.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-22T16:46:00+00:00",
-          "fetched_at": "2026-12-23T02:19:36.503647+00:00",
+          "published_at": "2026-12-23T08:25:00+00:00",
+          "fetched_at": "2026-12-23T09:58:57.306280+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
+        },
+        {
+          "article_id": "art_e3ab1f82a7c30b3722ad",
+          "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_campaign=rss&at_medium=RSS",
+          "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+          "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-23T01:18:57+00:00",
+          "fetched_at": "2026-12-23T09:58:56.390375+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_21aef590f3988a8de1f2",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "category": "能源资源",
-      "score": 70.2,
+      "event_id": "evt_07ac139f449fb093c5dd",
+      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+      "category": "国际政治",
+      "score": 63.8,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 20.9,
-        "credibility": 10.0,
+        "recency": 15.2,
+        "credibility": 9.8,
         "impact": 11.0,
-        "velocity": 5.0
+        "velocity": 4.6
       },
-      "first_seen": "2026-12-22T20:57:10+00:00",
-      "last_updated": "2026-12-23T01:08:35+00:00",
+      "first_seen": "2026-12-22T18:38:00+00:00",
+      "last_updated": "2026-12-23T01:08:42+00:00",
       "source_count": 2,
       "article_count": 2,
       "sources": [
         "Al Jazeera",
-        "BBC World"
+        "DW Top Stories"
       ],
       "regions": [
         "Europe",
         "Middle East"
       ],
       "keywords": [
-        "trump",
-        "white",
-        "house",
-        "agen",
-        "director",
-        "picks",
-        "energy",
-        "official"
+        "blast",
+        "more",
+        "than",
+        "lebanon",
+        "aoun",
+        "port",
+        "killed",
+        "ex-president"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的能源资源事件为“Trump confirms deal to sell historic property near White House to his library foundation”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "能源与关键资源供需变化会传导至通胀、工业成本和国家安全。",
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Trump",
-          "White House",
-          "Jarrod Agen"
+          "Lebanon",
+          "PM",
+          "Beirut",
+          "Ex",
+          "Michel Aoun"
         ],
         "latest_progress": [
-          "12月23日 01:08 UTC，BBC World报道：“Trump confirms deal to sell historic property near White House to his library foundation”。",
-          "12月22日 20:57 UTC，Al Jazeera报道：“Trump picks energy official Jarrod Agen as new White House comms director”。"
+          "12月23日 01:08 UTC，Al Jazeera报道：“Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast”。",
+          "12月22日 18:38 UTC，DW Top Stories报道：“Lebanon: Ex-president Michel Aoun slams port blast indictment”。"
         ],
-        "china_impact": "关注进口成本、供应稳定性、战略储备以及新能源产业链影响。",
-        "market_impact": "油气、金属、电力及相关运输和化工资产可能率先反应。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "产量与库存",
-          "运输设施运行",
-          "现货、期货与运费变化"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_a425d1118a1dbae0c8e3",
-          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_campaign=rss&at_medium=RSS",
-          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-          "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-23T01:08:35+00:00",
-          "fetched_at": "2026-12-23T02:19:36.161476+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"
-        },
-        {
-          "article_id": "art_b8985a4d698f355f1668",
-          "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
-          "title": "Trump picks energy official Jarrod Agen as new White House comms director",
-          "summary": "White House communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.",
+          "article_id": "art_0cd7a892e4540087f78a",
+          "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+          "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+          "summary": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-22T20:57:10+00:00",
-          "fetched_at": "2026-12-23T02:19:36.857786+00:00",
+          "published_at": "2026-12-23T01:08:42+00:00",
+          "fetched_at": "2026-12-23T09:58:57.668931+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_54de8804d7a5cec62760",
+          "url": "https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-top-1022-rdf",
+          "title": "Lebanon: Ex-president Michel Aoun slams port blast indictment",
+          "summary": "Aoun said \"I am the one who accuses\" after a judge referred him to parliament and several top officials were arrested in connection with the deadly 2020 port blast that killed more than 2020.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-22T18:38:00+00:00",
+          "fetched_at": "2026-12-23T09:58:57.307916+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
           "image_url": null
         }
       ]
@@ -621,12 +625,12 @@
       "event_id": "evt_dfda650ab6798117c0d6",
       "title": "Anti-Eisenkot government protests in Israel",
       "category": "国际政治",
-      "score": 69.0,
+      "score": 63.1,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 21.5,
+        "recency": 15.7,
         "credibility": 9.8,
         "impact": 11.0,
         "velocity": 3.5
@@ -686,7 +690,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-23T01:48:47+00:00",
-          "fetched_at": "2026-12-23T02:19:36.856035+00:00",
+          "fetched_at": "2026-12-23T09:58:57.668623+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -701,7 +705,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-22T17:11:00+00:00",
-          "fetched_at": "2026-12-23T02:19:36.503581+00:00",
+          "fetched_at": "2026-12-23T09:58:57.308031+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -710,55 +714,50 @@
       ]
     },
     {
-      "event_id": "evt_0073b7c93decb136a144",
-      "title": "Can the war in Sudan widen into a regional conflict?",
+      "event_id": "evt_637265da7cb4078a9c8a",
+      "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
       "category": "军事安全",
-      "score": 67.6,
+      "score": 61.8,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 16.7,
-        "credibility": 9.8,
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.7,
+        "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-22T16:42:00+00:00",
-      "last_updated": "2026-12-22T19:40:30+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-23T08:33:21+00:00",
+      "last_updated": "2026-12-23T08:33:21+00:00",
+      "source_count": 1,
+      "article_count": 1,
       "sources": [
-        "Al Jazeera",
-        "DW Top Stories"
+        "Al Jazeera"
       ],
       "regions": [
-        "Europe",
         "Middle East"
       ],
       "keywords": [
-        "sudan",
-        "war",
-        "ethiopia",
-        "horn",
-        "africa",
-        "conflict",
-        "broader",
-        "looming"
+        "christians",
+        "christmas",
+        "gaza",
+        "lights",
+        "rubble",
+        "displaced",
+        "prepare",
+        "holy"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Can the war in Sudan widen into a regional conflict?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Can",
-          "Sudan",
-          "Ethiopia",
-          "Is",
-          "Horn",
-          "Africa"
+          "Lights",
+          "Displaced Christians",
+          "Christmas",
+          "Gaza"
         ],
         "latest_progress": [
-          "12月22日 19:40 UTC，Al Jazeera报道：“Can the war in Sudan widen into a regional conflict?”。",
-          "12月22日 16:42 UTC，DW Top Stories报道：“Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?”。"
+          "12月23日 08:33 UTC，Al Jazeera报道：“Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -771,33 +770,18 @@
       },
       "articles": [
         {
-          "article_id": "art_b0b923f432512082646c",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
-          "title": "Can the war in Sudan widen into a regional conflict?",
-          "summary": "Fighting spreads across the country causing more deaths and displacement.",
+          "article_id": "art_1e049217b42352e18c85",
+          "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
+          "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+          "summary": "Holy Family Church offers refuge and traditions for Gaza Christians facing war's devastation this Christmas season.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-22T19:40:30+00:00",
-          "fetched_at": "2026-12-23T02:19:36.858117+00:00",
+          "published_at": "2026-12-23T08:33:21+00:00",
+          "fetched_at": "2026-12-23T09:58:57.665618+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_d88aeb71d8ea9e59b432",
-          "url": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-top-1022-rdf",
-          "title": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
-          "summary": "Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-22T16:42:00+00:00",
-          "fetched_at": "2026-12-23T02:19:36.503718+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
           "image_url": null
         }
       ]
@@ -806,12 +790,12 @@
       "event_id": "evt_b6c364dd320936311887",
       "title": "What we know about Ukraine's new ballistic missile",
       "category": "军事安全",
-      "score": 65.4,
+      "score": 60.8,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 2.5,
-        "recency": 16.9,
+        "recency": 12.3,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
@@ -867,7 +851,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-22T20:04:03+00:00",
-          "fetched_at": "2026-12-23T02:19:36.161711+00:00",
+          "fetched_at": "2026-12-23T09:58:56.391547+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -882,7 +866,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-22T19:58:00+00:00",
-          "fetched_at": "2026-12-23T02:19:36.503377+00:00",
+          "fetched_at": "2026-12-23T09:58:57.307653+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -891,23 +875,23 @@
       ]
     },
     {
-      "event_id": "evt_198d3a95e91d5d1693ec",
-      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-      "category": "国际政治",
-      "score": 64.1,
+      "event_id": "evt_810a50a93cf122a5959d",
+      "title": "Pakistan launches deadly air raids on Afghanistan",
+      "category": "军事安全",
+      "score": 60.5,
       "score_breakdown": {
-        "coverage": 11.0,
+        "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.9,
+        "recency": 19.5,
         "credibility": 10.0,
-        "impact": 11.0,
+        "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-22T22:06:12+00:00",
-      "last_updated": "2026-12-23T01:08:42+00:00",
+      "first_seen": "2026-12-23T07:05:53+00:00",
+      "last_updated": "2026-12-23T07:05:53+00:00",
       "source_count": 1,
-      "article_count": 2,
+      "article_count": 1,
       "sources": [
         "Al Jazeera"
       ],
@@ -915,64 +899,45 @@
         "Middle East"
       ],
       "keywords": [
-        "more",
-        "than",
-        "people",
-        "blast",
-        "quarantined",
-        "swiss",
-        "border",
-        "city"
+        "pakistan",
+        "afghanistan",
+        "launches",
+        "deadly",
+        "air",
+        "raids",
+        "military",
+        "hit"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的国际政治事件为“Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Pakistan launches deadly air raids on Afghanistan”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Lebanon",
-          "PM",
-          "Beirut",
-          "More",
-          "Swiss"
+          "Pakistan",
+          "Afghanistan"
         ],
         "latest_progress": [
-          "12月23日 01:08 UTC，Al Jazeera报道：“Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast”。",
-          "12月22日 22:06 UTC，Al Jazeera报道：“More than 70 quarantined in Swiss border city after measles outbreak”。"
+          "12月23日 07:05 UTC，Al Jazeera报道：“Pakistan launches deadly air raids on Afghanistan”。"
         ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
         "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_0cd7a892e4540087f78a",
-          "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-          "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-          "summary": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
+          "article_id": "art_3a5e137c603b78ed63d4",
+          "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+          "title": "Pakistan launches deadly air raids on Afghanistan",
+          "summary": "Pakistan says military hit two sites in Afghanistan’s Paktika province, killing 19 members of armed groups.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-23T01:08:42+00:00",
-          "fetched_at": "2026-12-23T02:19:36.856269+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_88970e045ed29aa70774",
-          "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-          "title": "More than 70 quarantined in Swiss border city after measles outbreak",
-          "summary": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-22T22:06:12+00:00",
-          "fetched_at": "2026-12-23T02:19:36.857104+00:00",
+          "published_at": "2026-12-23T07:05:53+00:00",
+          "fetched_at": "2026-12-23T09:58:57.666260+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -981,93 +946,72 @@
       ]
     },
     {
-      "event_id": "evt_8d72a7ff0499bd60720b",
-      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-      "category": "科技AI",
-      "score": 63.9,
+      "event_id": "evt_829f5ee0e7f464dadf5d",
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "category": "军事安全",
+      "score": 60.3,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 16.6,
-        "credibility": 9.5,
-        "impact": 9.8,
-        "velocity": 4.8
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.3,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-22T13:19:50+00:00",
-      "last_updated": "2026-12-22T19:35:00+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-23T06:49:52+00:00",
+      "last_updated": "2026-12-23T06:49:52+00:00",
+      "source_count": 1,
+      "article_count": 1,
       "sources": [
-        "DW Top Stories",
-        "NPR World"
+        "Al Jazeera"
       ],
       "regions": [
-        "Europe",
-        "North America"
+        "Middle East"
       ],
       "keywords": [
-        "export",
-        "controls",
-        "china",
-        "warns",
-        "countermeasures",
-        "enacts",
-        "congress'",
-        "analysts"
+        "alleged",
+        "drug",
+        "military",
+        "kills",
+        "two",
+        "people",
+        "strike",
+        "boat"
       ],
       "analysis": {
-        "what_happened": "据DW Top Stories、NPR World等来源的2篇报道，当前关注的科技AI事件为“China warns of countermeasures if U.S. enacts Congress' AI export controls”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“US military kills two people in strike on alleged drug boat in Caribbean”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "EU",
           "US",
-          "AI",
-          "China",
-          "Congress"
+          "Caribbean"
         ],
         "latest_progress": [
-          "12月22日 19:35 UTC，DW Top Stories报道：“EU pushes back against new US export controls on AI chips”。",
-          "12月22日 13:19 UTC，NPR World报道：“China warns of countermeasures if U.S. enacts Congress' AI export controls”。"
+          "12月23日 06:49 UTC，Al Jazeera报道：“US military kills two people in strike on alleged drug boat in Caribbean”。"
         ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
         "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_e5198d7064badc45e5fe",
-          "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-top-1022-rdf",
-          "title": "EU pushes back against new US export controls on AI chips",
-          "summary": "The European Union has objected to new US legislation that compels its allies to tighten control over the global semiconductor supply chain. The bill is yet to be signed into law.",
-          "source": "DW Top Stories",
+          "article_id": "art_26636c415f00017ee9b8",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+          "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+          "summary": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-22T19:35:00+00:00",
-          "fetched_at": "2026-12-23T02:19:36.503446+00:00",
+          "published_at": "2026-12-23T06:49:52+00:00",
+          "fetched_at": "2026-12-23T09:58:57.666413+00:00",
           "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_534059334467e205f3cc",
-          "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-          "canonical_url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-          "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-          "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-22T13:19:50+00:00",
-          "fetched_at": "2026-12-23T02:19:36.654235+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
         }
       ]
