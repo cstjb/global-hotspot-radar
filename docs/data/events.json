@@ -1,31 +1,143 @@
 {
-  "generated_at": "2026-12-24T10:20:25.908521+00:00",
+  "generated_at": "2026-12-24T17:44:30.025449+00:00",
   "event_count": 10,
   "run": {
-    "status": "success",
-    "articles_fetched": 185,
-    "articles_unique": 183,
-    "errors": []
+    "status": "partial",
+    "articles_fetched": 131,
+    "articles_unique": 131,
+    "errors": [
+      {
+        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
+      }
+    ]
   },
   "events": [
     {
-      "event_id": "evt_03ac23c7621fbc00bf75",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "category": "军事安全",
-      "score": 84.0,
+      "event_id": "evt_f3c83c8f142e9a191949",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "category": "社会突发",
+      "score": 76.1,
       "score_breakdown": {
-        "coverage": 19.5,
+        "coverage": 13.9,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 21.5,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 4.4
+        "recency": 20.1,
+        "credibility": 9.7,
+        "impact": 11.7,
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-23T13:17:00+00:00",
-      "last_updated": "2026-12-24T09:50:00+00:00",
+      "first_seen": "2026-12-24T11:13:06+00:00",
+      "last_updated": "2026-12-24T15:31:12+00:00",
       "source_count": 3,
-      "article_count": 6,
+      "article_count": 3,
+      "sources": [
+        "BBC World",
+        "DW Top Stories",
+        "NPR World"
+      ],
+      "regions": [
+        "Europe",
+        "North America"
+      ],
+      "keywords": [
+        "suicide",
+        "funeral",
+        "pakistan",
+        "bomber",
+        "people",
+        "northwestern",
+        "kills",
+        "among"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的3篇报道，当前关注的社会突发事件为“At least 19 people killed in suicide bombing at Pakistan funeral”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "participants": [
+          "At",
+          "Pakistan",
+          "Suicide"
+        ],
+        "latest_progress": [
+          "12月24日 15:31 UTC，BBC World报道：“At least 19 people killed in suicide bombing at Pakistan funeral”。",
+          "12月24日 12:52 UTC，DW Top Stories报道：“Pakistan: Suicide bombing at funeral kills at least 27 people”。",
+          "12月24日 11:13 UTC，NPR World报道：“Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan”。"
+        ],
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "watch_indicators": [
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_b0c9fe42a09cd175d639",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_campaign=rss&at_medium=RSS",
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-24T15:31:12+00:00",
+          "fetched_at": "2026-12-24T17:44:27.549380+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "article_id": "art_9707b9d43085ac015591",
+          "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-top-1022-rdf",
+          "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+          "summary": "A suicide bomber blew himself up among mourners attending a funeral in the restive Khyber-Pakhtunkhwa province in northwestern Pakistan, in one of the deadliest attacks in the country in recent years.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-24T12:52:00+00:00",
+          "fetched_at": "2026-12-24T17:44:28.223999+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_ab9451a121e3b12e5dc4",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "canonical_url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+          "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-24T11:13:06+00:00",
+          "fetched_at": "2026-12-24T17:44:28.413963+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_f10987cab23de04e6c87",
+      "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+      "category": "科技AI",
+      "score": 75.6,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 21.3,
+        "credibility": 9.8,
+        "impact": 9.8,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-24T15:06:00+00:00",
+      "last_updated": "2026-12-24T17:00:29+00:00",
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
         "Al Jazeera",
         "BBC World",
@@ -36,128 +148,80 @@
         "Middle East"
       ],
       "keywords": [
-        "christmas",
-        "ceasefire",
-        "ukraine",
-        "truce",
-        "russia",
-        "fighting",
-        "war",
-        "between"
+        "meta",
+        "glasses",
+        "smart",
+        "court",
+        "privacy",
+        "appeal",
+        "netherlands",
+        "dutch"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的6篇报道，当前关注的军事安全事件为“Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的科技AI事件为“Dutch court orders Meta to halt sales of smart glasses over privacy fears”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
         "participants": [
-          "Ukraine",
-          "Kyiv",
-          "Europe",
-          "Russia",
-          "Christmas",
-          "Why",
-          "Ukraine Russia",
-          "Myanmar"
+          "Dutch",
+          "Meta",
+          "Sale",
+          "Netherlands Meta",
+          "Netherlands"
         ],
         "latest_progress": [
-          "12月24日 09:50 UTC，DW Top Stories报道：“Ukraine war: Kyiv, Europe call on Russia to extend ceasefire”。",
-          "12月24日 08:44 UTC，BBC World报道：“Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment”。",
-          "12月24日 06:46 UTC，Al Jazeera报道：“Why I find little comfort in the Christmas truce in Ukraine”。"
+          "12月24日 17:00 UTC，Al Jazeera报道：“Dutch court orders Meta to halt sales of smart glasses over privacy fears”。",
+          "12月24日 16:40 UTC，BBC World报道：“Sale of Meta smart glasses banned in Netherlands”。",
+          "12月24日 15:06 UTC，DW Top Stories报道：“Meta ordered to stop selling smart glasses in the Netherlands”。"
         ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
+        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
         "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
+          "产品与模型实际能力",
+          "监管与出口限制",
+          "企业资本开支和商业化数据"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_ece9cd7b61cce8c6f5fd",
-          "url": "https://www.dw.com/en/ukraine-war-kyiv-europe-call-on-russia-to-extend-ceasefire/live-80289926?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/ukraine-war-kyiv-europe-call-on-russia-to-extend-ceasefire/live-80289926?maca=en-rss-en-top-1022-rdf",
-          "title": "Ukraine war: Kyiv, Europe call on Russia to extend ceasefire",
-          "summary": "Ukraine and several European countries want the ceasefire to be extended for two weeks, until after Orthodox Christmas. DW has more.",
-          "source": "DW Top Stories",
+          "article_id": "art_ae2dbebc89d8574a0bcb",
+          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+          "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+          "summary": "Meta says it will appeal after court finds smart glasses enable covert filming.",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-24T09:50:00+00:00",
-          "fetched_at": "2026-12-24T10:20:22.893371+00:00",
+          "published_at": "2026-12-24T17:00:29+00:00",
+          "fetched_at": "2026-12-24T17:44:28.629915+00:00",
           "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_0b46dc2d89450730f770",
-          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_campaign=rss&at_medium=RSS",
-          "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-          "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+          "article_id": "art_eb0a32e88c9afcd7aa0a",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_campaign=rss&at_medium=RSS",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-24T08:44:03+00:00",
-          "fetched_at": "2026-12-24T10:20:22.691095+00:00",
+          "published_at": "2026-12-24T16:40:54+00:00",
+          "fetched_at": "2026-12-24T17:44:27.549684+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg"
         },
         {
-          "article_id": "art_9e11b6c54a4c87b92bb1",
-          "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
-          "title": "Why I find little comfort in the Christmas truce in Ukraine",
-          "summary": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-24T06:46:27+00:00",
-          "fetched_at": "2026-12-24T10:20:23.259399+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_5a940ed4895ce8e4d1a3",
-          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-          "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-          "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-24T05:45:04+00:00",
-          "fetched_at": "2026-12-24T10:20:23.259570+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_0e4297acc022e040b28b",
-          "url": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-top-1022-rdf",
-          "title": "Myanmar military announces Christmas ceasefire",
-          "summary": "The military-backed leader of the Buddhist-majority country said the truce would not include actions of \"self-defense.\" Factions fighting the military have yet to declare their position on the ceasefire.",
+          "article_id": "art_287c24fc9a9ec58430dd",
+          "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-top-1022-rdf",
+          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+          "summary": "A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to violate people's privacy. The US tech giant says it will appeal.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-23T15:46:00+00:00",
-          "fetched_at": "2026-12-24T10:20:22.894093+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_ee251d6534e23e028faa",
-          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-top-1022-rdf",
-          "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-          "summary": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-23T13:17:00+00:00",
-          "fetched_at": "2026-12-24T10:20:22.894405+00:00",
+          "published_at": "2026-12-24T15:06:00+00:00",
+          "fetched_at": "2026-12-24T17:44:28.223620+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -166,55 +230,53 @@
       ]
     },
     {
-      "event_id": "evt_37d8c5e922e7fd0d0827",
+      "event_id": "evt_9b190be14a644aef7910",
       "title": "US and China agree to extend trade truce by six months",
       "category": "经济金融",
-      "score": 83.3,
+      "score": 74.4,
       "score_breakdown": {
-        "coverage": 16.1,
-        "source_diversity": 14.4,
-        "region_diversity": 7.5,
-        "recency": 18.8,
-        "credibility": 9.8,
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 19.2,
+        "credibility": 9.7,
         "impact": 11.7,
-        "velocity": 5.0
+        "velocity": 4.2
       },
-      "first_seen": "2026-12-24T00:30:20+00:00",
-      "last_updated": "2026-12-24T06:33:05+00:00",
-      "source_count": 4,
-      "article_count": 4,
+      "first_seen": "2026-12-24T03:37:00+00:00",
+      "last_updated": "2026-12-24T14:25:11+00:00",
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
-        "Al Jazeera",
         "BBC World",
         "DW Top Stories",
         "NPR World"
       ],
       "regions": [
         "Europe",
-        "Middle East",
         "North America"
       ],
       "keywords": [
         "trade",
-        "extend",
         "truce",
         "china",
+        "extend",
         "months",
-        "agree",
-        "washington",
-        "beijing"
+        "six",
+        "chip",
+        "trump"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的4篇报道，当前关注的经济金融事件为“US and China agree to extend trade truce by six months”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的3篇报道，当前关注的经济金融事件为“US and China agree to extend trade truce by six months”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
         "participants": [
-          "China",
           "US",
+          "China",
           "AI"
         ],
         "latest_progress": [
+          "12月24日 14:25 UTC，BBC World报道：“US and China agree to extend trade truce by six months”。",
           "12月24日 06:33 UTC，NPR World报道：“U.S. and China agree to extend their trade truce for 6 months”。",
-          "12月24日 04:50 UTC，BBC World报道：“US and China agree to extend trade truce by six months”。",
           "12月24日 03:37 UTC，DW Top Stories报道：“US, China extend trade truce by six months amid AI chip tensions”。"
         ],
         "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
@@ -228,6 +290,21 @@
       },
       "articles": [
         {
+          "article_id": "art_9f4e8558e28759c21b84",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_campaign=rss&at_medium=RSS",
+          "title": "US and China agree to extend trade truce by six months",
+          "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-24T14:25:11+00:00",
+          "fetched_at": "2026-12-24T17:44:27.550431+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
+        },
+        {
           "article_id": "art_820c6c021674915bc6d2",
           "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
           "canonical_url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
@@ -236,26 +313,11 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-24T06:33:05+00:00",
-          "fetched_at": "2026-12-24T10:20:23.055577+00:00",
+          "fetched_at": "2026-12-24T17:44:28.414562+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
           "image_url": null
-        },
-        {
-          "article_id": "art_9f4e8558e28759c21b84",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_campaign=rss&at_medium=RSS",
-          "title": "US and China agree to extend trade truce by six months",
-          "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-24T04:50:47+00:00",
-          "fetched_at": "2026-12-24T10:20:22.691251+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg"
         },
         {
           "article_id": "art_df2b240363b0f3dc47f6",
@@ -266,133 +328,30 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-24T03:37:00+00:00",
-          "fetched_at": "2026-12-24T10:20:22.893643+00:00",
+          "fetched_at": "2026-12-24T17:44:28.224859+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
-        },
-        {
-          "article_id": "art_5967221a8d40cc58e329",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-          "title": "US and China extend trade truce by 6 months",
-          "summary": "Washington and Beijing agree to extend pause in US-China trade war to July 10, 2027.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-24T00:30:20+00:00",
-          "fetched_at": "2026-12-24T10:20:23.260435+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_0bb42d98dbfa69c240af",
-      "title": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
+      "event_id": "evt_96b0ae798bb7204b670b",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "category": "军事安全",
-      "score": 65.7,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 20.6,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-24T07:41:07+00:00",
-      "last_updated": "2026-12-24T08:46:50+00:00",
-      "source_count": 1,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "least",
-        "funeral",
-        "pakistan",
-        "kills",
-        "people",
-        "ceremony",
-        "suicide",
-        "attack"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Suicide",
-          "Pakistan Bomb",
-          "Pakistan"
-        ],
-        "latest_progress": [
-          "12月24日 08:46 UTC，Al Jazeera报道：“Suicide attack kills several at funeral in Pakistan”。",
-          "12月24日 07:41 UTC，Al Jazeera报道：“Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_613f8f9691c51429665e",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
-          "title": "Suicide attack kills several at funeral in Pakistan",
-          "summary": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-24T08:46:50+00:00",
-          "fetched_at": "2026-12-24T10:20:23.258440+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_9df1fe97040f9f00f618",
-          "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
-          "title": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
-          "summary": "At least 52 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-24T07:41:07+00:00",
-          "fetched_at": "2026-12-24T10:20:23.259024+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_0b83ffdabc17c5baf3c0",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "category": "军事安全",
-      "score": 65.7,
+      "score": 70.5,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 16.7,
+        "recency": 19.3,
         "credibility": 10.0,
         "impact": 13.0,
-        "velocity": 2.8
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-23T16:54:36+00:00",
-      "last_updated": "2026-12-24T03:46:57+00:00",
+      "first_seen": "2026-12-24T12:52:12+00:00",
+      "last_updated": "2026-12-24T14:36:36+00:00",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -404,25 +363,27 @@
         "Middle East"
       ],
       "keywords": [
-        "object",
-        "down",
-        "finland",
-        "unmanned",
-        "russia",
-        "missile",
-        "suspected",
-        "violation"
+        "ukraine",
+        "spacex",
+        "drone",
+        "starlink",
+        "use",
+        "musk's",
+        "restricted",
+        "satellite"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的军事安全事件为“Finland says unmanned object shot down after crossing eastern border with Russia”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的军事安全事件为“Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Finland",
-          "Russia"
+          "Musk",
+          "Ukraine Starlink",
+          "Did Kyiv",
+          "Ukraine"
         ],
         "latest_progress": [
-          "12月24日 03:46 UTC，Al Jazeera报道：“Finland shoots down flying object, probes suspected airspace violation”。",
-          "12月23日 16:54 UTC，BBC World报道：“Finland says unmanned object shot down after crossing eastern border with Russia”。"
+          "12月24日 14:36 UTC，Al Jazeera报道：“Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?”。",
+          "12月24日 12:52 UTC，BBC World报道：“Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -435,53 +396,248 @@
       },
       "articles": [
         {
-          "article_id": "art_b7abe558d13ba3b1cd74",
-          "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-          "title": "Finland shoots down flying object, probes suspected airspace violation",
-          "summary": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
+          "article_id": "art_126a216e9c27fd727083",
+          "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+          "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+          "summary": "SpaceX defends Starlink limits in Ukraine, saying its use for military drone operations are against peaceful use policy.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-24T03:46:57+00:00",
-          "fetched_at": "2026-12-24T10:20:23.259822+00:00",
+          "published_at": "2026-12-24T14:36:36+00:00",
+          "fetched_at": "2026-12-24T17:44:28.631324+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_336bea8b6b28f57b6d24",
-          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_campaign=rss&at_medium=RSS",
-          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-          "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+          "article_id": "art_95a3821b1264959badd5",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_campaign=rss&at_medium=RSS",
+          "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-23T16:54:36+00:00",
-          "fetched_at": "2026-12-24T10:20:22.692209+00:00",
+          "published_at": "2026-12-24T12:52:12+00:00",
+          "fetched_at": "2026-12-24T17:44:27.549216+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_bf2a0dc37ff1c22fff86",
-      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-      "category": "国际政治",
-      "score": 63.7,
+      "event_id": "evt_b98ac4bce55d291218b8",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "category": "军事安全",
+      "score": 69.0,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 2.5,
+        "recency": 21.5,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 4.0
+      },
+      "first_seen": "2026-12-24T09:50:00+00:00",
+      "last_updated": "2026-12-24T17:14:35+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "ukraine",
+        "allies",
+        "truce",
+        "european",
+        "call",
+        "two-day",
+        "said",
+        "war"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Zelensky and Putin say truce largely holding as Ukraine and allies call for extension”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Zelensky",
+          "Putin",
+          "Ukraine",
+          "Kyiv",
+          "European"
+        ],
+        "latest_progress": [
+          "12月24日 17:14 UTC，BBC World报道：“Zelensky and Putin say truce largely holding as Ukraine and allies call for extension”。",
+          "12月24日 09:50 UTC，DW Top Stories报道：“Ukraine war: Kyiv and European allies call for extending two-day truce”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_7dcf9f7a1b7d67a31ed6",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_campaign=rss&at_medium=RSS",
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+          "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-24T17:14:35+00:00",
+          "fetched_at": "2026-12-24T17:44:27.549012+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "article_id": "art_0d3163ded060362e9112",
+          "url": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-top-1022-rdf",
+          "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
+          "summary": "Ukraine and European allies have called on Russia to prolong the two-day truce that took effect on Wednesday. Two more ceasefires are to coincide with the new year and Orthodox Christmas celebrations.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-24T09:50:00+00:00",
+          "fetched_at": "2026-12-24T17:44:28.224502+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_4368f5d32f18f9098adb",
+      "title": "看中国丨深圳 ： 在 奇迹之城 读懂奋进中国 _ 中国网",
+      "category": "经济金融",
+      "score": 68.9,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 7.2,
+        "region_diversity": 2.5,
+        "recency": 21.1,
+        "credibility": 7.5,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-24T16:45:00+00:00",
+      "last_updated": "2026-12-24T16:45:00+00:00",
+      "source_count": 2,
+      "article_count": 3,
+      "sources": [
+        "news.china.com.cn",
+        "news.southcn.com"
+      ],
+      "regions": [
+        "China"
+      ],
+      "keywords": [
+        "中国",
+        "国网",
+        "深圳",
+        "奇迹",
+        "迹之",
+        "之城",
+        "读懂",
+        "懂奋"
+      ],
+      "analysis": {
+        "what_happened": "据news.china.com.cn、news.southcn.com等来源的3篇报道，当前关注的经济金融事件为“看中国丨深圳 ： 在 奇迹之城 读懂奋进中国 _ 中国网”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
+        "participants": [
+          "news.china.com.cn",
+          "news.southcn.com"
+        ],
+        "latest_progress": [
+          "12月24日 16:45 UTC，news.china.com.cn报道：“潮头之上 中国经济向新而行的 园区 答卷 _ 中国网”。",
+          "12月24日 16:45 UTC，news.china.com.cn报道：“看中国丨深圳 ： 在 奇迹之城 读懂奋进中国 _ 中国网”。",
+          "12月24日 16:45 UTC，news.southcn.com报道：“深圳 ： 在 奇迹之城 读懂奋进中国 _ 南方网”。"
+        ],
+        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
+        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
+        "watch_indicators": [
+          "央行与财政部门表态",
+          "通胀和就业数据",
+          "利率、汇率与资金流向"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_73a0d596f8a474810687",
+          "url": "http://news.china.com.cn/2026-12/24/content_118827218.shtml",
+          "canonical_url": "https://news.china.com.cn/2026-12/24/content_118827218.shtml",
+          "title": "潮头之上 中国经济向新而行的 园区 答卷 _ 中国网",
+          "summary": "",
+          "source": "news.china.com.cn",
+          "source_type": "gdelt",
+          "published_at": "2026-12-24T16:45:00+00:00",
+          "fetched_at": "2026-12-24T17:43:21.825251+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": null
+        },
+        {
+          "article_id": "art_71cff54ac95dea9e875a",
+          "url": "http://news.china.com.cn/2026-12/24/content_118827145.shtml",
+          "canonical_url": "https://news.china.com.cn/2026-12/24/content_118827145.shtml",
+          "title": "看中国丨深圳 ： 在 奇迹之城 读懂奋进中国 _ 中国网",
+          "summary": "",
+          "source": "news.china.com.cn",
+          "source_type": "gdelt",
+          "published_at": "2026-12-24T16:45:00+00:00",
+          "fetched_at": "2026-12-24T17:43:21.829241+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": null
+        },
+        {
+          "article_id": "art_6ef76e70570d304541c1",
+          "url": "https://news.southcn.com/node_52c906c8ec/9935bdc3c1.shtml",
+          "canonical_url": "https://news.southcn.com/node_52c906c8ec/9935bdc3c1.shtml",
+          "title": "深圳 ： 在 奇迹之城 读懂奋进中国 _ 南方网",
+          "summary": "",
+          "source": "news.southcn.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-24T16:45:00+00:00",
+          "fetched_at": "2026-12-24T17:43:21.829324+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_18f6e4d4aaf784e6f434",
+      "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+      "category": "社会突发",
+      "score": 64.9,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 14.7,
+        "recency": 19.1,
         "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 5.0
+        "impact": 11.7,
+        "velocity": 1.2
       },
-      "first_seen": "2026-12-24T00:11:00+00:00",
-      "last_updated": "2026-12-24T00:40:39+00:00",
+      "first_seen": "2026-12-23T13:41:00+00:00",
+      "last_updated": "2026-12-24T14:19:26+00:00",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -493,61 +649,66 @@
         "Middle East"
       ],
       "keywords": [
-        "catherine",
-        "pollard",
-        "first",
-        "interim",
-        "nations",
-        "sworn",
-        "un's",
-        "female"
+        "fighting",
+        "contain",
+        "ebola",
+        "congo",
+        "hard",
+        "due",
+        "drc",
+        "africa"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Catherine Pollard becomes first woman to lead UN on interim basis”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的社会突发事件为“‘Ebola hard to contain due to DRC fighting’, says Africa CDC”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
         "participants": [
-          "Catherine Pollard",
-          "UN"
+          "Ebola",
+          "DRC",
+          "Africa",
+          "CDC",
+          "DR",
+          "Congo",
+          "Fighting"
         ],
         "latest_progress": [
-          "12月24日 00:40 UTC，Al Jazeera报道：“Catherine Pollard becomes first woman to lead UN on interim basis”。",
-          "12月24日 00:11 UTC，DW Top Stories报道：“Catherine Pollard sworn in as UN's first female interim leader”。"
+          "12月24日 14:19 UTC，Al Jazeera报道：“‘Ebola hard to contain due to DRC fighting’, says Africa CDC”。",
+          "12月23日 13:41 UTC，DW Top Stories报道：“DR Congo: Fighting threatens efforts to contain Ebola”。"
         ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
         "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_ca17377847f726615dba",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
-          "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-          "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+          "article_id": "art_b4c0fa38832136a3d87f",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+          "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+          "summary": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-24T00:40:39+00:00",
-          "fetched_at": "2026-12-24T10:20:23.260349+00:00",
+          "published_at": "2026-12-24T14:19:26+00:00",
+          "fetched_at": "2026-12-24T17:44:28.631471+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_f2c85a1b579bd9bc3a01",
-          "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-top-1022-rdf",
-          "title": "Catherine Pollard sworn in as UN's first female interim leader",
-          "summary": "The temporary appointment came after the world's most powerful nations failed to agree on a UN chief ⁠despite months ⁠of diplomatic negotiations.",
+          "article_id": "art_606e6516d134b17e16d2",
+          "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-top-1022-rdf",
+          "title": "DR Congo: Fighting threatens efforts to contain Ebola",
+          "summary": "As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-24T00:11:00+00:00",
-          "fetched_at": "2026-12-24T10:20:22.893723+00:00",
+          "published_at": "2026-12-23T13:41:00+00:00",
+          "fetched_at": "2026-12-24T17:44:28.225829+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -556,56 +717,52 @@
       ]
     },
     {
-      "event_id": "evt_1535260ad878abb7a97f",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "event_id": "evt_48a922bed7a6ec84c165",
+      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
       "category": "军事安全",
-      "score": 63.6,
+      "score": 64.0,
       "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 10.0,
-        "credibility": 9.7,
+        "coverage": 11.0,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.4,
+        "credibility": 9.5,
         "impact": 13.0,
-        "velocity": 4.9
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-23T06:11:14+00:00",
-      "last_updated": "2026-12-23T15:26:37+00:00",
-      "source_count": 2,
-      "article_count": 3,
+      "first_seen": "2026-12-24T11:30:18+00:00",
+      "last_updated": "2026-12-24T14:40:34+00:00",
+      "source_count": 1,
+      "article_count": 2,
       "sources": [
-        "BBC World",
         "NPR World"
       ],
       "regions": [
-        "Europe",
         "North America"
       ],
       "keywords": [
-        "trump",
-        "eisenkot",
-        "iran",
-        "action",
-        "meeting",
-        "immediate",
-        "military",
-        "israeli"
+        "russia",
+        "ceasefire",
+        "ukraine",
+        "christmas",
+        "holiday",
+        "temporary",
+        "each",
+        "other"
       ],
       "analysis": {
-        "what_happened": "据BBC World、NPR World等来源的3篇报道，当前关注的军事安全事件为“No immediate plan for further military action in Iran, says Trump after Eisenkot meeting”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据NPR World等来源的2篇报道，当前关注的军事安全事件为“Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "No",
-          "Iran",
-          "Trump",
-          "Eisenkot",
-          "And",
-          "Israel"
+          "Russia",
+          "Ukraine",
+          "Christmas",
+          "Holiday",
+          "And"
         ],
         "latest_progress": [
-          "12月23日 15:26 UTC，BBC World报道：“No immediate plan for further military action in Iran, says Trump after Eisenkot meeting”。",
-          "12月23日 12:14 UTC，NPR World报道：“Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel”。",
-          "12月23日 06:11 UTC，NPR World报道：“Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran”。"
+          "12月24日 14:40 UTC，NPR World报道：“Russia and Ukraine accuse each other of violating Christmas ceasefire”。",
+          "12月24日 11:30 UTC，NPR World报道：“Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -618,45 +775,30 @@
       },
       "articles": [
         {
-          "article_id": "art_9815e146eaf7aca280a5",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_campaign=rss&at_medium=RSS",
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-23T15:26:37+00:00",
-          "fetched_at": "2026-12-24T10:20:22.692391+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "article_id": "art_42d48f6a23d947366672",
-          "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-          "canonical_url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-          "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-          "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+          "article_id": "art_319263160f178b3ed1ff",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "canonical_url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
           "source": "NPR World",
           "source_type": "rss",
-          "published_at": "2026-12-23T12:14:37+00:00",
-          "fetched_at": "2026-12-24T10:20:23.055672+00:00",
+          "published_at": "2026-12-24T14:40:34+00:00",
+          "fetched_at": "2026-12-24T17:44:28.413633+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
           "image_url": null
         },
         {
-          "article_id": "art_eb2301312137b16fae68",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-          "canonical_url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-          "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+          "article_id": "art_c236d288fe96209ae5f7",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+          "canonical_url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+          "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+          "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
           "source": "NPR World",
           "source_type": "rss",
-          "published_at": "2026-12-23T06:11:14+00:00",
-          "fetched_at": "2026-12-24T10:20:23.055935+00:00",
+          "published_at": "2026-12-24T11:30:18+00:00",
+          "fetched_at": "2026-12-24T17:44:28.413804+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -665,126 +807,21 @@
       ]
     },
     {
-      "event_id": "evt_46602b13da37a51ee133",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "category": "社会突发",
-      "score": 61.8,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 13.7,
-        "credibility": 9.8,
-        "impact": 11.7,
-        "velocity": 3.0
-      },
-      "first_seen": "2026-12-23T07:57:00+00:00",
-      "last_updated": "2026-12-23T22:56:45+00:00",
-      "source_count": 2,
-      "article_count": 3,
-      "sources": [
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "eastwood",
-        "clint",
-        "hollywood",
-        "star",
-        "director",
-        "actor",
-        "politics",
-        "dies"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的3篇报道，当前关注的社会突发事件为“Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
-        "participants": [
-          "Clint Eastwood Hollywood",
-          "Clint Eastwood",
-          "Hollywood"
-        ],
-        "latest_progress": [
-          "12月23日 22:56 UTC，BBC World报道：“The complicated politics of Clint Eastwood”。",
-          "12月23日 16:02 UTC，BBC World报道：“Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96”。",
-          "12月23日 07:57 UTC，DW Top Stories报道：“Clint Eastwood, Hollywood star and director, dies at 96”。"
-        ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
-        "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_7d148fb1f3c13d717e7b",
-          "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_campaign=rss&at_medium=RSS",
-          "title": "The complicated politics of Clint Eastwood",
-          "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-23T22:56:45+00:00",
-          "fetched_at": "2026-12-24T10:20:22.693055+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fca6/live/5386cc90-ff6c-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "article_id": "art_e98ad2e2f6dbcef5031d",
-          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_campaign=rss&at_medium=RSS",
-          "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-          "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-23T16:02:19+00:00",
-          "fetched_at": "2026-12-24T10:20:22.691923+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "article_id": "art_32f55da77724490190d6",
-          "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-top-1022-rdf",
-          "title": "Clint Eastwood, Hollywood star and director, dies at 96",
-          "summary": "Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-23T07:57:00+00:00",
-          "fetched_at": "2026-12-24T10:20:22.894914+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_31296b51062c43cd26ed",
-      "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
+      "event_id": "evt_862a35f8a5db168e511c",
+      "title": "Two Indian crew missing after tankers struck off Oman coast",
       "category": "军事安全",
-      "score": 61.3,
+      "score": 61.6,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.3,
+        "recency": 20.5,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-24T08:25:13+00:00",
-      "last_updated": "2026-12-24T08:25:13+00:00",
+      "first_seen": "2026-12-24T16:04:11+00:00",
+      "last_updated": "2026-12-24T16:04:11+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
@@ -794,25 +831,24 @@
         "Middle East"
       ],
       "keywords": [
-        "fp-7",
-        "missile",
-        "ukraine",
-        "first",
-        "locally",
-        "produced",
-        "ballistic",
-        "president"
+        "tankers",
+        "struck",
+        "two",
+        "indian",
+        "crew",
+        "missing",
+        "off",
+        "oman"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“What’s an FP-7, Ukraine’s first locally produced ballistic missile?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Two Indian crew missing after tankers struck off Oman coast”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "What",
-          "FP",
-          "Ukraine"
+          "Two Indian",
+          "Oman"
         ],
         "latest_progress": [
-          "12月24日 08:25 UTC，Al Jazeera报道：“What’s an FP-7, Ukraine’s first locally produced ballistic missile?”。"
+          "12月24日 16:04 UTC，Al Jazeera报道：“Two Indian crew missing after tankers struck off Oman coast”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -825,15 +861,15 @@
       },
       "articles": [
         {
-          "article_id": "art_c64fd006e2dfe9fcd29d",
-          "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-          "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
-          "summary": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
+          "article_id": "art_2ce6dbca6427be481c3c",
+          "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+          "title": "Two Indian crew missing after tankers struck off Oman coast",
+          "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-24T08:25:13+00:00",
-          "fetched_at": "2026-12-24T10:20:23.258548+00:00",
+          "published_at": "2026-12-24T16:04:11+00:00",
+          "fetched_at": "2026-12-24T17:44:28.630567+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -842,181 +878,74 @@
       ]
     },
     {
-      "event_id": "evt_573cacf9286162befdf4",
-      "title": "Death toll from Nepal flood disaster rises to 4,568",
-      "category": "社会突发",
-      "score": 60.5,
+      "event_id": "evt_b89e8496a826df5db1cf",
+      "title": "Why talk of US military action against Cuba is growing",
+      "category": "军事安全",
+      "score": 61.4,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.8,
+        "recency": 20.4,
         "credibility": 10.0,
-        "impact": 11.7,
+        "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-24T08:57:40+00:00",
-      "last_updated": "2026-12-24T08:57:40+00:00",
+      "first_seen": "2026-12-24T15:55:15+00:00",
+      "last_updated": "2026-12-24T15:55:15+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "death",
-        "toll",
-        "nepal",
-        "flood",
-        "disaster",
-        "rises",
-        "least",
-        "people"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的社会突发事件为“Death toll from Nepal flood disaster rises to 4,568”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
-        "participants": [
-          "Death",
-          "Nepal"
-        ],
-        "latest_progress": [
-          "12月24日 08:57 UTC，Al Jazeera报道：“Death toll from Nepal flood disaster rises to 4,568”。"
-        ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
-        "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_a8c1e2225eec19776e12",
-          "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
-          "title": "Death toll from Nepal flood disaster rises to 4,568",
-          "summary": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-24T08:57:40+00:00",
-          "fetched_at": "2026-12-24T10:20:23.258336+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_27a5c374478c309bb019",
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "category": "国际政治",
-      "score": 60.3,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 13.7,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 2.1
-      },
-      "first_seen": "2026-12-23T01:18:57+00:00",
-      "last_updated": "2026-12-23T23:00:48+00:00",
-      "source_count": 2,
-      "article_count": 3,
-      "sources": [
-        "BBC World",
-        "DW Top Stories"
+        "BBC World"
       ],
       "regions": [
         "Europe"
       ],
       "keywords": [
-        "return",
-        "sheikh",
-        "hasina",
-        "bangladesh",
-        "india-bangladesh",
-        "promised",
-        "hasina's",
-        "tensions"
+        "military",
+        "action",
+        "against",
+        "cuba",
+        "talk",
+        "growing",
+        "bbc's",
+        "ione"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的3篇报道，当前关注的国际政治事件为“India-Bangladesh tensions simmer as Hasina signals bid to return”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据BBC World等来源的1篇报道，当前关注的军事安全事件为“Why talk of US military action against Cuba is growing”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Why Sheikh Hasina",
-          "Bangladesh India",
-          "Bangladesh",
-          "Sheikh Hasina",
-          "India",
-          "Hasina"
+          "Why",
+          "US",
+          "Cuba"
         ],
         "latest_progress": [
-          "12月23日 23:00 UTC，BBC World报道：“Why Sheikh Hasina's vow to return is dividing Bangladesh”。",
-          "12月23日 08:25 UTC，DW Top Stories报道：“India-Bangladesh ties turn icy as ​Sheikh Hasina plans return”。",
-          "12月23日 01:18 UTC，BBC World报道：“India-Bangladesh tensions simmer as Hasina signals bid to return”。"
+          "12月24日 15:55 UTC，BBC World报道：“Why talk of US military action against Cuba is growing”。"
         ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
         "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_82653620e79ae66a02e7",
-          "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_campaign=rss&at_medium=RSS",
-          "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-          "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+          "article_id": "art_4e39fc4a1cfeb3ca04d3",
+          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_campaign=rss&at_medium=RSS",
+          "title": "Why talk of US military action against Cuba is growing",
+          "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-23T23:00:48+00:00",
-          "fetched_at": "2026-12-24T10:20:22.693328+00:00",
+          "published_at": "2026-12-24T15:55:15+00:00",
+          "fetched_at": "2026-12-24T17:44:27.551591+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg"
-        },
-        {
-          "article_id": "art_5e6069af8d0815b9328c",
-          "url": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-top-1022-rdf",
-          "title": "India-Bangladesh ties turn icy as ​Sheikh Hasina plans return",
-          "summary": "Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-23T08:25:00+00:00",
-          "fetched_at": "2026-12-24T10:20:22.894820+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_e3ab1f82a7c30b3722ad",
-          "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_campaign=rss&at_medium=RSS",
-          "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-          "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-23T01:18:57+00:00",
-          "fetched_at": "2026-12-24T10:20:22.692644+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a51/live/dfe32f30-ff3a-11f1-83aa-1be806eb3ef7.jpg"
         }
       ]
     }
