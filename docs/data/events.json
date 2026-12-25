@@ -1,23 +1,28 @@
 {
-  "generated_at": "2026-12-24T22:53:13.234030+00:00",
+  "generated_at": "2026-12-25T03:07:08.117827+00:00",
   "event_count": 10,
   "run": {
-    "status": "success",
-    "articles_fetched": 181,
-    "articles_unique": 176,
-    "errors": []
+    "status": "partial",
+    "articles_fetched": 131,
+    "articles_unique": 131,
+    "errors": [
+      {
+        "source": "GDELT: (conflict OR election OR economy OR technolog",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
+      }
+    ]
   },
   "events": [
     {
       "event_id": "evt_9b190be14a644aef7910",
       "title": "US and China agree to extend trade truce by six months",
       "category": "经济金融",
-      "score": 80.2,
+      "score": 77.5,
       "score_breakdown": {
         "coverage": 16.1,
         "source_diversity": 14.4,
         "region_diversity": 7.5,
-        "recency": 16.5,
+        "recency": 13.8,
         "credibility": 9.1,
         "impact": 11.7,
         "velocity": 4.8
@@ -79,7 +84,7 @@
           "source": "newstribune.com",
           "source_type": "gdelt",
           "published_at": "2026-12-24T16:00:00+00:00",
-          "fetched_at": "2026-12-24T22:53:11.463340+00:00",
+          "fetched_at": "2026-12-25T03:07:05.754353+00:00",
           "language": "English",
           "region": "United States",
           "source_weight": 0.75,
@@ -94,7 +99,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-24T14:25:11+00:00",
-          "fetched_at": "2026-12-24T22:53:11.595433+00:00",
+          "fetched_at": "2026-12-25T03:07:05.915856+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -109,7 +114,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-24T06:33:05+00:00",
-          "fetched_at": "2026-12-24T22:53:11.796239+00:00",
+          "fetched_at": "2026-12-25T03:07:06.537676+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -124,7 +129,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-24T03:37:00+00:00",
-          "fetched_at": "2026-12-24T22:53:11.673851+00:00",
+          "fetched_at": "2026-12-25T03:07:06.455397+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -133,15 +138,264 @@
       ]
     },
     {
-      "event_id": "evt_48a922bed7a6ec84c165",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "category": "军事安全",
-      "score": 73.8,
+      "event_id": "evt_904dc4a38bf3bcfd08a5",
+      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+      "category": "社会突发",
+      "score": 77.3,
+      "score_breakdown": {
+        "coverage": 17.9,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 20.4,
+        "credibility": 10.0,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-24T14:22:48+00:00",
+      "last_updated": "2026-12-25T01:21:15+00:00",
+      "source_count": 2,
+      "article_count": 5,
+      "sources": [
+        "Al Jazeera",
+        "BBC World"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "christmas",
+        "eve",
+        "mark",
+        "shares",
+        "jazeera",
+        "hometown",
+        "bethlehem",
+        "palestinians"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World等来源的5篇报道，当前关注的社会突发事件为“Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "participants": [
+          "Christmas Eve",
+          "US",
+          "Gaza",
+          "Christians",
+          "Christmas",
+          "Jerusalem Daily",
+          "Palestinians",
+          "Christmas Eve Al Jazeera"
+        ],
+        "latest_progress": [
+          "12月25日 01:21 UTC，BBC World报道：“Christmas Eve storm bring flight chaos and flood warnings to US”。",
+          "12月25日 01:19 UTC，Al Jazeera报道：“Gaza’s Christians mark fourth Christmas amid genocide”。",
+          "12月24日 20:30 UTC，Al Jazeera报道：“Jerusalem Daily: Palestinians mark a muted Christmas Eve”。"
+        ],
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "watch_indicators": [
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_6416f47f82814b0f16d9",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_campaign=rss&at_medium=RSS",
+          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+          "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-25T01:21:15+00:00",
+          "fetched_at": "2026-12-25T03:07:05.914590+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
+        },
+        {
+          "article_id": "art_7f1d60dd2d6a8a560f6f",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+          "title": "Gaza’s Christians mark fourth Christmas amid genocide",
+          "summary": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-25T01:19:07+00:00",
+          "fetched_at": "2026-12-25T03:07:06.728193+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_86a7d3e3f84789bbcdce",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+          "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+          "summary": "Palestinians mark a muted Christmas Eve under occupation.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-24T20:30:39+00:00",
+          "fetched_at": "2026-12-25T03:07:06.729553+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_ebbd4b2eac8a5f3cddf0",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+          "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+          "summary": "Al Jazeera’s Nida Ibrahim reflects on Christmas Eve in her hometown of Bethlehem, in the occupied West Bank.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-24T19:52:23+00:00",
+          "fetched_at": "2026-12-25T03:07:06.730017+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_3cdba187a91aba4d198d",
+          "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_campaign=rss&at_medium=RSS",
+          "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+          "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-24T14:22:48+00:00",
+          "fetched_at": "2026-12-25T03:07:05.915371+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_60838f5965c05502b04a",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "category": "科技AI",
+      "score": 70.6,
       "score_breakdown": {
         "coverage": 13.9,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 20.3,
+        "recency": 19.8,
+        "credibility": 10.0,
+        "impact": 9.8,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-24T18:51:14+00:00",
+      "last_updated": "2026-12-25T00:36:09+00:00",
+      "source_count": 2,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC World"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "international",
+        "space",
+        "station",
+        "astronauts",
+        "christmas",
+        "spacewalk",
+        "cooling",
+        "pump"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World等来源的3篇报道，当前关注的科技AI事件为“Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
+        "participants": [
+          "Christmas",
+          "International Space Station Christmas",
+          "Eve",
+          "International Space Station Astronauts",
+          "International Space Station"
+        ],
+        "latest_progress": [
+          "12月25日 00:36 UTC，Al Jazeera报道：“A Christmas message from the International Space Station”。",
+          "12月24日 20:54 UTC，BBC World报道：“Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station”。",
+          "12月24日 18:51 UTC，Al Jazeera报道：“Astronauts spacewalk to fix International Space Station cooling equipment”。"
+        ],
+        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
+        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
+        "watch_indicators": [
+          "产品与模型实际能力",
+          "监管与出口限制",
+          "企业资本开支和商业化数据"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_dc3de6a2150828d9d076",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
+          "title": "A Christmas message from the International Space Station",
+          "summary": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-25T00:36:09+00:00",
+          "fetched_at": "2026-12-25T03:07:06.728494+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_2c03e0d5b744e52f4afc",
+          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_campaign=rss&at_medium=RSS",
+          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+          "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-24T20:54:43+00:00",
+          "fetched_at": "2026-12-25T03:07:05.915126+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "article_id": "art_45a5a915f2ab514d4fc1",
+          "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+          "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+          "summary": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-24T18:51:14+00:00",
+          "fetched_at": "2026-12-25T03:07:06.730651+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_48a922bed7a6ec84c165",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "category": "军事安全",
+      "score": 70.5,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 17.0,
         "credibility": 9.7,
         "impact": 13.0,
         "velocity": 4.8
@@ -204,7 +458,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-24T20:56:02+00:00",
-          "fetched_at": "2026-12-24T22:53:11.594438+00:00",
+          "fetched_at": "2026-12-25T03:07:05.914451+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -219,7 +473,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-24T14:40:34+00:00",
-          "fetched_at": "2026-12-24T22:53:11.795701+00:00",
+          "fetched_at": "2026-12-25T03:07:06.536959+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -234,117 +488,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-24T11:30:18+00:00",
-          "fetched_at": "2026-12-24T22:53:11.795796+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_8b086c86cf32e115f673",
-      "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
-      "category": "军事安全",
-      "score": 73.0,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 19.9,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 4.2
-      },
-      "first_seen": "2026-12-24T09:46:00+00:00",
-      "last_updated": "2026-12-24T20:30:39+00:00",
-      "source_count": 2,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "NPR World"
-      ],
-      "regions": [
-        "Middle East",
-        "North America"
-      ],
-      "keywords": [
-        "christmas",
-        "peace",
-        "eve",
-        "nobel",
-        "prize",
-        "laureate",
-        "under",
-        "jerusalem"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、NPR World等来源的3篇报道，当前关注的军事安全事件为“Jerusalem Cardinal delivers peace message on Christmas Eve”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Jerusalem Daily",
-          "Palestinians",
-          "Christmas Eve Jerusalem Cardinal",
-          "Christmas Eve Nobel Peace",
-          "Prize",
-          "Christmas",
-          "Ukraine"
-        ],
-        "latest_progress": [
-          "12月24日 20:30 UTC，Al Jazeera报道：“Jerusalem Daily: Palestinians mark a muted Christmas Eve”。",
-          "12月24日 15:55 UTC，Al Jazeera报道：“Jerusalem Cardinal delivers peace message on Christmas Eve”。",
-          "12月24日 09:46 UTC，NPR World报道：“Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_86a7d3e3f84789bbcdce",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-          "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-          "summary": "Palestinians mark a muted Christmas Eve under occupation.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-24T20:30:39+00:00",
-          "fetched_at": "2026-12-24T22:53:11.939385+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_6a3d47717bc9b88c7631",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
-          "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
-          "summary": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-24T15:55:10+00:00",
-          "fetched_at": "2026-12-24T22:53:11.940834+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_9f7ef30e4be2c78ce53a",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
-          "canonical_url": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
-          "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
-          "summary": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-24T09:46:00+00:00",
-          "fetched_at": "2026-12-24T22:53:11.796148+00:00",
+          "fetched_at": "2026-12-25T03:07:06.537084+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -356,12 +500,12 @@
       "event_id": "evt_f3c83c8f142e9a191949",
       "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
       "category": "社会突发",
-      "score": 72.2,
+      "score": 69.6,
       "score_breakdown": {
         "coverage": 13.9,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 16.2,
+        "recency": 13.6,
         "credibility": 9.7,
         "impact": 11.7,
         "velocity": 5.0
@@ -421,7 +565,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-24T15:31:12+00:00",
-          "fetched_at": "2026-12-24T22:53:11.594640+00:00",
+          "fetched_at": "2026-12-25T03:07:05.914742+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -436,7 +580,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-24T12:52:00+00:00",
-          "fetched_at": "2026-12-24T22:53:11.673437+00:00",
+          "fetched_at": "2026-12-25T03:07:06.454810+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -451,7 +595,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-24T11:13:06+00:00",
-          "fetched_at": "2026-12-24T22:53:11.795884+00:00",
+          "fetched_at": "2026-12-25T03:07:06.537201+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -460,26 +604,25 @@
       ]
     },
     {
-      "event_id": "evt_f10987cab23de04e6c87",
-      "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-      "category": "科技AI",
-      "score": 71.5,
+      "event_id": "evt_a8e89b7d840911f822d0",
+      "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+      "category": "国际政治",
+      "score": 69.4,
       "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
+        "coverage": 11.0,
+        "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 17.2,
+        "recency": 20.4,
         "credibility": 9.8,
-        "impact": 9.8,
+        "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-24T15:06:00+00:00",
-      "last_updated": "2026-12-24T17:00:29+00:00",
-      "source_count": 3,
-      "article_count": 3,
+      "first_seen": "2026-12-25T00:37:00+00:00",
+      "last_updated": "2026-12-25T01:15:21+00:00",
+      "source_count": 2,
+      "article_count": 2,
       "sources": [
         "Al Jazeera",
-        "BBC World",
         "DW Top Stories"
       ],
       "regions": [
@@ -487,80 +630,62 @@
         "Middle East"
       ],
       "keywords": [
-        "meta",
-        "glasses",
-        "smart",
-        "court",
-        "privacy",
-        "appeal",
-        "netherlands",
-        "dutch"
+        "airport",
+        "libya",
+        "reopens",
+        "tripoli",
+        "closure",
+        "conflict",
+        "terminal",
+        "year"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的科技AI事件为“Dutch court orders Meta to halt sales of smart glasses over privacy fears”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Libya reopens Tripoli International Airport after 12 years of closure”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Dutch",
-          "Meta",
-          "Sale",
-          "Netherlands Meta",
-          "Netherlands"
+          "Libya",
+          "Tripoli International Airport",
+          "Tripoli"
         ],
         "latest_progress": [
-          "12月24日 17:00 UTC，Al Jazeera报道：“Dutch court orders Meta to halt sales of smart glasses over privacy fears”。",
-          "12月24日 16:40 UTC，BBC World报道：“Sale of Meta smart glasses banned in Netherlands”。",
-          "12月24日 15:06 UTC，DW Top Stories报道：“Meta ordered to stop selling smart glasses in the Netherlands”。"
+          "12月25日 01:15 UTC，Al Jazeera报道：“Libya reopens Tripoli International Airport after 12 years of closure”。",
+          "12月25日 00:37 UTC，DW Top Stories报道：“Libya reopens Tripoli airport after 12-year closure due to conflict”。"
         ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_ae2dbebc89d8574a0bcb",
-          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
-          "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-          "summary": "Meta says it will appeal after court finds smart glasses enable covert filming.",
+          "article_id": "art_692da6f34c29273de170",
+          "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+          "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+          "summary": "Prime Minister Dbeibah says Terminal 1 is ready for passengers, with construction to begin on a second terminal.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-24T17:00:29+00:00",
-          "fetched_at": "2026-12-24T22:53:11.940430+00:00",
+          "published_at": "2026-12-25T01:15:21+00:00",
+          "fetched_at": "2026-12-25T03:07:06.728346+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_eb0a32e88c9afcd7aa0a",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_campaign=rss&at_medium=RSS",
-          "title": "Sale of Meta smart glasses banned in Netherlands",
-          "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-24T16:40:54+00:00",
-          "fetched_at": "2026-12-24T22:53:11.595011+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "article_id": "art_287c24fc9a9ec58430dd",
-          "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-top-1022-rdf",
-          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-          "summary": "A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to violate people's privacy. The US tech giant says it will appeal.",
+          "article_id": "art_5d28b3ebb8089f6a47dd",
+          "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-top-1022-rdf",
+          "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+          "summary": "The airport, once Libya's main aviation hub, had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of longtime ruler Muammar Gaddafi.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-24T15:06:00+00:00",
-          "fetched_at": "2026-12-24T22:53:11.673220+00:00",
+          "published_at": "2026-12-25T00:37:00+00:00",
+          "fetched_at": "2026-12-25T03:07:06.454061+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -569,226 +694,15 @@
       ]
     },
     {
-      "event_id": "evt_385885b341e0a6cb7e69",
-      "title": "中国贸促会新闻发言人就美国国会审议通过 《 2026年出口管制现代化法案 》 发表谈话 _ 广州日报大洋网",
-      "category": "产业供应链",
-      "score": 69.4,
-      "score_breakdown": {
-        "coverage": 16.1,
-        "source_diversity": 10.8,
-        "region_diversity": 2.5,
-        "recency": 17.0,
-        "credibility": 7.5,
-        "impact": 10.4,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-24T16:00:00+00:00",
-      "last_updated": "2026-12-24T16:45:00+00:00",
-      "source_count": 3,
-      "article_count": 4,
-      "sources": [
-        "news.china.com.cn",
-        "news.dayoo.com",
-        "news.southcn.com"
-      ],
-      "regions": [
-        "China"
-      ],
-      "keywords": [
-        "中国",
-        "深圳",
-        "奇迹",
-        "迹之",
-        "之城",
-        "读懂",
-        "懂奋",
-        "奋进"
-      ],
-      "analysis": {
-        "what_happened": "据news.china.com.cn、news.dayoo.com、news.southcn.com等来源的4篇报道，当前关注的产业供应链事件为“中国贸促会新闻发言人就美国国会审议通过 《 2026年出口管制现代化法案 》 发表谈话 _ 广州日报大洋网”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "生产、物流或贸易规则变化可能造成跨行业交付与成本冲击。",
-        "participants": [
-          "news.china.com.cn",
-          "news.dayoo.com",
-          "news.southcn.com"
-        ],
-        "latest_progress": [
-          "12月24日 16:45 UTC，news.china.com.cn报道：“看中国丨深圳 ： 在 奇迹之城 读懂奋进中国 _ 中国网”。",
-          "12月24日 16:45 UTC，news.southcn.com报道：“深圳 ： 在 奇迹之城 读懂奋进中国 _ 南方网”。",
-          "12月24日 16:00 UTC，news.dayoo.com报道：“看中国丨深圳 ： 在 奇迹之城 读懂奋进中国 _ 广州日报大洋网”。"
-        ],
-        "china_impact": "关注出口订单、关键零部件供给、航运成本及产业链迁移。",
-        "market_impact": "制造、航运、港口和受影响行业公司的盈利预期可能变化。",
-        "watch_indicators": [
-          "港口和工厂运行率",
-          "交货周期与运价",
-          "企业订单及库存"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_71cff54ac95dea9e875a",
-          "url": "http://news.china.com.cn/2026-12/24/content_118827145.shtml",
-          "canonical_url": "https://news.china.com.cn/2026-12/24/content_118827145.shtml",
-          "title": "看中国丨深圳 ： 在 奇迹之城 读懂奋进中国 _ 中国网",
-          "summary": "",
-          "source": "news.china.com.cn",
-          "source_type": "gdelt",
-          "published_at": "2026-12-24T16:45:00+00:00",
-          "fetched_at": "2026-12-24T22:53:02.792267+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_6ef76e70570d304541c1",
-          "url": "https://news.southcn.com/node_52c906c8ec/9935bdc3c1.shtml",
-          "canonical_url": "https://news.southcn.com/node_52c906c8ec/9935bdc3c1.shtml",
-          "title": "深圳 ： 在 奇迹之城 读懂奋进中国 _ 南方网",
-          "summary": "",
-          "source": "news.southcn.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-24T16:45:00+00:00",
-          "fetched_at": "2026-12-24T22:53:02.792313+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_d507aa0c0795b4c0c59e",
-          "url": "https://news.dayoo.com/china/202612/24/139997_55036865.htm",
-          "canonical_url": "https://news.dayoo.com/china/202612/24/139997_55036865.htm",
-          "title": "看中国丨深圳 ： 在 奇迹之城 读懂奋进中国 _ 广州日报大洋网",
-          "summary": "",
-          "source": "news.dayoo.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-24T16:00:00+00:00",
-          "fetched_at": "2026-12-24T22:53:02.792406+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_927104ecf8b10c1da865",
-          "url": "https://news.dayoo.com/china/202612/24/139997_55036893.htm",
-          "canonical_url": "https://news.dayoo.com/china/202612/24/139997_55036893.htm",
-          "title": "中国贸促会新闻发言人就美国国会审议通过 《 2026年出口管制现代化法案 》 发表谈话 _ 广州日报大洋网",
-          "summary": "",
-          "source": "news.dayoo.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-24T16:00:00+00:00",
-          "fetched_at": "2026-12-24T22:53:11.461601+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_60838f5965c05502b04a",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "category": "科技AI",
-      "score": 68.2,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 20.3,
-        "credibility": 10.0,
-        "impact": 9.8,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-24T18:51:14+00:00",
-      "last_updated": "2026-12-24T20:54:43+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "BBC World"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "astronauts",
-        "spacewalk",
-        "international",
-        "space",
-        "station",
-        "cooling",
-        "pump",
-        "one"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的科技AI事件为“Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
-        "participants": [
-          "Christmas Eve",
-          "International Space Station Astronauts",
-          "International Space Station"
-        ],
-        "latest_progress": [
-          "12月24日 20:54 UTC，BBC World报道：“Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station”。",
-          "12月24日 18:51 UTC，Al Jazeera报道：“Astronauts spacewalk to fix International Space Station cooling equipment”。"
-        ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
-        "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_2c03e0d5b744e52f4afc",
-          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_campaign=rss&at_medium=RSS",
-          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-          "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-24T20:54:43+00:00",
-          "fetched_at": "2026-12-24T22:53:11.594925+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "article_id": "art_45a5a915f2ab514d4fc1",
-          "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
-          "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
-          "summary": "US, Canadian astronauts are on the first in series of spacewalks to replace a faulty pump on one of two cooling systems.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-24T18:51:14+00:00",
-          "fetched_at": "2026-12-24T22:53:11.939915+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
       "event_id": "evt_4db0ce127fe343f6de66",
       "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "category": "军事安全",
-      "score": 67.1,
+      "score": 64.1,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 2.5,
-        "recency": 18.7,
+        "recency": 15.7,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
@@ -847,7 +761,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-24T18:59:00+00:00",
-          "fetched_at": "2026-12-24T22:53:11.673039+00:00",
+          "fetched_at": "2026-12-25T03:07:06.454292+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -862,7 +776,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-24T17:14:35+00:00",
-          "fetched_at": "2026-12-24T22:53:11.594318+00:00",
+          "fetched_at": "2026-12-25T03:07:05.914290+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -871,23 +785,23 @@
       ]
     },
     {
-      "event_id": "evt_ebb03c870ca953db85fd",
-      "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-      "category": "社会突发",
-      "score": 62.9,
+      "event_id": "evt_0c012dec3c775e263c73",
+      "title": "Can Libya overcome its divisions and build a unified army?",
+      "category": "军事安全",
+      "score": 62.5,
       "score_breakdown": {
-        "coverage": 11.0,
+        "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 19.1,
+        "recency": 21.4,
         "credibility": 10.0,
-        "impact": 11.7,
+        "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-24T15:00:34+00:00",
-      "last_updated": "2026-12-24T19:28:18+00:00",
+      "first_seen": "2026-12-25T02:30:16+00:00",
+      "last_updated": "2026-12-25T02:30:16+00:00",
       "source_count": 1,
-      "article_count": 2,
+      "article_count": 1,
       "sources": [
         "Al Jazeera"
       ],
@@ -895,61 +809,44 @@
         "Middle East"
       ],
       "keywords": [
-        "three",
-        "killed",
-        "injured",
-        "seven",
-        "explosion",
-        "damascus",
-        "security",
-        "taxi"
+        "can",
+        "libya",
+        "overcome",
+        "divisions",
+        "build",
+        "unified",
+        "army",
+        "saddam"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的社会突发事件为“Three killed, seven injured in car explosion in Syria’s Damascus”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Can Libya overcome its divisions and build a unified army?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Damascus",
-          "Syria"
+          "Can Libya"
         ],
         "latest_progress": [
-          "12月24日 19:28 UTC，Al Jazeera报道：“Three killed, several injured in Damascus taxi explosion”。",
-          "12月24日 15:00 UTC，Al Jazeera报道：“Three killed, seven injured in car explosion in Syria’s Damascus”。"
+          "12月25日 02:30 UTC，Al Jazeera报道：“Can Libya overcome its divisions and build a unified army?”。"
         ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
         "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_308e7476652dae99c1b2",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
-          "title": "Three killed, several injured in Damascus taxi explosion",
-          "summary": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.",
+          "article_id": "art_113993b6bbcabea4af7c",
+          "url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+          "title": "Can Libya overcome its divisions and build a unified army?",
+          "summary": "Saddam Haftar's appointment raises new questions about Washington's push to unite the country's rival forces.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-24T19:28:18+00:00",
-          "fetched_at": "2026-12-24T22:53:11.939742+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_33e0c0171d0bc6c9b847",
-          "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-          "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-          "summary": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-24T15:00:34+00:00",
-          "fetched_at": "2026-12-24T22:53:11.940916+00:00",
+          "published_at": "2026-12-25T02:30:16+00:00",
+          "fetched_at": "2026-12-25T03:07:06.728036+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -958,56 +855,48 @@
       ]
     },
     {
-      "event_id": "evt_18f6e4d4aaf784e6f434",
-      "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+      "event_id": "evt_ea810c16433bc78e31af",
+      "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
       "category": "社会突发",
       "score": 61.3,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 15.4,
-        "credibility": 9.8,
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.5,
+        "credibility": 10.0,
         "impact": 11.7,
-        "velocity": 1.2
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-23T13:41:00+00:00",
-      "last_updated": "2026-12-24T14:19:26+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-25T02:37:00+00:00",
+      "last_updated": "2026-12-25T02:37:00+00:00",
+      "source_count": 1,
+      "article_count": 1,
       "sources": [
-        "Al Jazeera",
-        "DW Top Stories"
+        "Al Jazeera"
       ],
       "regions": [
-        "Europe",
         "Middle East"
       ],
       "keywords": [
-        "fighting",
-        "contain",
-        "ebola",
-        "congo",
-        "hard",
-        "due",
-        "drc",
-        "africa"
+        "crowds",
+        "city",
+        "entrances",
+        "protest",
+        "home",
+        "block",
+        "threat",
+        "arab"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的社会突发事件为“‘Ebola hard to contain due to DRC fighting’, says Africa CDC”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的社会突发事件为“Crowds block city entrances amid threat of protest at Arab lawmaker’s home”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
         "participants": [
-          "Ebola",
-          "DRC",
-          "Africa",
-          "CDC",
-          "DR",
-          "Congo",
-          "Fighting"
+          "Crowds",
+          "Arab"
         ],
         "latest_progress": [
-          "12月24日 14:19 UTC，Al Jazeera报道：“‘Ebola hard to contain due to DRC fighting’, says Africa CDC”。",
-          "12月23日 13:41 UTC，DW Top Stories报道：“DR Congo: Fighting threatens efforts to contain Ebola”。"
+          "12月25日 02:37 UTC，Al Jazeera报道：“Crowds block city entrances amid threat of protest at Arab lawmaker’s home”。"
         ],
         "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
         "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
@@ -1020,33 +909,90 @@
       },
       "articles": [
         {
-          "article_id": "art_b4c0fa38832136a3d87f",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
-          "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-          "summary": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
+          "article_id": "art_943fd4f157e68e1563d7",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+          "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+          "summary": "Crowds blocked entrances to the Israeli city of Taybeh after a protest was allegedly planned outside Ahmad Tibi's home.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-24T14:19:26+00:00",
-          "fetched_at": "2026-12-24T22:53:11.941247+00:00",
+          "published_at": "2026-12-25T02:37:00+00:00",
+          "fetched_at": "2026-12-25T03:07:06.727677+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
-        },
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a212891abd11b1789043",
+      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "category": "军事安全",
+      "score": 60.4,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.3,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-25T00:00:00+00:00",
+      "last_updated": "2026-12-25T00:00:00+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "iran",
+        "tankers",
+        "mines",
+        "hormuz",
+        "war",
+        "lying",
+        "about",
+        "hitting"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Iran",
+          "US",
+          "Hormuz"
+        ],
+        "latest_progress": [
+          "12月25日 00:00 UTC，Al Jazeera报道：“Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
         {
-          "article_id": "art_606e6516d134b17e16d2",
-          "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-top-1022-rdf",
-          "title": "DR Congo: Fighting threatens efforts to contain Ebola",
-          "summary": "As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.",
-          "source": "DW Top Stories",
+          "article_id": "art_ace84d5d54fea83d7375",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+          "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+          "summary": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-23T13:41:00+00:00",
-          "fetched_at": "2026-12-24T22:53:11.674400+00:00",
+          "published_at": "2026-12-25T00:00:00+00:00",
+          "fetched_at": "2026-12-25T03:07:06.728807+00:00",
           "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
         }
       ]
