@@ -1,28 +1,264 @@
 {
-  "generated_at": "2026-12-26T20:54:28.639814+00:00",
+  "generated_at": "2026-12-27T00:47:28.402724+00:00",
   "event_count": 10,
   "run": {
     "status": "partial",
-    "articles_fetched": 136,
-    "articles_unique": 136,
+    "articles_fetched": 87,
+    "articles_unique": 87,
     "errors": [
       {
         "source": "GDELT: (conflict OR election OR economy OR technolog",
         "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
+      },
+      {
+        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
       }
     ]
   },
   "events": [
     {
+      "event_id": "evt_deb5e3900004300e43ac",
+      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+      "category": "军事安全",
+      "score": 77.5,
+      "score_breakdown": {
+        "coverage": 16.1,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 21.3,
+        "credibility": 9.9,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-26T15:45:00+00:00",
+      "last_updated": "2026-12-27T00:00:00+00:00",
+      "source_count": 2,
+      "article_count": 4,
+      "sources": [
+        "Al Jazeera",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "iraq",
+        "hezbollah",
+        "embassy",
+        "alert",
+        "kataib",
+        "threatens",
+        "high",
+        "response"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的4篇报道，当前关注的军事安全事件为“Iran war live: Israel claims killing Hezbollah official; Iraq on high alert”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Iran",
+          "Israel",
+          "Hezbollah",
+          "Iraq",
+          "Kataib Hezbollah",
+          "US",
+          "What"
+        ],
+        "latest_progress": [
+          "12月27日 00:00 UTC，Al Jazeera报道：“Iran war live: Israel claims killing Hezbollah official; Iraq on high alert”。",
+          "12月26日 23:53 UTC，Al Jazeera报道：“Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know”。",
+          "12月26日 20:22 UTC，Al Jazeera报道：“Iraq on high alert after Kataib Hezbollah threatens US embassy”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_ca909dad8445b52b1473",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+          "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+          "summary": "Israel's military claims killing Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-27T00:00:00+00:00",
+          "fetched_at": "2026-12-27T00:47:27.258364+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_f17f9f22bb87c1b45d51",
+          "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+          "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+          "summary": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-26T23:53:03+00:00",
+          "fetched_at": "2026-12-27T00:47:27.258501+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_c2ff918cfb4fddaefda7",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+          "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+          "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-26T20:22:46+00:00",
+          "fetched_at": "2026-12-27T00:47:27.259686+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_5c8c6976970f8936157e",
+          "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-top-1022-rdf",
+          "title": "Iraq vows 'iron fist' response as militia threatens US embassy",
+          "summary": "Iraq has vowed a tough response after Iran-backed Kataeb Hezbollah threatened the US embassy in Baghdad and the business interests of Prime Minister Ali al-Zaidi amid a government crackdown on the militia.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-26T15:45:00+00:00",
+          "fetched_at": "2026-12-27T00:47:26.903507+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_92c8653b538bbd9d0e12",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "category": "国际政治",
+      "score": 76.4,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 20.8,
+        "credibility": 9.8,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-26T15:42:01+00:00",
+      "last_updated": "2026-12-26T23:28:00+00:00",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "hezbollah",
+        "beirut",
+        "airport",
+        "roads",
+        "supporters",
+        "block",
+        "protests",
+        "travellers"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的国际政治事件为“Beirut suspends all flights as protests block roads again after Christmas pause”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Hezbollah",
+          "Beirut",
+          "Christmas"
+        ],
+        "latest_progress": [
+          "12月26日 23:28 UTC，DW Top Stories报道：“Hezbollah blocks roads to Beirut airport, flights canceled”。",
+          "12月26日 23:03 UTC，BBC World报道：“Beirut suspends all flights as protests block roads again after Christmas pause”。",
+          "12月26日 15:42 UTC，Al Jazeera报道：“Hezbollah supporters block Beirut airport road as protests resume”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_560392299a1120934c00",
+          "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-top-1022-rdf",
+          "title": "Hezbollah blocks roads to Beirut airport, flights canceled",
+          "summary": "The Iran-backed Shiite militant group has been holding demonstrations for weeks to reverse Lebanese government decisions banning its ​military activities.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-26T23:28:00+00:00",
+          "fetched_at": "2026-12-27T00:47:26.902653+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_0527081a02d36d9cfd6c",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_campaign=rss&at_medium=RSS",
+          "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+          "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-26T23:03:13+00:00",
+          "fetched_at": "2026-12-27T00:47:26.401074+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "article_id": "art_bc1cf05fe0fbaea18b05",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+          "title": "Hezbollah supporters block Beirut airport road as protests resume",
+          "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-26T15:42:01+00:00",
+          "fetched_at": "2026-12-27T00:47:27.260914+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
       "event_id": "evt_4c0bfe05a9ae52c57b8b",
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
       "category": "社会突发",
-      "score": 77.5,
+      "score": 74.3,
       "score_breakdown": {
         "coverage": 16.1,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 21.9,
+        "recency": 18.6,
         "credibility": 9.8,
         "impact": 11.7,
         "velocity": 2.3
@@ -85,7 +321,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-26T20:45:16+00:00",
-          "fetched_at": "2026-12-26T20:54:27.498105+00:00",
+          "fetched_at": "2026-12-27T00:47:26.401303+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -100,7 +336,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-26T19:00:00+00:00",
-          "fetched_at": "2026-12-26T20:54:27.527858+00:00",
+          "fetched_at": "2026-12-27T00:47:26.902899+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -115,7 +351,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-26T15:43:43+00:00",
-          "fetched_at": "2026-12-26T20:54:27.611156+00:00",
+          "fetched_at": "2026-12-27T00:47:27.260799+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -130,7 +366,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-25T18:50:00+00:00",
-          "fetched_at": "2026-12-26T20:54:27.529116+00:00",
+          "fetched_at": "2026-12-27T00:47:26.904617+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -139,15 +375,105 @@
       ]
     },
     {
+      "event_id": "evt_cd00d5700aaa2764c55d",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "category": "军事安全",
+      "score": 73.1,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 21.9,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-26T21:37:24+00:00",
+      "last_updated": "2026-12-27T00:38:41+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "BBC World"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "israel",
+        "targeted",
+        "hezbollah",
+        "chief",
+        "staff",
+        "lebanon",
+        "hezbollah's",
+        "top"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的军事安全事件为“Hezbollah's top military commander targeted in air strike, Israel says”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Hezbollah",
+          "Israel",
+          "Lebanon"
+        ],
+        "latest_progress": [
+          "12月27日 00:38 UTC，BBC World报道：“Hezbollah's top military commander targeted in air strike, Israel says”。",
+          "12月26日 21:37 UTC，Al Jazeera报道：“Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_7677acd8603bbffb8872",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_campaign=rss&at_medium=RSS",
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-27T00:38:41+00:00",
+          "fetched_at": "2026-12-27T00:47:26.400382+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "article_id": "art_06e391760a9fc8b3a32b",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+          "summary": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-26T21:37:24+00:00",
+          "fetched_at": "2026-12-27T00:47:27.259241+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
       "event_id": "evt_0c3b2699e3587633c9f9",
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "category": "军事安全",
-      "score": 74.8,
+      "score": 72.2,
       "score_breakdown": {
         "coverage": 13.9,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 17.4,
+        "recency": 14.8,
         "credibility": 9.7,
         "impact": 13.0,
         "velocity": 5.0
@@ -208,7 +534,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-26T15:19:58+00:00",
-          "fetched_at": "2026-12-26T20:54:27.498281+00:00",
+          "fetched_at": "2026-12-27T00:47:26.401414+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -223,7 +549,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-26T11:32:03+00:00",
-          "fetched_at": "2026-12-26T20:54:27.572571+00:00",
+          "fetched_at": "2026-12-27T00:47:27.057849+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -238,7 +564,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-26T09:45:00+00:00",
-          "fetched_at": "2026-12-26T20:54:27.528712+00:00",
+          "fetched_at": "2026-12-27T00:47:26.904054+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -247,216 +573,15 @@
       ]
     },
     {
-      "event_id": "evt_08c318074f03ec0dc4b3",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "category": "国际政治",
-      "score": 73.6,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 18.1,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-26T07:09:00+00:00",
-      "last_updated": "2026-12-26T16:14:23+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "return",
-        "bangladesh",
-        "sheikh",
-        "hasina",
-        "hasina's",
-        "ahead",
-        "plans",
-        "awami"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的国际政治事件为“Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Unrest",
-          "Bangladesh",
-          "Sheikh Hasina",
-          "Cars",
-          "PM",
-          "Hasina",
-          "December"
-        ],
-        "latest_progress": [
-          "12月26日 16:14 UTC，BBC World报道：“Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return”。",
-          "12月26日 15:13 UTC，Al Jazeera报道：“Cars torched in Bangladesh as ousted PM Hasina expected to return”。",
-          "12月26日 07:09 UTC，DW Top Stories报道：“Sheikh Hasina plans to return to Bangladesh on December 28”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_2e5d9fba1495a5cf0813",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_campaign=rss&at_medium=RSS",
-          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-          "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-26T16:14:23+00:00",
-          "fetched_at": "2026-12-26T20:54:27.498194+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg"
-        },
-        {
-          "article_id": "art_7c0926dd443a62bcbbb6",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-          "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-          "summary": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-26T15:13:38+00:00",
-          "fetched_at": "2026-12-26T20:54:27.611404+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_c2855099574e3f031002",
-          "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-top-1022-rdf",
-          "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
-          "summary": "Sheikh Hasina's Awami League party announced that she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-26T07:09:00+00:00",
-          "fetched_at": "2026-12-26T20:54:27.528907+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_deb5e3900004300e43ac",
-      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-      "category": "国际政治",
-      "score": 70.5,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 21.5,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-26T15:45:00+00:00",
-      "last_updated": "2026-12-26T20:22:46+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "iraq",
-        "embassy",
-        "threatens",
-        "hezbollah",
-        "response",
-        "militia",
-        "high",
-        "alert"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Iraq on high alert after Kataib Hezbollah threatens US embassy”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Iraq",
-          "Kataib Hezbollah",
-          "US"
-        ],
-        "latest_progress": [
-          "12月26日 20:22 UTC，Al Jazeera报道：“Iraq on high alert after Kataib Hezbollah threatens US embassy”。",
-          "12月26日 15:45 UTC，DW Top Stories报道：“Iraq vows 'iron fist' response as militia threatens US embassy”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_c2ff918cfb4fddaefda7",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-          "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-          "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-26T20:22:46+00:00",
-          "fetched_at": "2026-12-26T20:54:27.610229+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_5c8c6976970f8936157e",
-          "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-top-1022-rdf",
-          "title": "Iraq vows 'iron fist' response as militia threatens US embassy",
-          "summary": "Iraq has vowed a tough response after Iran-backed Kataeb Hezbollah threatened the US embassy in Baghdad and the business interests of Prime Minister Ali al-Zaidi amid a government crackdown on the militia.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-26T15:45:00+00:00",
-          "fetched_at": "2026-12-26T20:54:27.528328+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_0d509fc4dc2f6e11fe40",
+      "event_id": "evt_11eea984428994cbe28f",
       "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
       "category": "军事安全",
-      "score": 70.4,
+      "score": 67.5,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 19.4,
+        "recency": 16.5,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
@@ -477,9 +602,9 @@
         "riyadh",
         "yemen",
         "fighting",
-        "two",
         "women",
         "killed",
+        "two",
         "missile",
         "escalates"
       ],
@@ -493,7 +618,7 @@
         ],
         "latest_progress": [
           "12月26日 17:54 UTC，Al Jazeera报道：“Missile debris kills two women in Riyadh as Yemen fighting intensifies”。",
-          "12月26日 17:20 UTC，DW Top Stories报道：“Two women killed in Riyadh as Yemen fighting escalates”。"
+          "12月26日 17:20 UTC，DW Top Stories报道：“2 women killed in Riyadh as Yemen fighting escalates”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -514,22 +639,22 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-26T17:54:47+00:00",
-          "fetched_at": "2026-12-26T20:54:27.610626+00:00",
+          "fetched_at": "2026-12-27T00:47:27.260144+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_1f7bc27ba1281d10ff82",
-          "url": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-top-1022-rdf",
-          "title": "Two women killed in Riyadh as Yemen fighting escalates",
+          "article_id": "art_92f17239536ce951471d",
+          "url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-top-1022-rdf",
+          "title": "2 women killed in Riyadh as Yemen fighting escalates",
           "summary": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz.",
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-26T17:20:00+00:00",
-          "fetched_at": "2026-12-26T20:54:27.528041+00:00",
+          "fetched_at": "2026-12-27T00:47:26.903124+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -538,106 +663,15 @@
       ]
     },
     {
-      "event_id": "evt_122b26c805f981aa8bdc",
-      "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-      "category": "军事安全",
-      "score": 69.8,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 18.9,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-26T13:13:59+00:00",
-      "last_updated": "2026-12-26T17:13:16+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "NPR World"
-      ],
-      "regions": [
-        "Middle East",
-        "North America"
-      ],
-      "keywords": [
-        "israeli",
-        "gaza",
-        "least",
-        "people",
-        "killed",
-        "attacks",
-        "fire",
-        "kill"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、NPR World等来源的2篇报道，当前关注的军事安全事件为“Israeli attacks on Gaza kill at least 11 Palestinians, including child”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Israeli",
-          "Gaza",
-          "Mideast",
-          "Palestinians"
-        ],
-        "latest_progress": [
-          "12月26日 17:13 UTC，NPR World报道：“Israeli fire kills at least 4 people in Gaza, and other Mideast news”。",
-          "12月26日 13:13 UTC，Al Jazeera报道：“Israeli attacks on Gaza kill at least 11 Palestinians, including child”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_195039d58c2c27f961c3",
-          "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-          "canonical_url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-          "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-          "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-26T17:13:16+00:00",
-          "fetched_at": "2026-12-26T20:54:27.572374+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_f4d744cfea8a2ffbd76b",
-          "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-          "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-          "summary": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-26T13:13:59+00:00",
-          "fetched_at": "2026-12-26T20:54:27.611830+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
       "event_id": "evt_dccb13ce8a268f8392b0",
       "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
       "category": "军事安全",
-      "score": 69.2,
+      "score": 66.2,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 20.1,
+        "recency": 17.1,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 3.1
@@ -697,7 +731,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-26T18:44:12+00:00",
-          "fetched_at": "2026-12-26T20:54:27.610538+00:00",
+          "fetched_at": "2026-12-27T00:47:27.260029+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -712,7 +746,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-26T09:09:57+00:00",
-          "fetched_at": "2026-12-26T20:54:27.572659+00:00",
+          "fetched_at": "2026-12-27T00:47:27.057956+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -721,106 +755,15 @@
       ]
     },
     {
-      "event_id": "evt_92c8653b538bbd9d0e12",
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-      "category": "国际政治",
-      "score": 69.1,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 19.9,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-26T15:42:01+00:00",
-      "last_updated": "2026-12-26T18:27:47+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "BBC World"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "hezbollah",
-        "beirut",
-        "airport",
-        "supporters",
-        "protests",
-        "travellers",
-        "blocked",
-        "roads"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的国际政治事件为“Hezbollah protests hit airport again after Christmas pause in Beirut”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Hezbollah",
-          "Christmas",
-          "Beirut Hezbollah",
-          "Beirut"
-        ],
-        "latest_progress": [
-          "12月26日 18:27 UTC，BBC World报道：“Hezbollah protests hit airport again after Christmas pause in Beirut”。",
-          "12月26日 15:42 UTC，Al Jazeera报道：“Hezbollah supporters block Beirut airport road as protests resume”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_0527081a02d36d9cfd6c",
-          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_campaign=rss&at_medium=RSS",
-          "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-          "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-26T18:27:47+00:00",
-          "fetched_at": "2026-12-26T20:54:27.497987+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "article_id": "art_bc1cf05fe0fbaea18b05",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-          "title": "Hezbollah supporters block Beirut airport road as protests resume",
-          "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-26T15:42:01+00:00",
-          "fetched_at": "2026-12-26T20:54:27.611238+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
       "event_id": "evt_c005da6d78497f03ed4e",
       "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
       "category": "军事安全",
-      "score": 67.4,
+      "score": 64.8,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 17.8,
+        "recency": 15.1,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 3.5
@@ -878,7 +821,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-26T15:46:05+00:00",
-          "fetched_at": "2026-12-26T20:54:27.611071+00:00",
+          "fetched_at": "2026-12-27T00:47:27.260685+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -893,7 +836,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-26T07:05:51+00:00",
-          "fetched_at": "2026-12-26T20:54:27.498686+00:00",
+          "fetched_at": "2026-12-27T00:47:26.401989+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -905,12 +848,12 @@
       "event_id": "evt_336acf9672f06d53679c",
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "category": "军事安全",
-      "score": 67.3,
+      "score": 64.5,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 2.5,
-        "recency": 18.8,
+        "recency": 16.0,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
@@ -932,9 +875,9 @@
         "warns",
         "kyiv",
         "before",
-        "more",
         "zelensky",
-        "potential"
+        "potential",
+        "massive'"
       ],
       "analysis": {
         "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
@@ -964,11 +907,11 @@
           "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-top-1022-rdf",
           "canonical_url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-top-1022-rdf",
           "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-          "summary": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv. DW has more.",
+          "summary": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv.",
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-26T17:10:00+00:00",
-          "fetched_at": "2026-12-26T20:54:27.528121+00:00",
+          "fetched_at": "2026-12-27T00:47:26.903223+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -983,11 +926,81 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-26T13:05:14+00:00",
-          "fetched_at": "2026-12-26T20:54:27.497678+00:00",
+          "fetched_at": "2026-12-27T00:47:26.400555+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ea00186d83481f45d6bc",
+      "title": "How Europe’s security organisation narrowly avoided a breakdown",
+      "category": "军事安全",
+      "score": 61.5,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.5,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-26T23:05:52+00:00",
+      "last_updated": "2026-12-26T23:05:52+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "europe",
+        "security",
+        "organisation",
+        "narrowly",
+        "avoided",
+        "breakdown",
+        "eleventh-hour",
+        "diplomatic"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“How Europe’s security organisation narrowly avoided a breakdown”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "How Europe"
+        ],
+        "latest_progress": [
+          "12月26日 23:05 UTC，Al Jazeera报道：“How Europe’s security organisation narrowly avoided a breakdown”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_99e72b29e796e32e35c8",
+          "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+          "title": "How Europe’s security organisation narrowly avoided a breakdown",
+          "summary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-26T23:05:52+00:00",
+          "fetched_at": "2026-12-27T00:47:27.258885+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
         }
       ]
     }
