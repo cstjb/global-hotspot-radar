@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:28:47.986599+00:00",
+  "generated_at": "2026-12-28T17:49:15.757210+00:00",
   "event_count": 10,
   "run": {
     "status": "partial",
@@ -7,633 +7,68 @@
     "articles_unique": 129,
     "errors": [
       {
-        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
+        "source": "GDELT: (conflict OR election OR economy OR technolog",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
       }
     ]
   },
   "events": [
     {
-      "event_id": "evt_90466b2decf1e1bb8c42",
-      "title": "Serbia’s student-backed Saicic declares victory in presidential election",
-      "category": "国际政治",
-      "score": 83.7,
+      "event_id": "evt_7aebaa578318b29836bd",
+      "title": "Cuba cuts diplomatic ties with US after attack, vows to respond forcefully",
+      "category": "军事安全",
+      "score": 93.2,
       "score_breakdown": {
-        "coverage": 17.9,
+        "coverage": 22.0,
         "source_diversity": 14.4,
         "region_diversity": 7.5,
-        "recency": 19.2,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 3.8
-      },
-      "first_seen": "2026-12-27T07:31:29+00:00",
-      "last_updated": "2026-12-28T03:10:33+00:00",
-      "source_count": 4,
-      "article_count": 5,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "DW Top Stories",
-        "NPR World"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East",
-        "North America"
-      ],
-      "keywords": [
-        "presidential",
-        "movement",
-        "victory",
-        "serbia",
-        "election",
-        "student",
-        "saicic",
-        "vote"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的5篇报道，当前关注的国际政治事件为“Serbia’s student-backed Saicic declares victory in presidential election”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Serbia",
-          "Saicic"
-        ],
-        "latest_progress": [
-          "12月28日 03:10 UTC，BBC World报道：“Serbia's student-led movement declares victory in presidential election”。",
-          "12月28日 00:37 UTC，Al Jazeera报道：“Serbia’s Saicic set to win presidential vote”。",
-          "12月27日 20:50 UTC，Al Jazeera报道：“Serbia’s student-backed Saicic declares victory in presidential election”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_bcefe9b9bf69be6d646b",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_campaign=rss&at_medium=RSS",
-          "title": "Serbia's student-led movement declares victory in presidential election",
-          "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-28T03:10:33+00:00",
-          "fetched_at": "2026-12-28T06:28:46.063611+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "article_id": "art_3b220596b38c86e21582",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-          "title": "Serbia’s Saicic set to win presidential vote",
-          "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-28T00:37:14+00:00",
-          "fetched_at": "2026-12-28T06:28:46.979895+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_92ddef62bfe9ce56f33c",
-          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-          "title": "Serbia’s student-backed Saicic declares victory in presidential election",
-          "summary": "Sunday's victory cements gains by Student List movement, which won a parliamentary majority in October elections.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-27T20:50:19+00:00",
-          "fetched_at": "2026-12-28T06:28:46.980527+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_f808c5e1420bcfa19147",
-          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-top-1022-rdf",
-          "title": "Serbia's student movement declares victory in presidential election",
-          "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-27T20:31:00+00:00",
-          "fetched_at": "2026-12-28T06:28:46.568662+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_470ead3d9014b0cc8a1f",
-          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-          "canonical_url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-          "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-          "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-27T07:31:29+00:00",
-          "fetched_at": "2026-12-28T06:28:46.717474+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_bc8cc7647988b1ec8d0a",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "category": "军事安全",
-      "score": 72.5,
-      "score_breakdown": {
-        "coverage": 16.1,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 13.0,
-        "credibility": 9.6,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-27T06:17:00+00:00",
-      "last_updated": "2026-12-27T17:51:10+00:00",
-      "source_count": 3,
-      "article_count": 4,
-      "sources": [
-        "BBC World",
-        "DW Top Stories",
-        "NPR World"
-      ],
-      "regions": [
-        "Europe",
-        "North America"
-      ],
-      "keywords": [
-        "hezbollah",
-        "israel",
-        "strike",
-        "israeli",
-        "beirut",
-        "kills",
-        "lebanon",
-        "military"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的4篇报道，当前关注的军事安全事件为“Funeral held for Hezbollah commander killed in Israeli strike”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Funeral",
-          "Hezbollah",
-          "Israeli",
-          "Israel",
-          "Lebanon Israel",
-          "Lebanon",
-          "Beirut"
-        ],
-        "latest_progress": [
-          "12月27日 17:51 UTC，BBC World报道：“Funeral held for Hezbollah commander killed in Israeli strike”。",
-          "12月27日 14:56 UTC，NPR World报道：“Israel kills Hezbollah military chief in major attack in Lebanon”。",
-          "12月27日 10:53 UTC，DW Top Stories报道：“Israel hits east Lebanon after strike kills Hezbollah leader”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_7677acd8603bbffb8872",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_campaign=rss&at_medium=RSS",
-          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-          "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-27T17:51:10+00:00",
-          "fetched_at": "2026-12-28T06:28:46.063762+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
-        },
-        {
-          "article_id": "art_46216ceac0217e378216",
-          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-          "canonical_url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-          "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-          "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-27T14:56:47+00:00",
-          "fetched_at": "2026-12-28T06:28:46.717336+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_4ab3f21fb39fa7d39132",
-          "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-top-1022-rdf",
-          "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-          "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-27T10:53:00+00:00",
-          "fetched_at": "2026-12-28T06:28:46.569010+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_e0fe4e38e22c08eaaad2",
-          "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-top-1022-rdf",
-          "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
-          "summary": "In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-27T06:17:00+00:00",
-          "fetched_at": "2026-12-28T06:28:46.569173+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_d063435655ad6cf4aa13",
-      "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
-      "category": "国际政治",
-      "score": 70.9,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 18.9,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-27T23:30:10+00:00",
-      "last_updated": "2026-12-28T02:53:00+00:00",
-      "source_count": 2,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "sheikh",
-        "hasina",
-        "bangladesh",
-        "return",
-        "border",
-        "ahead",
-        "bangladeshi",
-        "former"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的3篇报道，当前关注的国际政治事件为“LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Sheikh Hasina",
-          "Bangladesh",
-          "LIVE",
-          "India",
-          "Deadly"
-        ],
-        "latest_progress": [
-          "12月28日 02:53 UTC，DW Top Stories报道：“Sheikh Hasina arrives at Bangladesh border ahead of planned return”。",
-          "12月28日 02:00 UTC，Al Jazeera报道：“LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return”。",
-          "12月27日 23:30 UTC，Al Jazeera报道：“Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_ab7e91e35a5e1098753f",
-          "url": "https://www.dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475?maca=en-rss-en-top-1022-rdf",
-          "title": "Sheikh Hasina arrives at Bangladesh border ahead of planned return",
-          "summary": "Former Bangladeshi Prime Minister Sheikh Hasina has arrived at the Petrapole-Benapole border on the Indian side. Dhaka insists she will be arrested if she enters the country.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-28T02:53:00+00:00",
-          "fetched_at": "2026-12-28T06:28:46.568600+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_d4f609b90aee280568c0",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-          "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
-          "summary": "Authorities say the ousted PM, who faces death sentence, will be immediately arrested if she returns.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-28T02:00:39+00:00",
-          "fetched_at": "2026-12-28T06:28:46.979626+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_0573bc3289fcfc9d3ebd",
-          "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-          "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-          "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-27T23:30:10+00:00",
-          "fetched_at": "2026-12-28T06:28:46.980250+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_b7ad4950fa4c1482ebca",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "category": "科技AI",
-      "score": 68.5,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 20.6,
-        "credibility": 10.0,
-        "impact": 9.8,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-28T00:09:28+00:00",
-      "last_updated": "2026-12-28T04:52:41+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "BBC World"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "trump",
-        "china",
-        "sign",
-        "chip",
-        "relationship",
-        "bill",
-        "would",
-        "refuses"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的科技AI事件为“Trump says he will not sign bill that puts tight limits on AI chip exports”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
-        "participants": [
-          "Trump",
-          "AI",
-          "US",
-          "Congress",
-          "China"
-        ],
-        "latest_progress": [
-          "12月28日 04:52 UTC，BBC World报道：“Trump says he will not sign bill that puts tight limits on AI chip exports”。",
-          "12月28日 00:09 UTC，Al Jazeera报道：“Trump refuses to sign US Congress’s effort to restrict chip sales to China”。"
-        ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
-        "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_1d1d8bc1a0bc2b35c27f",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_campaign=rss&at_medium=RSS",
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-28T04:52:41+00:00",
-          "fetched_at": "2026-12-28T06:28:46.063316+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
-        },
-        {
-          "article_id": "art_20b4a8a4dd788b49f3ee",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
-          "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-          "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-28T00:09:28+00:00",
-          "fetched_at": "2026-12-28T06:28:46.980110+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_d1b70769b29f3da089cf",
-      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-      "category": "军事安全",
-      "score": 68.1,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 13.8,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 1.7
-      },
-      "first_seen": "2026-12-26T17:10:46+00:00",
-      "last_updated": "2026-12-27T19:20:39+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "tensions",
-        "cuba",
-        "between",
-        "military",
-        "action",
-        "high",
-        "economic",
-        "trump"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“CARICOM offers to mediate between Cuba and the US amid rising tensions”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "CARICOM",
-          "Cuba",
-          "US",
-          "Why"
-        ],
-        "latest_progress": [
-          "12月27日 19:20 UTC，Al Jazeera报道：“CARICOM offers to mediate between Cuba and the US amid rising tensions”。",
-          "12月27日 03:43 UTC，DW Top Stories报道：“Cuba's president vows 'no surrender' as US tensions rise”。",
-          "12月26日 17:10 UTC，BBC World报道：“Why are tensions high between the US and Cuba right now?”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_4b79ae7e97855aa4654b",
-          "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-          "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-          "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-27T19:20:39+00:00",
-          "fetched_at": "2026-12-28T06:28:46.980876+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_ddc2ad5effb1dc633f39",
-          "url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-top-1022-rdf",
-          "title": "Cuba's president vows 'no surrender' as US tensions rise",
-          "summary": "Tensions between Cuba and the United States have been building up for months as the Trump administration amps up economic pressure and threatens military action against the island nation.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-27T03:43:00+00:00",
-          "fetched_at": "2026-12-28T06:28:46.569287+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_4970f64a6d157951e612",
-          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_campaign=rss&at_medium=RSS",
-          "title": "Why are tensions high between the US and Cuba right now?",
-          "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-26T17:10:46+00:00",
-          "fetched_at": "2026-12-28T06:28:46.064877+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_7aebaa578318b29836bd",
-      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-      "category": "军事安全",
-      "score": 67.9,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 17.0,
+        "recency": 21.4,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
       },
       "first_seen": "2026-12-27T21:12:10+00:00",
-      "last_updated": "2026-12-28T00:17:14+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "last_updated": "2026-12-28T17:12:17+00:00",
+      "source_count": 4,
+      "article_count": 17,
       "sources": [
         "Al Jazeera",
+        "BBC World",
+        "DW Top Stories",
         "NPR World"
       ],
       "regions": [
+        "Europe",
         "Middle East",
         "North America"
       ],
       "keywords": [
         "cuba",
+        "military",
+        "attack",
         "trump",
+        "strike",
         "cuban",
-        "sanctions",
-        "healthcare",
-        "lawmakers",
-        "warn",
-        "not"
+        "president",
+        "action"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、NPR World等来源的2篇报道，当前关注的军事安全事件为“How Trump’s fuel embargo is devastating healthcare in Cuba”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的17篇报道，当前关注的军事安全事件为“Cuba cuts diplomatic ties with US after attack, vows to respond forcefully”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "How Trump",
-          "Cuba Lawmakers",
-          "Trump",
+          "Major",
           "Cuba",
-          "US"
+          "US",
+          "Photos",
+          "See",
+          "Congress",
+          "Trump",
+          "Cuba Why"
         ],
         "latest_progress": [
-          "12月28日 00:17 UTC，Al Jazeera报道：“How Trump’s fuel embargo is devastating healthcare in Cuba”。",
-          "12月27日 21:12 UTC，NPR World报道：“Lawmakers warn Trump not to attack Cuba as US flexes its muscle”。"
+          "12月28日 17:12 UTC，Al Jazeera报道：“Major airlines halt flights to Cuba after US air strikes”。",
+          "12月28日 16:42 UTC，NPR World报道：“Photos: See the aftermath and reaction to U.S. strikes on Cuba”。",
+          "12月28日 16:39 UTC，Al Jazeera报道：“US Congress reacts to Trump’s military attack on Cuba”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -646,18 +81,243 @@
       },
       "articles": [
         {
-          "article_id": "art_e03591c409f72edf9a9c",
-          "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
-          "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-          "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+          "article_id": "art_1cb6a13e7dc480606416",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+          "title": "Major airlines halt flights to Cuba after US air strikes",
+          "summary": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-28T00:17:14+00:00",
-          "fetched_at": "2026-12-28T06:28:46.980035+00:00",
+          "published_at": "2026-12-28T17:12:17+00:00",
+          "fetched_at": "2026-12-28T17:49:14.735408+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_492e3f8a1d03a784b7d4",
+          "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+          "canonical_url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+          "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+          "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-28T16:42:44+00:00",
+          "fetched_at": "2026-12-28T17:49:14.571341+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_fa5c26c31163a73d7378",
+          "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
+          "title": "US Congress reacts to Trump’s military attack on Cuba",
+          "summary": "Democratic lawmakers accuse president of bypassing Congress, escalating tensions and dragging US into another conflict.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-28T16:39:37+00:00",
+          "fetched_at": "2026-12-28T17:49:14.736004+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_400234a33d02a1bc9de7",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_campaign=rss&at_medium=RSS",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-28T16:36:02+00:00",
+          "fetched_at": "2026-12-28T17:49:14.297192+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+        },
+        {
+          "article_id": "art_744f35c764587ae7435b",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+          "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+          "summary": "Defence stocks outperform as broader market drops; Lockheed Martin, Northrop Grumman, and RTX see slight gains.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-28T16:35:06+00:00",
+          "fetched_at": "2026-12-28T17:49:14.736085+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_f214f9a575765468db68",
+          "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
+          "title": "US launches strike on Cuba: What we know",
+          "summary": "Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-28T15:22:57+00:00",
+          "fetched_at": "2026-12-28T17:49:14.736324+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_0a0b261cb0a870afaa47",
+          "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
+          "title": "Indian students detained during protest against US strike on Cuba",
+          "summary": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-28T15:04:43+00:00",
+          "fetched_at": "2026-12-28T17:49:14.736401+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_94b08bbc75d367c87831",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+          "canonical_url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+          "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+          "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-28T15:00:24+00:00",
+          "fetched_at": "2026-12-28T17:49:14.571453+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_e0bb9c356be52078166b",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+          "title": "Cubans in Miami celebrate US strikes on Cuba",
+          "summary": "Cubans in Miami celebrate US strikes on Cuba",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-28T14:45:39+00:00",
+          "fetched_at": "2026-12-28T17:49:14.736586+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_7a0bd7abe3edb51ee2e1",
+          "url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
+          "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+          "summary": "Trump warned Cuba repeatedly in 2026, calling it a 'failed state' and hinting at military action throughout the year.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-28T14:33:25+00:00",
+          "fetched_at": "2026-12-28T17:49:14.736848+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_9507ef0e8cc495b9edde",
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_campaign=rss&at_medium=RSS",
+          "title": "Why has the US launched an attack on Cuba?",
+          "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-28T14:19:07+00:00",
+          "fetched_at": "2026-12-28T17:49:14.296942+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c124/live/67ca5480-02c6-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "article_id": "art_4f2b4a97c189b4289da7",
+          "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss",
+          "title": "Cuba cuts diplomatic ties with US after attack, vows to respond forcefully",
+          "summary": "Cuba's President Miguel Diaz-Canel says 'completely unjustified' US attack on Havana injured one person.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-28T13:03:58+00:00",
+          "fetched_at": "2026-12-28T17:49:14.737524+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_02bf32a584306f1258f6",
+          "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_campaign=rss&at_medium=RSS",
+          "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+          "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-28T09:35:35+00:00",
+          "fetched_at": "2026-12-28T17:49:14.297107+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af13/live/d16a2300-02a5-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "article_id": "art_885ed6f39160878660f8",
+          "url": "https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-top-1022-rdf",
+          "title": "Trump threatens Cuba with 'crippling' attack if it retaliates",
+          "summary": "Donald Trump said that further US military action against Cuba was unlikely, but warned Havana not to retaliate. Cuba insists it 'poses no threat whatsoever to the United States or to any other country.' DW has more.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-28T08:42:00+00:00",
+          "fetched_at": "2026-12-28T17:49:14.439678+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_99911ea666d5c74e73e5",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+          "canonical_url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+          "title": "U.S. launches 'precision strikes' on Cuba and says more action is possible",
+          "summary": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's president says the regime seeks to avoid military escalation, but vowed to defend the country.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-28T08:20:42+00:00",
+          "fetched_at": "2026-12-28T17:49:14.571811+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_669fa29d2aba92b17ecb",
+          "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-top-1022-rdf",
+          "title": "Trump says US military launched strike on Cuba",
+          "summary": "The US president said he had authorized a 'precision' strike on a key Cuban naval yard. He has threatened further military action if Cuba retaliates.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-28T07:36:00+00:00",
+          "fetched_at": "2026-12-28T17:49:14.439809+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
           "image_url": null
         },
         {
@@ -669,7 +329,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-27T21:12:10+00:00",
-          "fetched_at": "2026-12-28T06:28:46.717189+00:00",
+          "fetched_at": "2026-12-28T17:49:14.572058+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -678,52 +338,187 @@
       ]
     },
     {
-      "event_id": "evt_956a3ab993694b916e6a",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "category": "科技AI",
-      "score": 67.5,
+      "event_id": "evt_c40229efae59454825b4",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "category": "国际政治",
+      "score": 76.8,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
+        "coverage": 16.1,
+        "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 19.5,
-        "credibility": 10.0,
-        "impact": 9.8,
+        "recency": 18.9,
+        "credibility": 9.9,
+        "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-28T03:36:30+00:00",
-      "last_updated": "2026-12-28T03:37:58+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-28T02:53:00+00:00",
+      "last_updated": "2026-12-28T14:11:25+00:00",
+      "source_count": 3,
+      "article_count": 4,
       "sources": [
         "Al Jazeera",
-        "BBC World"
+        "BBC World",
+        "DW Top Stories"
       ],
       "regions": [
         "Europe",
         "Middle East"
       ],
       "keywords": [
-        "nvidia",
-        "chip",
-        "singapore",
-        "charges",
-        "megaspeed",
-        "first",
-        "firm",
-        "smuggling"
+        "sheikh",
+        "hasina",
+        "bangladesh",
+        "ousted",
+        "bangladeshi",
+        "dhaka",
+        "try",
+        "again"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的科技AI事件为“Singapore becomes first country to charge Megaspeed in Nvidia chip scandal”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的4篇报道，当前关注的国际政治事件为“Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Singapore",
-          "Megaspeed",
-          "Nvidia"
+          "Protesters",
+          "Bangladeshi",
+          "PM",
+          "Sheikh Hasina Sheikh Hasina",
+          "Bangladesh",
+          "Ousted",
+          "Sheikh Hasina",
+          "Bangladesh Ousted"
         ],
         "latest_progress": [
-          "12月28日 03:37 UTC，BBC World报道：“Singapore becomes first country to charge Megaspeed in Nvidia chip scandal”。",
-          "12月28日 03:36 UTC，Al Jazeera报道：“Singapore charges Megaspeed with illegally transferring Nvidia chips”。"
+          "12月28日 14:11 UTC，Al Jazeera报道：“Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina”。",
+          "12月28日 14:06 UTC，Al Jazeera报道：“Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile”。",
+          "12月28日 10:58 UTC，BBC World报道：“Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_b055ec32564a774cd1b1",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
+          "title": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina",
+          "summary": "Protesters used an excavator to demolish an Awami League office in Bangladesh’s capital, Dhaka.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-28T14:11:25+00:00",
+          "fetched_at": "2026-12-28T17:49:14.737098+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_61c3d7210f06fb63b3d4",
+          "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
+          "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
+          "summary": "Ousted leader facing a death sentence says she will 'try again next month' after she was refused entry to Bangladesh.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-28T14:06:41+00:00",
+          "fetched_at": "2026-12-28T17:49:14.737185+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_12d367648b9a967a8e81",
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_campaign=rss&at_medium=RSS",
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-28T10:58:53+00:00",
+          "fetched_at": "2026-12-28T17:49:14.295586+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg"
+        },
+        {
+          "article_id": "art_ea79a6103f328fc99bdc",
+          "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-top-1022-rdf",
+          "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
+          "summary": "Former Bangladeshi Prime Minister Sheikh Hasina arrived at the border but was turned back, she says. Dhaka insists she will be arrested if she enters the country.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-28T02:53:00+00:00",
+          "fetched_at": "2026-12-28T17:49:14.440008+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_154c6aa30fe56262a243",
+      "title": "Taiwan Is Taiwan : Taipei Pushes Back After Trump Links Island to China in AI Chip Bill Dispute",
+      "category": "科技AI",
+      "score": 71.0,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 7.5,
+        "recency": 16.6,
+        "credibility": 7.5,
+        "impact": 9.8,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-28T09:30:00+00:00",
+      "last_updated": "2026-12-28T11:00:00+00:00",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "dn.pt",
+        "ibtimes.co.uk",
+        "taipeitimes.com"
+      ],
+      "regions": [
+        "Portugal",
+        "Taiwan",
+        "United Kingdom"
+      ],
+      "keywords": [
+        "taiwan",
+        "trump",
+        "china",
+        "protests",
+        "part",
+        "claim",
+        "taipei",
+        "pushes"
+      ],
+      "analysis": {
+        "what_happened": "据dn.pt、ibtimes.co.uk、taipeitimes.com等来源的3篇报道，当前关注的科技AI事件为“Taiwan Is Taiwan : Taipei Pushes Back After Trump Links Island to China in AI Chip Bill Dispute”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
+        "participants": [
+          "Taiwan",
+          "Trump",
+          "Pequim",
+          "Taiwan Is Taiwan",
+          "Taipei Pushes Back After",
+          "Trump Links Island",
+          "China",
+          "AI"
+        ],
+        "latest_progress": [
+          "12月28日 11:00 UTC，dn.pt报道：“Taiwan lembra a Trump que Pequim nunca governou a ilha”。",
+          "12月28日 10:00 UTC，ibtimes.co.uk报道：“Taiwan Is Taiwan : Taipei Pushes Back After Trump Links Island to China in AI Chip Bill Dispute”。",
+          "12月28日 09:30 UTC，taipeitimes.com报道：“Taiwan protests Trump part of China claim”。"
         ],
         "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
         "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
@@ -736,6 +531,235 @@
       },
       "articles": [
         {
+          "article_id": "art_6ee03cfa29020b5ff60d",
+          "url": "https://www.dn.pt/internacional/taiwan-lembra-a-trump-que-pequim-nunca-governou-a-ilha",
+          "canonical_url": "https://www.dn.pt/internacional/taiwan-lembra-a-trump-que-pequim-nunca-governou-a-ilha",
+          "title": "Taiwan lembra a Trump que Pequim nunca governou a ilha",
+          "summary": "",
+          "source": "dn.pt",
+          "source_type": "gdelt",
+          "published_at": "2026-12-28T11:00:00+00:00",
+          "fetched_at": "2026-12-28T17:49:14.117206+00:00",
+          "language": "Portuguese",
+          "region": "Portugal",
+          "source_weight": 0.75,
+          "image_url": "https://media.assettype.com/dn%2F2026-04-01%2Fcop8mk5o%2FWhatsApp-Image-2026-04-01-at-12.39.04.jpeg?&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+        },
+        {
+          "article_id": "art_706e6fbe06bf03fdce6a",
+          "url": "https://www.ibtimes.co.uk/taiwan-rejects-trump-china-description-ai-chip-dispute-1841256",
+          "canonical_url": "https://www.ibtimes.co.uk/taiwan-rejects-trump-china-description-ai-chip-dispute-1841256",
+          "title": "Taiwan Is Taiwan : Taipei Pushes Back After Trump Links Island to China in AI Chip Bill Dispute",
+          "summary": "",
+          "source": "ibtimes.co.uk",
+          "source_type": "gdelt",
+          "published_at": "2026-12-28T10:00:00+00:00",
+          "fetched_at": "2026-12-28T17:49:14.116161+00:00",
+          "language": "English",
+          "region": "United Kingdom",
+          "source_weight": 0.75,
+          "image_url": "https://d.ibtimes.co.uk/en/full/1852927/donald-trump.png"
+        },
+        {
+          "article_id": "art_5eeb83bc46b62bf50443",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870227",
+          "canonical_url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870227",
+          "title": "Taiwan protests Trump part of China claim",
+          "summary": "",
+          "source": "taipeitimes.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-28T09:30:00+00:00",
+          "fetched_at": "2026-12-28T17:49:14.116305+00:00",
+          "language": "English",
+          "region": "Taiwan",
+          "source_weight": 0.75,
+          "image_url": "https://img.taipeitimes.com/images/2026/12/28/6b32077f3e8e6.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ec31abe20422d4c697f3",
+      "title": "Can Sudan’s war finally end in 2027?",
+      "category": "军事安全",
+      "score": 70.2,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 19.3,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-28T09:46:18+00:00",
+      "last_updated": "2026-12-28T14:37:38+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "NPR World"
+      ],
+      "regions": [
+        "Middle East",
+        "North America"
+      ],
+      "keywords": [
+        "sudan",
+        "war",
+        "involvement",
+        "accuses",
+        "ethiopia",
+        "civil",
+        "regional",
+        "threatening"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、NPR World等来源的2篇报道，当前关注的军事安全事件为“Can Sudan’s war finally end in 2027?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Can Sudan",
+          "Sudan",
+          "Ethiopia"
+        ],
+        "latest_progress": [
+          "12月28日 14:37 UTC，Al Jazeera报道：“Can Sudan’s war finally end in 2027?”。",
+          "12月28日 09:46 UTC，NPR World报道：“Sudan accuses Ethiopia of civil war involvement, threatening regional stability”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_e9629915734d6d34b7ff",
+          "url": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss",
+          "title": "Can Sudan’s war finally end in 2027?",
+          "summary": "Military calculations, foreign involvement and the struggle over post-war power will shape Sudan’s search for peace.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-28T14:37:38+00:00",
+          "fetched_at": "2026-12-28T17:49:14.736758+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_0c5893abfb69a8334ae9",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
+          "canonical_url": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
+          "title": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability",
+          "summary": "Sudan accuses neighboring Ethiopia of involvement in its devastating civil war, raising fears of a dangerous new regional conflict in the Horn of Africa.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-28T09:46:18+00:00",
+          "fetched_at": "2026-12-28T17:49:14.571730+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_88c4baf505055ecb8c96",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "category": "科技AI",
+      "score": 68.1,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 17.6,
+        "credibility": 9.7,
+        "impact": 9.8,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-28T03:37:58+00:00",
+      "last_updated": "2026-12-28T12:24:34+00:00",
+      "source_count": 2,
+      "article_count": 3,
+      "sources": [
+        "BBC World",
+        "NPR World"
+      ],
+      "regions": [
+        "Europe",
+        "North America"
+      ],
+      "keywords": [
+        "megaspeed",
+        "alleged",
+        "nvidia",
+        "chip",
+        "transfers",
+        "singapore",
+        "illegal",
+        "charges"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World、NPR World等来源的3篇报道，当前关注的科技AI事件为“Singapore becomes first country to charge Megaspeed in Nvidia chip scandal”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
+        "participants": [
+          "Cuba",
+          "And",
+          "Megaspeed",
+          "Singapore",
+          "Nvidia",
+          "AI"
+        ],
+        "latest_progress": [
+          "12月28日 12:24 UTC，NPR World报道：“U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers”。",
+          "12月28日 06:31 UTC，NPR World报道：“Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips”。",
+          "12月28日 03:37 UTC，BBC World报道：“Singapore becomes first country to charge Megaspeed in Nvidia chip scandal”。"
+        ],
+        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
+        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
+        "watch_indicators": [
+          "产品与模型实际能力",
+          "监管与出口限制",
+          "企业资本开支和商业化数据"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_ce9124e15612b1ebb133",
+          "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+          "canonical_url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+          "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+          "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-28T12:24:34+00:00",
+          "fetched_at": "2026-12-28T17:49:14.571560+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_f2395d92877eab9bca40",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "canonical_url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-28T06:31:56+00:00",
+          "fetched_at": "2026-12-28T17:49:14.571894+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
           "article_id": "art_b2973fd63946dc6e00c9",
           "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
           "canonical_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_campaign=rss&at_medium=RSS",
@@ -744,47 +768,138 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-28T03:37:58+00:00",
-          "fetched_at": "2026-12-28T06:28:46.063429+00:00",
+          "fetched_at": "2026-12-28T17:49:14.295818+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"
-        },
-        {
-          "article_id": "art_a9fca5aaf34e3a5d5fa8",
-          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-          "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-          "summary": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip smuggling scandal.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-28T03:36:30+00:00",
-          "fetched_at": "2026-12-28T06:28:46.979391+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_e54042994adf73fb09c2",
-      "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
+      "event_id": "evt_c1cbb6b29c23ce5d4228",
+      "title": "银企直连高危漏洞成攻击对象 ！ 多家银行发布资金安全风险提示 部分国有大行近期开展排查 _ 东方财富网",
       "category": "军事安全",
-      "score": 66.4,
+      "score": 67.0,
       "score_breakdown": {
         "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 2.5,
+        "recency": 14.3,
+        "credibility": 7.5,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-28T06:30:00+00:00",
+      "last_updated": "2026-12-28T07:30:00+00:00",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "finance.eastmoney.com",
+        "finance.ifeng.com",
+        "tech.ifeng.com"
+      ],
+      "regions": [
+        "China"
+      ],
+      "keywords": [
+        "银企",
+        "企直",
+        "直连",
+        "连高",
+        "高危",
+        "危漏",
+        "漏洞",
+        "洞成"
+      ],
+      "analysis": {
+        "what_happened": "据finance.eastmoney.com、finance.ifeng.com、tech.ifeng.com等来源的3篇报道，当前关注的军事安全事件为“银企直连高危漏洞成攻击对象 ！ 多家银行发布资金安全风险提示 部分国有大行近期开展排查 _ 东方财富网”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "finance.eastmoney.com",
+          "finance.ifeng.com",
+          "tech.ifeng.com"
+        ],
+        "latest_progress": [
+          "12月28日 07:30 UTC，tech.ifeng.com报道：“银企直连高危漏洞成攻击对象 ！ 多家银行发布资金安全风险提示 ， 部分国有大行近期开展排查”。",
+          "12月28日 07:00 UTC，finance.eastmoney.com报道：“银企直连高危漏洞成攻击对象 ！ 多家银行发布资金安全风险提示 部分国有大行近期开展排查 _ 东方财富网”。",
+          "12月28日 06:30 UTC，finance.ifeng.com报道：“银企直连高危漏洞成攻击对象 ， 多家银行发布资金安全风险提示”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_bf1007cddc22053f9f58",
+          "url": "https://tech.ifeng.com/c/8zDqOyIFDVj",
+          "canonical_url": "https://tech.ifeng.com/c/8zDqOyIFDVj",
+          "title": "银企直连高危漏洞成攻击对象 ！ 多家银行发布资金安全风险提示 ， 部分国有大行近期开展排查",
+          "summary": "",
+          "source": "tech.ifeng.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-28T07:30:00+00:00",
+          "fetched_at": "2026-12-28T17:49:14.117255+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": "https://x0.ifengimg.com/ucms/2026_01/11F1EC6901EBFEE0CF73B310FC1C371748EBDEE6_size150_w975_h549.jpg"
+        },
+        {
+          "article_id": "art_5bba96612ec7684e53de",
+          "url": "https://finance.eastmoney.com/a/202612283965508127.html",
+          "canonical_url": "https://finance.eastmoney.com/a/202612283965508127.html",
+          "title": "银企直连高危漏洞成攻击对象 ！ 多家银行发布资金安全风险提示 部分国有大行近期开展排查 _ 东方财富网",
+          "summary": "",
+          "source": "finance.eastmoney.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-28T07:00:00+00:00",
+          "fetched_at": "2026-12-28T17:49:14.117303+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": null
+        },
+        {
+          "article_id": "art_6d0b2c8a2fc22b7941d4",
+          "url": "https://finance.ifeng.com/c/8zDrDD0wzHV",
+          "canonical_url": "https://finance.ifeng.com/c/8zDrDD0wzHV",
+          "title": "银企直连高危漏洞成攻击对象 ， 多家银行发布资金安全风险提示",
+          "summary": "",
+          "source": "finance.ifeng.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-28T06:30:00+00:00",
+          "fetched_at": "2026-12-28T17:49:14.116911+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": "https://x0.ifengimg.com/ucms/2026_01/9CD56750E4DD2CA98D306277FB986CD968CA66E0_size18_w400_h225.webp"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_aa7d74f237f7d6ebafbb",
+      "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+      "category": "军事安全",
+      "score": 62.2,
+      "score_breakdown": {
+        "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 18.5,
+        "recency": 21.2,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-28T00:00:00+00:00",
-      "last_updated": "2026-12-28T02:16:37+00:00",
+      "first_seen": "2026-12-28T16:53:12+00:00",
+      "last_updated": "2026-12-28T16:53:12+00:00",
       "source_count": 1,
-      "article_count": 3,
+      "article_count": 1,
       "sources": [
         "Al Jazeera"
       ],
@@ -792,28 +907,23 @@
         "Middle East"
       ],
       "keywords": [
-        "beirut",
-        "explosions",
-        "three",
-        "suburbs",
-        "blasts",
-        "rock",
-        "hezbollah",
-        "southern"
+        "wedding",
+        "gaza",
+        "happy",
+        "memory",
+        "turned",
+        "obituary",
+        "photos",
+        "photographer"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的3篇报道，当前关注的军事安全事件为“Iran war live: Tehran to boost defence spending; blasts rock Beirut”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“A happy memory turned into an obituary: The wedding photos of Gaza”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Beirut",
-          "Lebanon",
-          "Iran",
-          "Tehran"
+          "Gaza"
         ],
         "latest_progress": [
-          "12月28日 02:16 UTC，Al Jazeera报道：“Three explosions in Beirut’s southern suburbs”。",
-          "12月28日 01:52 UTC，Al Jazeera报道：“Three blasts rock Lebanon’s Beirut suburbs”。",
-          "12月28日 00:00 UTC，Al Jazeera报道：“Iran war live: Tehran to boost defence spending; blasts rock Beirut”。"
+          "12月28日 16:53 UTC，Al Jazeera报道：“A happy memory turned into an obituary: The wedding photos of Gaza”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -826,45 +936,15 @@
       },
       "articles": [
         {
-          "article_id": "art_d6be19fc7767ea52795c",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-          "title": "Three explosions in Beirut’s southern suburbs",
-          "summary": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
+          "article_id": "art_a41246db34deeda3061c",
+          "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+          "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+          "summary": "Gaza photographer captures wedding joy, but some of her photographs later become tributes to husbands killed during war.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-28T02:16:37+00:00",
-          "fetched_at": "2026-12-28T06:28:46.979466+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_e8bcb3118ee5de283103",
-          "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
-          "title": "Three blasts rock Lebanon’s Beirut suburbs",
-          "summary": "Lebanese lawmaker says explosions caused by accident at a shoe factory, and there are no deaths or injuries.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-28T01:52:16+00:00",
-          "fetched_at": "2026-12-28T06:28:46.979694+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_126c3f0d71d186e1c7c5",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-          "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
-          "summary": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-28T00:00:00+00:00",
-          "fetched_at": "2026-12-28T06:28:46.980179+00:00",
+          "published_at": "2026-12-28T16:53:12+00:00",
+          "fetched_at": "2026-12-28T17:49:14.735744+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -873,88 +953,68 @@
       ]
     },
     {
-      "event_id": "evt_926f2469232ab72e5c76",
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "category": "军事安全",
-      "score": 64.8,
+      "event_id": "evt_bb767bc35078d1b4d1bc",
+      "title": "Why South Korea's students have lost faith in another leader",
+      "category": "国际政治",
+      "score": 60.4,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
+        "coverage": 6.9,
+        "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 17.7,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 3.7
+        "recency": 21.8,
+        "credibility": 9.5,
+        "impact": 11.0,
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-27T17:10:00+00:00",
-      "last_updated": "2026-12-28T01:13:42+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-28T17:38:00+00:00",
+      "last_updated": "2026-12-28T17:38:00+00:00",
+      "source_count": 1,
+      "article_count": 1,
       "sources": [
-        "BBC World",
         "DW Top Stories"
       ],
       "regions": [
         "Europe"
       ],
       "keywords": [
-        "tiakola",
-        "concert",
-        "crush",
-        "cameroon",
-        "military",
-        "stadium",
-        "had",
-        "many"
+        "south",
+        "korea's",
+        "students",
+        "lost",
+        "faith",
+        "another",
+        "leader",
+        "economic"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Organisers detained after 21 die at Tiakola concert crush in Cameroon”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的国际政治事件为“Why South Korea's students have lost faith in another leader”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Organisers",
-          "Tiakola",
-          "Cameroon Cameroon",
-          "Many"
+          "Why South Korea"
         ],
         "latest_progress": [
-          "12月28日 01:13 UTC，BBC World报道：“Organisers detained after 21 die at Tiakola concert crush in Cameroon”。",
-          "12月27日 17:10 UTC，DW Top Stories报道：“Cameroon: Many killed in Tiakola concert crush”。"
+          "12月28日 17:38 UTC，DW Top Stories报道：“Why South Korea's students have lost faith in another leader”。"
         ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
         "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_91c3740a5bed0b1579e6",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_campaign=rss&at_medium=RSS",
-          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-          "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-28T01:13:42+00:00",
-          "fetched_at": "2026-12-28T06:28:46.063687+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "article_id": "art_5e877e9e3b11e9473081",
-          "url": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-top-1022-rdf",
-          "title": "Cameroon: Many killed in Tiakola concert crush",
-          "summary": "Over 20 people lost their lives in a crowd crush at a military stadium in the Cameroon's capital of Yaounde, where thousands had gathered to attend a concert by the French-Congolese rap artist Tiakola.",
+          "article_id": "art_3da4d2b774eda9a35f35",
+          "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-top-1022-rdf",
+          "title": "Why South Korea's students have lost faith in another leader",
+          "summary": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-27T17:10:00+00:00",
-          "fetched_at": "2026-12-28T06:28:46.568839+00:00",
+          "published_at": "2026-12-28T17:38:00+00:00",
+          "fetched_at": "2026-12-28T17:49:14.438987+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -963,88 +1023,138 @@
       ]
     },
     {
-      "event_id": "evt_9ec044ef875ebb5d47d2",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "category": "军事安全",
-      "score": 64.6,
+      "event_id": "evt_32930004b27c6a5d1747",
+      "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+      "category": "国际政治",
+      "score": 60.4,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
+        "coverage": 6.9,
+        "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 16.2,
-        "credibility": 9.8,
-        "impact": 13.0,
+        "recency": 21.3,
+        "credibility": 10.0,
+        "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-27T17:38:00+00:00",
-      "last_updated": "2026-12-27T23:05:52+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-28T17:00:00+00:00",
+      "last_updated": "2026-12-28T17:00:00+00:00",
+      "source_count": 1,
+      "article_count": 1,
       "sources": [
-        "BBC World",
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "migration",
+        "minister",
+        "greek",
+        "makes",
+        "apologies",
+        "protecting",
+        "borders",
+        "greece's"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“Greek Migration Minister makes no apologies for ‘protecting its borders’”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Greek Migration Minister"
+        ],
+        "latest_progress": [
+          "12月28日 17:00 UTC，Al Jazeera报道：“Greek Migration Minister makes no apologies for ‘protecting its borders’”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_5a75f2dec747303e030b",
+          "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+          "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+          "summary": "Greece's migration minister defends his country’s policy to crackdown on asylum seekers and undocumented migrants.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-28T17:00:00+00:00",
+          "fetched_at": "2026-12-28T17:49:14.735540+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_730e06079ec69a8209fb",
+      "title": "Why Cuba's economy is collapsing",
+      "category": "经济金融",
+      "score": 60.1,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.9,
+        "credibility": 9.5,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-28T16:33:00+00:00",
+      "last_updated": "2026-12-28T16:33:00+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
         "DW Top Stories"
       ],
       "regions": [
         "Europe"
       ],
       "keywords": [
-        "ballistic",
-        "russia",
-        "missiles",
-        "ukraine",
-        "first",
-        "time",
-        "ukrainian",
-        "using"
+        "cuba's",
+        "economy",
+        "collapsing",
+        "donald",
+        "trump's",
+        "airstrikes",
+        "cuba",
+        "drawn"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的经济金融事件为“Why Cuba's economy is collapsing”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
         "participants": [
-          "Zelensky",
-          "Russia",
-          "Ukrainian",
-          "Ukraine"
+          "Why Cuba"
         ],
         "latest_progress": [
-          "12月27日 23:05 UTC，BBC World报道：“Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles”。",
-          "12月27日 17:38 UTC，DW Top Stories报道：“Ukraine strikes Russia with domestic ballistic missiles for first time”。"
+          "12月28日 16:33 UTC，DW Top Stories报道：“Why Cuba's economy is collapsing”。"
         ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
+        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
         "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
+          "央行与财政部门表态",
+          "通胀和就业数据",
+          "利率、汇率与资金流向"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_5435ad455df45536d8ef",
-          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_campaign=rss&at_medium=RSS",
-          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-          "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-27T23:05:52+00:00",
-          "fetched_at": "2026-12-28T06:28:46.063517+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg"
-        },
-        {
-          "article_id": "art_ff9d65b6bd4200394abb",
-          "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-top-1022-rdf",
-          "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
-          "summary": "Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ballistic technologies.",
+          "article_id": "art_33ad4f8e03cbdcff36a8",
+          "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-top-1022-rdf",
+          "title": "Why Cuba's economy is collapsing",
+          "summary": "Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortages.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-27T17:38:00+00:00",
-          "fetched_at": "2026-12-28T06:28:46.568782+00:00",
+          "published_at": "2026-12-28T16:33:00+00:00",
+          "fetched_at": "2026-12-28T17:49:14.439078+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
