@@ -1,35 +1,39 @@
 {
-  "generated_at": "2026-12-29T18:01:32.035303+00:00",
+  "generated_at": "2026-12-29T23:37:28.106154+00:00",
   "event_count": 10,
   "run": {
-    "status": "success",
-    "articles_fetched": 183,
-    "articles_unique": 183,
-    "errors": []
+    "status": "partial",
+    "articles_fetched": 134,
+    "articles_unique": 134,
+    "errors": [
+      {
+        "source": "GDELT: (conflict OR election OR economy OR technolog",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
+      }
+    ]
   },
   "events": [
     {
-      "event_id": "evt_9c7b0e30071de2d7f804",
-      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "event_id": "evt_86a47734e76b273deb41",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
       "category": "军事安全",
-      "score": 84.4,
+      "score": 78.6,
       "score_breakdown": {
-        "coverage": 16.1,
-        "source_diversity": 14.4,
+        "coverage": 13.9,
+        "source_diversity": 10.8,
         "region_diversity": 7.5,
-        "recency": 20.9,
+        "recency": 19.5,
         "credibility": 9.8,
         "impact": 13.0,
-        "velocity": 2.8
+        "velocity": 4.1
       },
-      "first_seen": "2026-12-28T19:26:00+00:00",
-      "last_updated": "2026-12-29T16:44:33+00:00",
-      "source_count": 4,
-      "article_count": 4,
+      "first_seen": "2026-12-29T09:44:45+00:00",
+      "last_updated": "2026-12-29T20:40:58+00:00",
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
         "Al Jazeera",
         "BBC World",
-        "DW Top Stories",
         "NPR World"
       ],
       "regions": [
@@ -38,28 +42,30 @@
         "North America"
       ],
       "keywords": [
-        "russian",
-        "missile",
-        "putin",
-        "finland",
-        "president",
-        "vladimir",
-        "incursion",
-        "air"
+        "cuba",
+        "international",
+        "strike",
+        "criticism",
+        "attack",
+        "members",
+        "law",
+        "china"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的4篇报道，当前关注的军事安全事件为“Finland's president tells BBC how Putin apologised for downed Russian missile”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World、NPR World等来源的3篇报道，当前关注的军事安全事件为“US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Finland",
-          "BBC",
-          "Putin",
-          "Russian"
+          "US",
+          "Cuba",
+          "China",
+          "Russia",
+          "UN",
+          "Security Council"
         ],
         "latest_progress": [
-          "12月29日 16:44 UTC，BBC World报道：“Finland's president tells BBC how Putin apologised for downed Russian missile”。",
-          "12月29日 15:53 UTC，Al Jazeera报道：“Finland boosts air defences after shooting down Russian missile”。",
-          "12月29日 06:29 UTC，NPR World报道：“Putin admits Russian missile crossed into Finland in an 'unintentional' incident”。"
+          "12月29日 20:40 UTC，BBC World报道：“US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting”。",
+          "12月29日 19:15 UTC，Al Jazeera报道：“UN Security Council members spar over US strike on Cuba, international law”。",
+          "12月29日 09:44 UTC，NPR World报道：“U.S. strike on Cuba draws global criticism”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -72,62 +78,47 @@
       },
       "articles": [
         {
-          "article_id": "art_f66f49e4fdc0e5513de5",
-          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_campaign=rss&at_medium=RSS",
-          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-          "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+          "article_id": "art_e19afed896f8a6445b19",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_campaign=rss&at_medium=RSS",
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-29T16:44:33+00:00",
-          "fetched_at": "2026-12-29T18:01:29.670940+00:00",
+          "published_at": "2026-12-29T20:40:58+00:00",
+          "fetched_at": "2026-12-29T23:37:25.632450+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
-          "article_id": "art_23b5786581d52034b417",
-          "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-          "title": "Finland boosts air defences after shooting down Russian missile",
-          "summary": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
+          "article_id": "art_bd2982694290745bceb4",
+          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+          "title": "UN Security Council members spar over US strike on Cuba, international law",
+          "summary": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-29T15:53:32+00:00",
-          "fetched_at": "2026-12-29T18:01:30.023559+00:00",
+          "published_at": "2026-12-29T19:15:05+00:00",
+          "fetched_at": "2026-12-29T23:37:26.542966+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_08b730c832cbd6346d33",
-          "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-          "canonical_url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-          "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-          "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+          "article_id": "art_0ce6e8db7a6efb187fda",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
+          "canonical_url": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
+          "title": "U.S. strike on Cuba draws global criticism",
+          "summary": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
           "source": "NPR World",
           "source_type": "rss",
-          "published_at": "2026-12-29T06:29:50+00:00",
-          "fetched_at": "2026-12-29T18:01:29.950983+00:00",
+          "published_at": "2026-12-29T09:44:45+00:00",
+          "fetched_at": "2026-12-29T23:37:26.313905+00:00",
           "language": "en",
           "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_eedea82b62537d889c05",
-          "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-top-1022-rdf",
-          "title": "Putin 'apologizes' to Finland for Russian missile incursion",
-          "summary": "After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak PM Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for talks.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-28T19:26:00+00:00",
-          "fetched_at": "2026-12-29T18:01:29.902564+00:00",
-          "language": "en",
-          "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
         }
@@ -137,12 +128,12 @@
       "event_id": "evt_4da1293d71da77ea7d59",
       "title": "直线拉升 ！ 利好消息突袭多个赛道 _ 财经评论 ( cjpl ) 股吧 _ 东方财富网股吧",
       "category": "经济金融",
-      "score": 76.8,
+      "score": 73.9,
       "score_breakdown": {
         "coverage": 17.9,
         "source_diversity": 18.0,
         "region_diversity": 2.5,
-        "recency": 14.2,
+        "recency": 11.2,
         "credibility": 7.5,
         "impact": 11.7,
         "velocity": 5.0
@@ -205,7 +196,7 @@
           "source": "guba.eastmoney.com",
           "source_type": "gdelt",
           "published_at": "2026-12-29T07:30:00+00:00",
-          "fetched_at": "2026-12-29T18:01:29.479744+00:00",
+          "fetched_at": "2026-12-29T23:37:25.435686+00:00",
           "language": "Chinese",
           "region": "China",
           "source_weight": 0.75,
@@ -220,7 +211,7 @@
           "source": "baijiahao.baidu.com",
           "source_type": "gdelt",
           "published_at": "2026-12-29T06:30:00+00:00",
-          "fetched_at": "2026-12-29T18:01:29.480389+00:00",
+          "fetched_at": "2026-12-29T23:37:25.435974+00:00",
           "language": "Chinese",
           "region": "China",
           "source_weight": 0.75,
@@ -235,7 +226,7 @@
           "source": "stcn.com",
           "source_type": "gdelt",
           "published_at": "2026-12-29T06:00:00+00:00",
-          "fetched_at": "2026-12-29T18:01:29.479918+00:00",
+          "fetched_at": "2026-12-29T23:37:25.435777+00:00",
           "language": "Chinese",
           "region": "China",
           "source_weight": 0.75,
@@ -250,7 +241,7 @@
           "source": "finance.ifeng.com",
           "source_type": "gdelt",
           "published_at": "2026-12-29T05:45:00+00:00",
-          "fetched_at": "2026-12-29T18:01:29.479655+00:00",
+          "fetched_at": "2026-12-29T23:37:25.435641+00:00",
           "language": "Chinese",
           "region": "China",
           "source_weight": 0.75,
@@ -265,7 +256,7 @@
           "source": "sc.stock.cnfol.com",
           "source_type": "gdelt",
           "published_at": "2026-12-29T05:45:00+00:00",
-          "fetched_at": "2026-12-29T18:01:29.479830+00:00",
+          "fetched_at": "2026-12-29T23:37:25.435732+00:00",
           "language": "Chinese",
           "region": "China",
           "source_weight": 0.75,
@@ -274,57 +265,55 @@
       ]
     },
     {
-      "event_id": "evt_3098747b9f1a66e0fd76",
-      "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+      "event_id": "evt_4eb2b825a449148209ff",
+      "title": "Why is Trump doubling down on the Monroe Doctrine now?",
       "category": "军事安全",
-      "score": 75.6,
+      "score": 73.7,
       "score_breakdown": {
         "coverage": 13.9,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 21.7,
+        "recency": 19.8,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-29T11:20:54+00:00",
-      "last_updated": "2026-12-29T17:43:02+00:00",
+      "first_seen": "2026-12-29T16:47:17+00:00",
+      "last_updated": "2026-12-29T21:04:00+00:00",
       "source_count": 2,
       "article_count": 3,
       "sources": [
         "Al Jazeera",
-        "NPR World"
+        "DW Top Stories"
       ],
       "regions": [
-        "Middle East",
-        "North America"
+        "Europe",
+        "Middle East"
       ],
       "keywords": [
+        "trump",
         "cuba",
-        "attack",
-        "against",
-        "protests",
-        "erupt",
-        "across",
-        "security",
-        "council"
+        "now",
+        "doubling",
+        "down",
+        "monroe",
+        "doctrine",
+        "imposed"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、NPR World等来源的3篇报道，当前关注的军事安全事件为“UK PM ‘can’t support’ but avoids condemning US attack on Cuba”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Why is Trump doubling down on the Monroe Doctrine now?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "UK",
-          "PM",
-          "US",
-          "Cuba Protests",
+          "By",
           "Cuba",
-          "Security Council",
-          "Trump"
+          "Trump",
+          "Why",
+          "Monroe Doctrine"
         ],
         "latest_progress": [
-          "12月29日 17:43 UTC，Al Jazeera报道：“UK PM ‘can’t support’ but avoids condemning US attack on Cuba”。",
-          "12月29日 15:07 UTC，Al Jazeera报道：“Protests erupt across US against attack on Cuba”。",
-          "12月29日 11:20 UTC，NPR World报道：“U.N. Security Council to hold emergency meeting on Trump's Cuba attack”。"
+          "12月29日 21:04 UTC，DW Top Stories报道：“By attacking Cuba, what is Trump trying to achieve?”。",
+          "12月29日 20:42 UTC，Al Jazeera报道：“Why has Trump attacked Cuba now?”。",
+          "12月29日 16:47 UTC，Al Jazeera报道：“Why is Trump doubling down on the Monroe Doctrine now?”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -337,30 +326,230 @@
       },
       "articles": [
         {
-          "article_id": "art_91b57e9a33628f83cbe5",
-          "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
-          "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-          "summary": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
+          "article_id": "art_833e4f4df69ccd2b4f9c",
+          "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-top-1022-rdf",
+          "title": "By attacking Cuba, what is Trump trying to achieve?",
+          "summary": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-29T21:04:00+00:00",
+          "fetched_at": "2026-12-29T23:37:26.158367+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_b1578ab2bb6ccdea857b",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+          "title": "Why has Trump attacked Cuba now?",
+          "summary": "Western allies say the US strike violates international law.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-29T17:43:02+00:00",
-          "fetched_at": "2026-12-29T18:01:30.022771+00:00",
+          "published_at": "2026-12-29T20:42:46+00:00",
+          "fetched_at": "2026-12-29T23:37:26.542614+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_d440c0e602c839154b68",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-          "title": "Protests erupt across US against attack on Cuba",
-          "summary": "Protests erupt across US against attack on Cuba",
+          "article_id": "art_1e82d3141c9d0cf00c18",
+          "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+          "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+          "summary": "Trump imposed the presidential policy in justifying US strikes on Cuba.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-29T15:07:20+00:00",
-          "fetched_at": "2026-12-29T18:01:30.024053+00:00",
+          "published_at": "2026-12-29T16:47:17+00:00",
+          "fetched_at": "2026-12-29T23:37:26.543772+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_9c7b0e30071de2d7f804",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "category": "军事安全",
+      "score": 71.1,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 16.5,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 2.1
+      },
+      "first_seen": "2026-12-28T19:26:00+00:00",
+      "last_updated": "2026-12-29T16:44:33+00:00",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "russian",
+        "missile",
+        "putin",
+        "finland",
+        "incursion",
+        "air",
+        "president",
+        "vladimir"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Finland's president tells BBC how Putin apologised for downed Russian missile”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Finland",
+          "BBC",
+          "Putin",
+          "Russian"
+        ],
+        "latest_progress": [
+          "12月29日 16:44 UTC，BBC World报道：“Finland's president tells BBC how Putin apologised for downed Russian missile”。",
+          "12月29日 15:53 UTC，Al Jazeera报道：“Finland boosts air defences after shooting down Russian missile”。",
+          "12月28日 19:26 UTC，DW Top Stories报道：“Putin 'apologizes' to Finland for Russian missile incursion”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_f66f49e4fdc0e5513de5",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_campaign=rss&at_medium=RSS",
+          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-29T16:44:33+00:00",
+          "fetched_at": "2026-12-29T23:37:25.634244+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "article_id": "art_23b5786581d52034b417",
+          "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+          "title": "Finland boosts air defences after shooting down Russian missile",
+          "summary": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-29T15:53:32+00:00",
+          "fetched_at": "2026-12-29T23:37:26.544093+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_eedea82b62537d889c05",
+          "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-top-1022-rdf",
+          "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+          "summary": "After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak PM Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for talks.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-28T19:26:00+00:00",
+          "fetched_at": "2026-12-29T23:37:26.159498+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_3098747b9f1a66e0fd76",
+      "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+      "category": "军事安全",
+      "score": 68.0,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 18.1,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 4.0
+      },
+      "first_seen": "2026-12-29T11:20:54+00:00",
+      "last_updated": "2026-12-29T18:52:52+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "NPR World"
+      ],
+      "regions": [
+        "Middle East",
+        "North America"
+      ],
+      "keywords": [
+        "cuba",
+        "strikes",
+        "security",
+        "council",
+        "emergency",
+        "meeting",
+        "mike",
+        "waltz"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、NPR World等来源的2篇报道，当前关注的军事安全事件为“US envoy likens Cuba to Houthis at emergency UN meeting”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "US",
+          "Cuba",
+          "Houthis",
+          "UN",
+          "Security Council"
+        ],
+        "latest_progress": [
+          "12月29日 18:52 UTC，Al Jazeera报道：“US envoy likens Cuba to Houthis at emergency UN meeting”。",
+          "12月29日 11:20 UTC，NPR World报道：“U.S. defends Cuba strikes during U.N. Security Council emergency meeting”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_cfc8ca37321898061dc8",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+          "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+          "summary": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-29T18:52:52+00:00",
+          "fetched_at": "2026-12-29T23:37:26.543137+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -370,12 +559,12 @@
           "article_id": "art_1bd3d3f113649cba9337",
           "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
           "canonical_url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-          "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
-          "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+          "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+          "summary": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-29T11:20:54+00:00",
-          "fetched_at": "2026-12-29T18:01:29.950298+00:00",
+          "fetched_at": "2026-12-29T23:37:26.313582+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -384,134 +573,21 @@
       ]
     },
     {
-      "event_id": "evt_154c6aa30fe56262a243",
-      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-      "category": "科技AI",
-      "score": 70.3,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 7.5,
-        "recency": 18.5,
-        "credibility": 8.3,
-        "impact": 9.8,
-        "velocity": 1.6
-      },
-      "first_seen": "2026-12-28T09:30:00+00:00",
-      "last_updated": "2026-12-29T13:49:17+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "ibtimes.co.uk",
-        "taipeitimes.com"
-      ],
-      "regions": [
-        "Middle East",
-        "Taiwan",
-        "United Kingdom"
-      ],
-      "keywords": [
-        "taiwan",
-        "china",
-        "trump",
-        "chip",
-        "part",
-        "back",
-        "protests",
-        "claim"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、ibtimes.co.uk、taipeitimes.com等来源的3篇报道，当前关注的科技AI事件为“Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
-        "participants": [
-          "Trump",
-          "AI",
-          "Taiwan",
-          "China",
-          "What",
-          "Taiwan Is Taiwan",
-          "Taipei Pushes Back After",
-          "Trump Links Island"
-        ],
-        "latest_progress": [
-          "12月29日 13:49 UTC，Al Jazeera报道：“Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?”。",
-          "12月28日 10:00 UTC，ibtimes.co.uk报道：“Taiwan Is Taiwan : Taipei Pushes Back After Trump Links Island to China in AI Chip Bill Dispute”。",
-          "12月28日 09:30 UTC，taipeitimes.com报道：“Taiwan protests Trump part of China claim”。"
-        ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
-        "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_3d727a11515cc93220c4",
-          "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-          "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-          "summary": "China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 .",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-29T13:49:17+00:00",
-          "fetched_at": "2026-12-29T18:01:30.024554+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_706e6fbe06bf03fdce6a",
-          "url": "https://www.ibtimes.co.uk/taiwan-rejects-trump-china-description-ai-chip-dispute-1841256",
-          "canonical_url": "https://www.ibtimes.co.uk/taiwan-rejects-trump-china-description-ai-chip-dispute-1841256",
-          "title": "Taiwan Is Taiwan : Taipei Pushes Back After Trump Links Island to China in AI Chip Bill Dispute",
-          "summary": "",
-          "source": "ibtimes.co.uk",
-          "source_type": "gdelt",
-          "published_at": "2026-12-28T10:00:00+00:00",
-          "fetched_at": "2026-12-29T18:01:29.480094+00:00",
-          "language": "English",
-          "region": "United Kingdom",
-          "source_weight": 0.75,
-          "image_url": "https://d.ibtimes.co.uk/en/full/1852927/donald-trump.png"
-        },
-        {
-          "article_id": "art_5eeb83bc46b62bf50443",
-          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870227",
-          "canonical_url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870227",
-          "title": "Taiwan protests Trump part of China claim",
-          "summary": "",
-          "source": "taipeitimes.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-28T09:30:00+00:00",
-          "fetched_at": "2026-12-29T18:01:29.481311+00:00",
-          "language": "English",
-          "region": "Taiwan",
-          "source_weight": 0.75,
-          "image_url": "https://img.taipeitimes.com/images/2026/12/28/6b32077f3e8e6.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_99c1cb8501aeba2688fd",
-      "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+      "event_id": "evt_ccc5454c619468263cf7",
+      "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
       "category": "国际政治",
-      "score": 69.1,
+      "score": 67.0,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 20.1,
+        "recency": 18.0,
         "credibility": 9.8,
         "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-29T12:07:57+00:00",
-      "last_updated": "2026-12-29T15:51:00+00:00",
+      "first_seen": "2026-12-29T15:51:00+00:00",
+      "last_updated": "2026-12-29T18:51:11+00:00",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -524,26 +600,27 @@
       ],
       "keywords": [
         "bangladesh",
-        "did",
-        "sheikh",
         "hasina",
-        "achieve",
-        "attempt",
         "return",
-        "whether"
+        "sheikh",
+        "attempt",
+        "india",
+        "did",
+        "achieve"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“India says Bangladesh’s ousted PM Hasina wants to return voluntarily”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "What",
-          "Hasina",
+          "India",
           "Bangladesh",
-          "Sheikh Hasina"
+          "PM",
+          "Hasina",
+          "What"
         ],
         "latest_progress": [
-          "12月29日 15:51 UTC，DW Top Stories报道：“What did Hasina achieve by trying to enter Bangladesh?”。",
-          "12月29日 12:07 UTC，Al Jazeera报道：“What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?”。"
+          "12月29日 18:51 UTC，Al Jazeera报道：“India says Bangladesh’s ousted PM Hasina wants to return voluntarily”。",
+          "12月29日 15:51 UTC，DW Top Stories报道：“What did Hasina achieve by trying to enter Bangladesh?”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -556,6 +633,21 @@
       },
       "articles": [
         {
+          "article_id": "art_656f4c3ed3f36a0e1265",
+          "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+          "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+          "summary": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-29T18:51:11+00:00",
+          "fetched_at": "2026-12-29T23:37:26.543221+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
           "article_id": "art_ee61dff4620ad3cf08ef",
           "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-top-1022-rdf",
           "canonical_url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-top-1022-rdf",
@@ -564,25 +656,10 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-29T15:51:00+00:00",
-          "fetched_at": "2026-12-29T18:01:29.901347+00:00",
+          "fetched_at": "2026-12-29T23:37:26.158685+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_69e987779dc9a4e6e0de",
-          "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
-          "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
-          "summary": "Questions being raised on whether her aborted homecoming was calculated gamble, and if it has deepened Delhi-Dhaka rift.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-29T12:07:57+00:00",
-          "fetched_at": "2026-12-29T18:01:30.025414+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
           "image_url": null
         }
       ]
@@ -591,12 +668,12 @@
       "event_id": "evt_6cda920e3fef6d1b302e",
       "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
       "category": "国际政治",
-      "score": 68.4,
+      "score": 63.8,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 2.5,
-        "recency": 21.9,
+        "recency": 17.3,
         "credibility": 9.8,
         "impact": 11.0,
         "velocity": 5.0
@@ -653,7 +730,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-29T17:54:00+00:00",
-          "fetched_at": "2026-12-29T18:01:29.669015+00:00",
+          "fetched_at": "2026-12-29T23:37:25.632884+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -668,7 +745,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-29T14:14:00+00:00",
-          "fetched_at": "2026-12-29T18:01:29.901656+00:00",
+          "fetched_at": "2026-12-29T23:37:26.158898+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -677,23 +754,23 @@
       ]
     },
     {
-      "event_id": "evt_5a723866b9fd7be18a63",
-      "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+      "event_id": "evt_a2b3a484d169c8cf3cea",
+      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
       "category": "军事安全",
-      "score": 66.0,
+      "score": 62.8,
       "score_breakdown": {
-        "coverage": 11.0,
+        "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.9,
+        "recency": 21.8,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-29T13:11:16+00:00",
-      "last_updated": "2026-12-29T16:44:59+00:00",
+      "first_seen": "2026-12-29T23:24:49+00:00",
+      "last_updated": "2026-12-29T23:24:49+00:00",
       "source_count": 1,
-      "article_count": 2,
+      "article_count": 1,
       "sources": [
         "Al Jazeera"
       ],
@@ -701,26 +778,26 @@
         "Middle East"
       ],
       "keywords": [
-        "russian",
-        "three",
-        "ukraine",
-        "attacks",
-        "zaporizhzhia",
-        "before",
-        "attack",
-        "people"
+        "year",
+        "zelenskyy",
+        "warns",
+        "russia",
+        "planning",
+        "significant",
+        "eve",
+        "missile"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Zelenskyy warns Russia planning significant New Year’s Eve missile attack”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Russian",
-          "Ukraine",
-          "Zaporizhzhia"
+          "Zelenskyy",
+          "Russia",
+          "New Year",
+          "Eve"
         ],
         "latest_progress": [
-          "12月29日 16:44 UTC，Al Jazeera报道：“Russian attack on Ukraine kills three people”。",
-          "12月29日 13:11 UTC，Al Jazeera报道：“Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap”。"
+          "12月29日 23:24 UTC，Al Jazeera报道：“Zelenskyy warns Russia planning significant New Year’s Eve missile attack”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -733,30 +810,15 @@
       },
       "articles": [
         {
-          "article_id": "art_7b003c80da622efb269c",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-          "title": "Russian attack on Ukraine kills three people",
-          "summary": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning.",
+          "article_id": "art_97d3a714470f6f52452f",
+          "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+          "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+          "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-29T16:44:59+00:00",
-          "fetched_at": "2026-12-29T18:01:30.023187+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_6af5c2a922b4bfa41d1e",
-          "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
-          "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
-          "summary": "Kyiv and Moscow plan to exchange 700 prisoners each as Ukraine warns of another major attack before New Year's truce.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-29T13:11:16+00:00",
-          "fetched_at": "2026-12-29T18:01:30.024802+00:00",
+          "published_at": "2026-12-29T23:24:49+00:00",
+          "fetched_at": "2026-12-29T23:37:26.541912+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -765,89 +827,71 @@
       ]
     },
     {
-      "event_id": "evt_c30319e7245943e414b2",
-      "title": "In Miami, US strikes on Cuba draw mixed emotions",
-      "category": "产业供应链",
-      "score": 65.8,
+      "event_id": "evt_c0daf7603123149ba214",
+      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+      "category": "军事安全",
+      "score": 61.4,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 17.5,
-        "credibility": 9.8,
-        "impact": 10.4,
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.3,
+        "credibility": 10.0,
+        "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-29T11:36:38+00:00",
-      "last_updated": "2026-12-29T12:28:58+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-29T21:44:57+00:00",
+      "last_updated": "2026-12-29T21:44:57+00:00",
+      "source_count": 1,
+      "article_count": 1,
       "sources": [
-        "Al Jazeera",
-        "NPR World"
+        "Al Jazeera"
       ],
       "regions": [
-        "Middle East",
-        "North America"
+        "Middle East"
       ],
       "keywords": [
-        "strikes",
-        "cuba",
-        "mixed",
         "havana",
-        "reactions",
-        "cuban",
-        "crime",
-        "down"
+        "doctrine",
+        "could",
+        "invoke",
+        "cuba",
+        "war",
+        "whole",
+        "people"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、NPR World等来源的2篇报道，当前关注的产业供应链事件为“In Miami, US strikes on Cuba draw mixed emotions”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "生产、物流或贸易规则变化可能造成跨行业交付与成本冲击。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
+          "Could Havana",
           "Cuba",
-          "And",
-          "In Miami",
-          "US"
+          "War",
+          "Whole People"
         ],
         "latest_progress": [
-          "12月29日 12:28 UTC，NPR World报道：“U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down”。",
-          "12月29日 11:36 UTC，Al Jazeera报道：“In Miami, US strikes on Cuba draw mixed emotions”。"
+          "12月29日 21:44 UTC，Al Jazeera报道：“Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?”。"
         ],
-        "china_impact": "关注出口订单、关键零部件供给、航运成本及产业链迁移。",
-        "market_impact": "制造、航运、港口和受影响行业公司的盈利预期可能变化。",
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
         "watch_indicators": [
-          "港口和工厂运行率",
-          "交货周期与运价",
-          "企业订单及库存"
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_07b6a7a39cf6a2790329",
-          "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-          "canonical_url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-          "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-          "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-29T12:28:58+00:00",
-          "fetched_at": "2026-12-29T18:01:29.950172+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_4d40bb558c00ea49afa0",
-          "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
-          "title": "In Miami, US strikes on Cuba draw mixed emotions",
-          "summary": "Air attacks on Havana port site stir different reactions among Florida’s Cuban American community.",
+          "article_id": "art_0160d98cefe7fc7e2dd2",
+          "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+          "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+          "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-29T11:36:38+00:00",
-          "fetched_at": "2026-12-29T18:01:30.025648+00:00",
+          "published_at": "2026-12-29T21:44:57+00:00",
+          "fetched_at": "2026-12-29T23:37:26.542130+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -859,12 +903,12 @@
       "event_id": "evt_45f1fac07175227165f8",
       "title": "人工智能立法草案初审 ， 算力与应用端核心资产迎双重催化 ， 人工智能主题指数盘中涨近2 %",
       "category": "科技AI",
-      "score": 64.5,
+      "score": 61.4,
       "score_breakdown": {
         "coverage": 13.9,
         "source_diversity": 10.8,
         "region_diversity": 2.5,
-        "recency": 15.1,
+        "recency": 12.0,
         "credibility": 7.5,
         "impact": 9.8,
         "velocity": 5.0
@@ -923,7 +967,7 @@
           "source": "163.com",
           "source_type": "gdelt",
           "published_at": "2026-12-29T09:00:00+00:00",
-          "fetched_at": "2026-12-29T18:01:29.481484+00:00",
+          "fetched_at": "2026-12-29T23:37:25.436700+00:00",
           "language": "Chinese",
           "region": "China",
           "source_weight": 0.75,
@@ -938,7 +982,7 @@
           "source": "finance.sina.com.cn",
           "source_type": "gdelt",
           "published_at": "2026-12-29T06:45:00+00:00",
-          "fetched_at": "2026-12-29T18:01:29.482485+00:00",
+          "fetched_at": "2026-12-29T23:37:25.437296+00:00",
           "language": "Chinese",
           "region": "China",
           "source_weight": 0.75,
@@ -953,99 +997,10 @@
           "source": "baijiahao.baidu.com",
           "source_type": "gdelt",
           "published_at": "2026-12-29T01:30:00+00:00",
-          "fetched_at": "2026-12-29T18:01:29.481224+00:00",
+          "fetched_at": "2026-12-29T23:37:25.436561+00:00",
           "language": "Chinese",
           "region": "China",
           "source_weight": 0.75,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_708b5ea3212014406240",
-      "title": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
-      "category": "军事安全",
-      "score": 64.0,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 18.9,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-29T11:55:12+00:00",
-      "last_updated": "2026-12-29T14:24:30+00:00",
-      "source_count": 1,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "ethiopia",
-        "sudan",
-        "army",
-        "rsf",
-        "accused",
-        "supporting",
-        "rebel",
-        "evidence"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“Sudan’s army should choose dialogue over confrontation with Ethiopia”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Sudan",
-          "Ethiopia Why",
-          "Ethiopia",
-          "RSF"
-        ],
-        "latest_progress": [
-          "12月29日 14:24 UTC，Al Jazeera报道：“Sudan’s army should choose dialogue over confrontation with Ethiopia”。",
-          "12月29日 11:55 UTC，Al Jazeera报道：“Why has Sudan’s army accused Ethiopia of supporting rebel RSF?”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_02938a88054ed6715337",
-          "url": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia?traffic_source=rss",
-          "title": "Sudan’s army should choose dialogue over confrontation with Ethiopia",
-          "summary": "Ethiopia remains committed to de-escalation and a peaceful resolution of the Sudanese conflict.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-29T14:24:30+00:00",
-          "fetched_at": "2026-12-29T18:01:30.024433+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_6251ca55d862889ee0fb",
-          "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
-          "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
-          "summary": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-29T11:55:12+00:00",
-          "fetched_at": "2026-12-29T18:01:30.025531+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
           "image_url": null
         }
       ]
