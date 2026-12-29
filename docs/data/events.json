@@ -1,31 +1,36 @@
 {
-  "generated_at": "2026-12-29T01:54:40.993682+00:00",
+  "generated_at": "2026-12-29T09:34:20.780030+00:00",
   "event_count": 10,
   "run": {
-    "status": "success",
-    "articles_fetched": 179,
-    "articles_unique": 179,
-    "errors": []
+    "status": "partial",
+    "articles_fetched": 130,
+    "articles_unique": 130,
+    "errors": [
+      {
+        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
+      }
+    ]
   },
   "events": [
     {
       "event_id": "evt_a2aa5a70c169932dd4d4",
-      "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+      "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
       "category": "军事安全",
-      "score": 92.3,
+      "score": 91.6,
       "score_breakdown": {
         "coverage": 22.0,
         "source_diversity": 14.4,
         "region_diversity": 7.5,
-        "recency": 20.6,
+        "recency": 19.8,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
       },
       "first_seen": "2026-12-28T07:36:00+00:00",
-      "last_updated": "2026-12-29T00:18:06+00:00",
+      "last_updated": "2026-12-29T07:05:12+00:00",
       "source_count": 4,
-      "article_count": 19,
+      "article_count": 17,
       "sources": [
         "Al Jazeera",
         "BBC World",
@@ -39,31 +44,31 @@
       ],
       "keywords": [
         "cuba",
-        "trump",
         "military",
+        "trump",
         "strikes",
-        "strike",
         "president",
-        "havana",
-        "attack"
+        "cuban",
+        "attack",
+        "launched"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的19篇报道，当前关注的军事安全事件为“US strikes Cuba live: Havana slams imperial aggression, vows no concessions”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的17篇报道，当前关注的军事安全事件为“Photos: Protests erupt worldwide in solidarity with Cuba against US strikes”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Trump",
+          "Photos",
+          "Protests",
           "Cuba",
-          "Black Lives Matter",
-          "Why",
           "US",
-          "Havana",
-          "Five",
-          "Donald Trump"
+          "China",
+          "Wang",
+          "Why",
+          "Asia"
         ],
         "latest_progress": [
-          "12月29日 00:18 UTC，Al Jazeera报道：“Trump blames Cuba for funding Black Lives Matter protests”。",
-          "12月29日 00:09 UTC，Al Jazeera报道：“Why did the US attack Cuba?”。",
-          "12月29日 00:00 UTC，Al Jazeera报道：“US strikes Cuba live: Havana slams imperial aggression, vows no concessions”。"
+          "12月29日 07:05 UTC，Al Jazeera报道：“Photos: Protests erupt worldwide in solidarity with Cuba against US strikes”。",
+          "12月29日 06:31 UTC，Al Jazeera报道：“China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties”。",
+          "12月29日 05:18 UTC，BBC World报道：“Why has the US struck Cuba and what do we know so far?”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -76,6 +81,111 @@
       },
       "articles": [
         {
+          "article_id": "art_b154ff099a21b7b724d3",
+          "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
+          "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+          "summary": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington's military actions.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-29T07:05:12+00:00",
+          "fetched_at": "2026-12-29T09:34:19.745995+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_1ca2cfe8e0c7842fca9d",
+          "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+          "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+          "summary": "Foreign minister's yearend speech on US-China relations includes criticism of 'arbitrary' US attack on Cuba.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-29T06:31:25+00:00",
+          "fetched_at": "2026-12-29T09:34:19.746164+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_400234a33d02a1bc9de7",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_campaign=rss&at_medium=RSS",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-29T05:18:53+00:00",
+          "fetched_at": "2026-12-29T09:34:19.488220+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+        },
+        {
+          "article_id": "art_31d0ddb6f96a88d3641f",
+          "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+          "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+          "summary": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-29T02:30:44+00:00",
+          "fetched_at": "2026-12-29T09:34:19.746776+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_78ff7f6e2858ae66daa0",
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+          "title": "What does the US stand to gain from attacking Cuba?",
+          "summary": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-29T01:54:56+00:00",
+          "fetched_at": "2026-12-29T09:34:19.747034+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_8071f642bce3a75efb48",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_campaign=rss&at_medium=RSS",
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-29T01:41:10+00:00",
+          "fetched_at": "2026-12-29T09:34:19.486448+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg"
+        },
+        {
+          "article_id": "art_eb267be1fcc354c57a9a",
+          "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_campaign=rss&at_medium=RSS",
+          "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+          "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-29T01:01:47+00:00",
+          "fetched_at": "2026-12-29T09:34:19.487824+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b248/live/7bad9c00-0357-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
           "article_id": "art_f67fd41ff6be776c7710",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
           "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
@@ -84,7 +194,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-29T00:18:06+00:00",
-          "fetched_at": "2026-12-29T01:54:39.622189+00:00",
+          "fetched_at": "2026-12-29T09:34:19.747199+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -99,7 +209,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-29T00:09:28+00:00",
-          "fetched_at": "2026-12-29T01:54:39.622391+00:00",
+          "fetched_at": "2026-12-29T09:34:19.747361+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -114,22 +224,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-29T00:00:00+00:00",
-          "fetched_at": "2026-12-29T01:54:39.622481+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_f9b86a602311d30c6a23",
-          "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
-          "title": "Why did Trump strike Cuba now?",
-          "summary": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-28T22:34:25+00:00",
-          "fetched_at": "2026-12-29T01:54:39.622746+00:00",
+          "fetched_at": "2026-12-29T09:34:19.747443+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -144,100 +239,10 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-28T21:59:07+00:00",
-          "fetched_at": "2026-12-29T01:54:39.447276+00:00",
+          "fetched_at": "2026-12-29T09:34:19.681070+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_aa3df900d5fbc049f606",
-          "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
-          "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
-          "summary": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-28T21:57:04+00:00",
-          "fetched_at": "2026-12-29T01:54:39.622914+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_ee5638b7e31f930b2204",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
-          "title": "World reacts to US strikes on Cuba",
-          "summary": "Protests have erupted around the world following US strikes on Cuba.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-28T21:54:37+00:00",
-          "fetched_at": "2026-12-29T01:54:39.622992+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_400234a33d02a1bc9de7",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_campaign=rss&at_medium=RSS",
-          "title": "Why has the US struck Cuba and what do we know so far?",
-          "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-28T20:28:25+00:00",
-          "fetched_at": "2026-12-29T01:54:38.916884+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
-        },
-        {
-          "article_id": "art_485791368366f090d75f",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-          "canonical_url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-          "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-          "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-28T19:34:09+00:00",
-          "fetched_at": "2026-12-29T01:54:39.447370+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_4999246279fb75c6bc8c",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
-          "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
-          "summary": "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-28T18:40:56+00:00",
-          "fetched_at": "2026-12-29T01:54:39.623677+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_7784be18e368812e6fed",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
-          "title": "Trump: Cuba was ‘a direct threat to our homeland’",
-          "summary": "US President Donald Trump says Cuba’s weapons programme threatened US security, Cuba rejects the claim.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-28T17:52:55+00:00",
-          "fetched_at": "2026-12-29T01:54:39.623924+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
           "image_url": null
         },
         {
@@ -249,7 +254,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-28T16:42:44+00:00",
-          "fetched_at": "2026-12-29T01:54:39.447457+00:00",
+          "fetched_at": "2026-12-29T09:34:19.681240+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -264,7 +269,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-28T15:00:24+00:00",
-          "fetched_at": "2026-12-29T01:54:39.447544+00:00",
+          "fetched_at": "2026-12-29T09:34:19.681323+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -279,7 +284,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-28T14:19:07+00:00",
-          "fetched_at": "2026-12-29T01:54:38.916646+00:00",
+          "fetched_at": "2026-12-29T09:34:19.487983+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -294,26 +299,11 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-28T12:24:34+00:00",
-          "fetched_at": "2026-12-29T01:54:39.447628+00:00",
+          "fetched_at": "2026-12-29T09:34:19.681401+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
           "image_url": null
-        },
-        {
-          "article_id": "art_02bf32a584306f1258f6",
-          "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_campaign=rss&at_medium=RSS",
-          "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-          "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-28T09:35:35+00:00",
-          "fetched_at": "2026-12-29T01:54:38.916805+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af13/live/d16a2300-02a5-11f2-857b-116d6e26972c.jpg"
         },
         {
           "article_id": "art_885ed6f39160878660f8",
@@ -324,24 +314,9 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-28T08:42:00+00:00",
-          "fetched_at": "2026-12-29T01:54:39.353016+00:00",
+          "fetched_at": "2026-12-29T09:34:19.581391+00:00",
           "language": "en",
           "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_99911ea666d5c74e73e5",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-          "canonical_url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-          "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
-          "summary": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's president says the regime seeks to avoid military escalation, but vowed to defend the country.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-28T08:20:42+00:00",
-          "fetched_at": "2026-12-29T01:54:39.447875+00:00",
-          "language": "en",
-          "region": "North America",
           "source_weight": 0.95,
           "image_url": null
         },
@@ -354,7 +329,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-28T07:36:00+00:00",
-          "fetched_at": "2026-12-29T01:54:39.353166+00:00",
+          "fetched_at": "2026-12-29T09:34:19.581517+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -363,53 +338,55 @@
       ]
     },
     {
-      "event_id": "evt_6b61e98d6ab54a328a0f",
-      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+      "event_id": "evt_9c7b0e30071de2d7f804",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
       "category": "军事安全",
-      "score": 67.7,
+      "score": 75.8,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
+        "coverage": 13.9,
+        "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 16.8,
-        "credibility": 9.8,
+        "recency": 19.4,
+        "credibility": 9.7,
         "impact": 13.0,
-        "velocity": 5.0
+        "velocity": 4.1
       },
-      "first_seen": "2026-12-28T18:15:48+00:00",
-      "last_updated": "2026-12-28T19:26:00+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-28T19:26:00+00:00",
+      "last_updated": "2026-12-29T06:29:50+00:00",
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
-        "Al Jazeera",
-        "DW Top Stories"
+        "BBC World",
+        "DW Top Stories",
+        "NPR World"
       ],
       "regions": [
         "Europe",
-        "Middle East"
+        "North America"
       ],
       "keywords": [
         "russian",
-        "missile",
         "putin",
-        "finland",
+        "missile",
         "president",
-        "finnish",
+        "finland",
         "incursion",
-        "fico"
+        "finnish",
+        "vladimir"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的3篇报道，当前关注的军事安全事件为“Putin admits Russian cruise missile entered Finnish airspace”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
           "Putin",
-          "Finland",
           "Russian",
-          "Ukraine"
+          "Finland",
+          "Finnish"
         ],
         "latest_progress": [
-          "12月28日 19:26 UTC，DW Top Stories报道：“Putin 'apologizes' to Finland for Russian missile incursion”。",
-          "12月28日 18:15 UTC，Al Jazeera报道：“Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland”。"
+          "12月29日 06:29 UTC，NPR World报道：“Putin admits Russian missile crossed into Finland in an 'unintentional' incident”。",
+          "12月28日 20:03 UTC，BBC World报道：“Putin admits Russian cruise missile entered Finnish airspace”。",
+          "12月28日 19:26 UTC，DW Top Stories报道：“Putin 'apologizes' to Finland for Russian missile incursion”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -422,6 +399,36 @@
       },
       "articles": [
         {
+          "article_id": "art_08b730c832cbd6346d33",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+          "canonical_url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+          "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+          "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-29T06:29:50+00:00",
+          "fetched_at": "2026-12-29T09:34:19.680792+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_c334f74faf285f110c37",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_campaign=rss&at_medium=RSS",
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-28T20:03:17+00:00",
+          "fetched_at": "2026-12-29T09:34:19.486686+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
           "article_id": "art_eedea82b62537d889c05",
           "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-top-1022-rdf",
           "canonical_url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-top-1022-rdf",
@@ -430,22 +437,205 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-28T19:26:00+00:00",
-          "fetched_at": "2026-12-29T01:54:39.352270+00:00",
+          "fetched_at": "2026-12-29T09:34:19.580791+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_f32c045c4f8dab9a1bf3",
+      "title": "At least two dead, several missing in western Germany building collapse",
+      "category": "军事安全",
+      "score": 70.1,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 19.3,
+        "credibility": 9.7,
+        "impact": 13.0,
+        "velocity": 2.1
+      },
+      "first_seen": "2026-12-28T08:53:00+00:00",
+      "last_updated": "2026-12-29T06:24:00+00:00",
+      "source_count": 2,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "building",
+        "several",
+        "missing",
+        "leverkusen",
+        "germany",
+        "dead",
+        "still",
+        "collapse"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“At least two dead, several missing in western Germany building collapse”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Germany",
+          "Several",
+          "Leverkusen",
+          "At"
+        ],
+        "latest_progress": [
+          "12月29日 06:24 UTC，DW Top Stories报道：“Germany news: Several still missing after Leverkusen building collapse”。",
+          "12月29日 03:20 UTC，Al Jazeera报道：“At least two dead, several missing in western Germany building collapse”。",
+          "12月28日 08:53 UTC，DW Top Stories报道：“Germany: 2 dead, several missing after apartment building collapses”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_dda2045a4c75d7f96828",
+          "url": "https://www.dw.com/en/germany-news-several-still-missing-after-leverkusen-building-collapse/live-80311444?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/germany-news-several-still-missing-after-leverkusen-building-collapse/live-80311444?maca=en-rss-en-top-1022-rdf",
+          "title": "Germany news: Several still missing after Leverkusen building collapse",
+          "summary": "Rescuers are searching for several missing after an an apartment building in Leverkusen collapsed, killing at least two. The armed forces commissioner says Germany's military is still too weak. DW has more.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-29T06:24:00+00:00",
+          "fetched_at": "2026-12-29T09:34:19.580630+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
         },
         {
-          "article_id": "art_2ec5d01f31e1c6ad501a",
-          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-          "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-          "summary": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
+          "article_id": "art_02ebd4e395161b0601e9",
+          "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+          "title": "At least two dead, several missing in western Germany building collapse",
+          "summary": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-28T18:15:48+00:00",
-          "fetched_at": "2026-12-29T01:54:39.623841+00:00",
+          "published_at": "2026-12-29T03:20:50+00:00",
+          "fetched_at": "2026-12-29T09:34:19.746680+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_d4ba9dcdfd56d119e918",
+          "url": "https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-top-1022-rdf",
+          "title": "Germany: 2 dead, several missing after apartment building collapses",
+          "summary": "Rescue workers are still searching for survivors after the building collapse in the western German city of Leverkusen that has left at least two people dead.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-28T08:53:00+00:00",
+          "fetched_at": "2026-12-29T09:34:19.580452+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_7488a0026b401c840371",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "category": "国际政治",
+      "score": 67.6,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 18.3,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-29T02:11:39+00:00",
+      "last_updated": "2026-12-29T05:11:42+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "BBC World"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "sudan",
+        "ethiopia",
+        "thousands",
+        "border",
+        "fighting",
+        "rise",
+        "chief",
+        "warns"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的国际政治事件为“UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "UN",
+          "Sudan",
+          "Thousands",
+          "Ethiopia"
+        ],
+        "latest_progress": [
+          "12月29日 05:11 UTC，BBC World报道：“UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict”。",
+          "12月29日 02:11 UTC，Al Jazeera报道：“Thousands flee Sudan border fighting as Ethiopia tensions rise”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_d82ee868f3df56c17f27",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_campaign=rss&at_medium=RSS",
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-29T05:11:42+00:00",
+          "fetched_at": "2026-12-29T09:34:19.486893+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "article_id": "art_cd4c293ce80c02738e99",
+          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+          "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+          "summary": "UN chief warns of 'devastating consequences' if Sudan, Ethiopia and regional powers fail to end hostilities.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-29T02:11:39+00:00",
+          "fetched_at": "2026-12-29T09:34:19.746867+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -454,60 +644,138 @@
       ]
     },
     {
-      "event_id": "evt_154c6aa30fe56262a243",
-      "title": "Taiwan Is Taiwan : Taipei Pushes Back After Trump Links Island to China in AI Chip Bill Dispute",
-      "category": "科技AI",
-      "score": 66.2,
+      "event_id": "evt_da64a2785e2fde938824",
+      "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+      "category": "社会突发",
+      "score": 67.6,
       "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 7.5,
-        "recency": 11.8,
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 17.9,
+        "credibility": 9.8,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-29T03:53:00+00:00",
+      "last_updated": "2026-12-29T04:38:17+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "storm",
+        "east",
+        "coast",
+        "powerful",
+        "kills",
+        "people",
+        "power",
+        "trees"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的社会突发事件为“Storm kills at least three on US East Coast, strands drivers in heavy snow”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "participants": [
+          "Storm",
+          "US",
+          "East Coast",
+          "Powerful"
+        ],
+        "latest_progress": [
+          "12月29日 04:38 UTC，Al Jazeera报道：“Storm kills at least three on US East Coast, strands drivers in heavy snow”。",
+          "12月29日 03:53 UTC，DW Top Stories报道：“US: Powerful storm kills several people on East Coast”。"
+        ],
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "watch_indicators": [
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_913e97d00f8e64895e02",
+          "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+          "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+          "summary": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-29T04:38:17+00:00",
+          "fetched_at": "2026-12-29T09:34:19.746506+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_e083878ea9a9dc6331a3",
+          "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-top-1022-rdf",
+          "title": "US: Powerful storm kills several people on East Coast",
+          "summary": "More than 1,750 flights were canceled and nearly 700,000 homes and businesses were left without power as a powerful storm engulfed the US East Coast.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-29T03:53:00+00:00",
+          "fetched_at": "2026-12-29T09:34:19.580705+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_affd95c9a45d6e1c9bf9",
+      "title": "Thành phố Cần Thơ được định hướng phát triển theo mô hình cấu trúc 2 cực , 5 hành lang và 6 phân vùng",
+      "category": "科技AI",
+      "score": 62.1,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 2.5,
+        "recency": 19.2,
         "credibility": 7.5,
         "impact": 9.8,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-28T09:30:00+00:00",
-      "last_updated": "2026-12-28T11:00:00+00:00",
-      "source_count": 3,
-      "article_count": 3,
+      "first_seen": "2026-12-29T06:00:00+00:00",
+      "last_updated": "2026-12-29T06:15:00+00:00",
+      "source_count": 2,
+      "article_count": 2,
       "sources": [
-        "dn.pt",
-        "ibtimes.co.uk",
-        "taipeitimes.com"
+        "baomoi.com",
+        "vietstock.vn"
       ],
       "regions": [
-        "Portugal",
-        "Taiwan",
-        "United Kingdom"
+        "Vietnam"
       ],
       "keywords": [
-        "taiwan",
-        "trump",
-        "china",
-        "protests",
-        "part",
-        "claim",
-        "taipei",
-        "pushes"
+        "tri",
+        "theo",
+        "lang",
+        "trung",
+        "con"
       ],
       "analysis": {
-        "what_happened": "据dn.pt、ibtimes.co.uk、taipeitimes.com等来源的3篇报道，当前关注的科技AI事件为“Taiwan Is Taiwan : Taipei Pushes Back After Trump Links Island to China in AI Chip Bill Dispute”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据baomoi.com、vietstock.vn等来源的2篇报道，当前关注的科技AI事件为“Thành phố Cần Thơ được định hướng phát triển theo mô hình cấu trúc 2 cực , 5 hành lang và 6 phân vùng”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
         "participants": [
-          "Taiwan",
-          "Trump",
-          "Pequim",
-          "Taiwan Is Taiwan",
-          "Taipei Pushes Back After",
-          "Trump Links Island",
-          "China",
+          "Trung",
           "AI"
         ],
         "latest_progress": [
-          "12月28日 11:00 UTC，dn.pt报道：“Taiwan lembra a Trump que Pequim nunca governou a ilha”。",
-          "12月28日 10:00 UTC，ibtimes.co.uk报道：“Taiwan Is Taiwan : Taipei Pushes Back After Trump Links Island to China in AI Chip Bill Dispute”。",
-          "12月28日 09:30 UTC，taipeitimes.com报道：“Taiwan protests Trump part of China claim”。"
+          "12月29日 06:15 UTC，baomoi.com报道：“Trung Quốc thúc đẩy phát triển AI phục vụ đời sống con người”。",
+          "12月29日 06:00 UTC，vietstock.vn报道：“Thành phố Cần Thơ được định hướng phát triển theo mô hình cấu trúc 2 cực , 5 hành lang và 6 phân vùng”。"
         ],
         "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
         "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
@@ -520,161 +788,55 @@
       },
       "articles": [
         {
-          "article_id": "art_6ee03cfa29020b5ff60d",
-          "url": "https://www.dn.pt/internacional/taiwan-lembra-a-trump-que-pequim-nunca-governou-a-ilha",
-          "canonical_url": "https://www.dn.pt/internacional/taiwan-lembra-a-trump-que-pequim-nunca-governou-a-ilha",
-          "title": "Taiwan lembra a Trump que Pequim nunca governou a ilha",
+          "article_id": "art_461a39d944bd054d659a",
+          "url": "https://baomoi.com/trung-quoc-thuc-day-phat-trien-ai-phuc-vu-doi-song-con-nguoi-c56874430.epi",
+          "canonical_url": "https://baomoi.com/trung-quoc-thuc-day-phat-trien-ai-phuc-vu-doi-song-con-nguoi-c56874430.epi",
+          "title": "Trung Quốc thúc đẩy phát triển AI phục vụ đời sống con người",
           "summary": "",
-          "source": "dn.pt",
+          "source": "baomoi.com",
           "source_type": "gdelt",
-          "published_at": "2026-12-28T11:00:00+00:00",
-          "fetched_at": "2026-12-29T01:54:38.699880+00:00",
-          "language": "Portuguese",
-          "region": "Portugal",
+          "published_at": "2026-12-29T06:15:00+00:00",
+          "fetched_at": "2026-12-29T09:33:16.394739+00:00",
+          "language": "Vietnamese",
+          "region": "Vietnam",
           "source_weight": 0.75,
-          "image_url": "https://media.assettype.com/dn%2F2026-04-01%2Fcop8mk5o%2FWhatsApp-Image-2026-04-01-at-12.39.04.jpeg?&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+          "image_url": "https://baomoi-photo-fbcrawler.bmcdn.me/w1200_r16x9/2026_12_29_125_56874430/fe474083cdc824967dd9.jpg"
         },
         {
-          "article_id": "art_706e6fbe06bf03fdce6a",
-          "url": "https://www.ibtimes.co.uk/taiwan-rejects-trump-china-description-ai-chip-dispute-1841256",
-          "canonical_url": "https://www.ibtimes.co.uk/taiwan-rejects-trump-china-description-ai-chip-dispute-1841256",
-          "title": "Taiwan Is Taiwan : Taipei Pushes Back After Trump Links Island to China in AI Chip Bill Dispute",
+          "article_id": "art_e393d94153ad186f5df9",
+          "url": "https://vietstock.vn/2026/12/thanh-pho-can-tho-duoc-dinh-huong-phat-trien-theo-mo-hinh-cau-truc-2-cuc-5-hanh-lang-va-6-phan-vung-761-1528746.htm",
+          "canonical_url": "https://vietstock.vn/2026/12/thanh-pho-can-tho-duoc-dinh-huong-phat-trien-theo-mo-hinh-cau-truc-2-cuc-5-hanh-lang-va-6-phan-vung-761-1528746.htm",
+          "title": "Thành phố Cần Thơ được định hướng phát triển theo mô hình cấu trúc 2 cực , 5 hành lang và 6 phân vùng",
           "summary": "",
-          "source": "ibtimes.co.uk",
+          "source": "vietstock.vn",
           "source_type": "gdelt",
-          "published_at": "2026-12-28T10:00:00+00:00",
-          "fetched_at": "2026-12-29T01:54:38.698697+00:00",
-          "language": "English",
-          "region": "United Kingdom",
+          "published_at": "2026-12-29T06:00:00+00:00",
+          "fetched_at": "2026-12-29T09:33:16.395582+00:00",
+          "language": "Vietnamese",
+          "region": "Vietnam",
           "source_weight": 0.75,
-          "image_url": "https://d.ibtimes.co.uk/en/full/1852927/donald-trump.png"
-        },
-        {
-          "article_id": "art_5eeb83bc46b62bf50443",
-          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870227",
-          "canonical_url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870227",
-          "title": "Taiwan protests Trump part of China claim",
-          "summary": "",
-          "source": "taipeitimes.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-28T09:30:00+00:00",
-          "fetched_at": "2026-12-29T01:54:38.698836+00:00",
-          "language": "English",
-          "region": "Taiwan",
-          "source_weight": 0.75,
-          "image_url": "https://img.taipeitimes.com/images/2026/12/28/6b32077f3e8e6.jpg"
+          "image_url": "https://image.vietstock.vn/2026/12/29/quy-hoach-tp-can-tho-tam-nhin-2050_936167.jpeg"
         }
       ]
     },
     {
-      "event_id": "evt_ec31abe20422d4c697f3",
-      "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-      "category": "军事安全",
-      "score": 66.1,
+      "event_id": "evt_e32b8ec6473f904811fd",
+      "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+      "category": "国际政治",
+      "score": 60.7,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 17.2,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 2.9
-      },
-      "first_seen": "2026-12-28T09:46:18+00:00",
-      "last_updated": "2026-12-28T19:57:42+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "NPR World"
-      ],
-      "regions": [
-        "Middle East",
-        "North America"
-      ],
-      "keywords": [
-        "sudan",
-        "ethiopia",
-        "accuses",
-        "civil",
-        "war",
-        "involvement",
-        "regional",
-        "accusing"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、NPR World等来源的2篇报道，当前关注的军事安全事件为“Why is Sudan accusing Ethiopia of supporting the RSF?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Why",
-          "Sudan",
-          "Ethiopia",
-          "RSF"
-        ],
-        "latest_progress": [
-          "12月28日 19:57 UTC，Al Jazeera报道：“Why is Sudan accusing Ethiopia of supporting the RSF?”。",
-          "12月28日 09:46 UTC，NPR World报道：“Sudan accuses Ethiopia of civil war involvement, threatening regional stability”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_b1a13c292d5c81ad800e",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss",
-          "title": "Why is Sudan accusing Ethiopia of supporting the RSF?",
-          "summary": "Sudan has declared Ethiopia an aggressor state, accusing it of facilitating cross-border RSF attacks.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-28T19:57:42+00:00",
-          "fetched_at": "2026-12-29T01:54:39.623511+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_0c5893abfb69a8334ae9",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
-          "canonical_url": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
-          "title": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability",
-          "summary": "Sudan accuses neighboring Ethiopia of involvement in its devastating civil war, raising fears of a dangerous new regional conflict in the Horn of Africa.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-28T09:46:18+00:00",
-          "fetched_at": "2026-12-29T01:54:39.447794+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_cd3d7a84e39ac01099f2",
-      "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-      "category": "军事安全",
-      "score": 65.6,
-      "score_breakdown": {
-        "coverage": 11.0,
+        "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.5,
+        "recency": 21.6,
         "credibility": 10.0,
-        "impact": 13.0,
+        "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-28T21:59:32+00:00",
-      "last_updated": "2026-12-29T00:11:14+00:00",
+      "first_seen": "2026-12-29T09:05:38+00:00",
+      "last_updated": "2026-12-29T09:05:38+00:00",
       "source_count": 1,
-      "article_count": 2,
+      "article_count": 1,
       "sources": [
         "Al Jazeera"
       ],
@@ -682,120 +844,24 @@
         "Middle East"
       ],
       "keywords": [
-        "israel",
-        "war",
-        "gaza",
-        "palestinians",
-        "morocco",
-        "opposition",
-        "killed",
-        "genocidal"
+        "salva",
+        "kiir",
+        "south",
+        "sudan",
+        "seeks",
+        "extend",
+        "year",
+        "rule"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“75,000 Palestinians killed in Israel’s genocidal war on Gaza”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Morocco",
-          "Israel",
-          "Gaza",
-          "Palestinians"
-        ],
-        "latest_progress": [
-          "12月29日 00:11 UTC，Al Jazeera报道：“Morocco’s Israel ties face public opposition over Gaza war”。",
-          "12月28日 21:59 UTC，Al Jazeera报道：“75,000 Palestinians killed in Israel’s genocidal war on Gaza”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_99bdc6365184d3d9c1ff",
-          "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
-          "title": "Morocco’s Israel ties face public opposition over Gaza war",
-          "summary": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-29T00:11:14+00:00",
-          "fetched_at": "2026-12-29T01:54:39.622288+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_55a18b55ba8e072037dc",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-          "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-          "summary": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-28T21:59:32+00:00",
-          "fetched_at": "2026-12-29T01:54:39.622831+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_c40229efae59454825b4",
-      "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
-      "category": "国际政治",
-      "score": 63.2,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 17.5,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 1.7
-      },
-      "first_seen": "2026-12-28T02:53:00+00:00",
-      "last_updated": "2026-12-28T20:28:14+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "sheikh",
-        "hasina",
-        "ousted",
-        "bangladesh",
-        "prime",
-        "minister",
-        "fails",
-        "cross"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“What difficulties does Sheikh Hasina pose for Bangladesh and India?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“Salva Kiir seeks to extend 15-year rule in South Sudan election”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "What",
-          "Sheikh Hasina",
-          "Bangladesh",
-          "India",
-          "Ousted",
-          "PM"
+          "Salva Kiir",
+          "South Sudan"
         ],
         "latest_progress": [
-          "12月28日 20:28 UTC，Al Jazeera报道：“What difficulties does Sheikh Hasina pose for Bangladesh and India?”。",
-          "12月28日 02:53 UTC，DW Top Stories报道：“Ousted PM Sheikh Hasina fails to cross into Bangladesh”。"
+          "12月29日 09:05 UTC，Al Jazeera报道：“Salva Kiir seeks to extend 15-year rule in South Sudan election”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -808,236 +874,27 @@
       },
       "articles": [
         {
-          "article_id": "art_e8db3b191ed55a61f646",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
-          "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
-          "summary": "Ousted prime minister seeks to return despite facing death sentence at home.",
+          "article_id": "art_52d5c508978c949d7771",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+          "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+          "summary": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-28T20:28:14+00:00",
-          "fetched_at": "2026-12-29T01:54:39.623177+00:00",
+          "published_at": "2026-12-29T09:05:38+00:00",
+          "fetched_at": "2026-12-29T09:34:19.745594+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
-        },
-        {
-          "article_id": "art_ea79a6103f328fc99bdc",
-          "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-top-1022-rdf",
-          "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
-          "summary": "Former Bangladeshi Prime Minister Sheikh Hasina arrived at the border but was turned back, she says. Dhaka insists she will be arrested if she enters the country.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-28T02:53:00+00:00",
-          "fetched_at": "2026-12-29T01:54:39.353366+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_c1cbb6b29c23ce5d4228",
-      "title": "银企直连高危漏洞成攻击对象 ！ 多家银行发布资金安全风险提示 部分国有大行近期开展排查 _ 东方财富网",
+      "event_id": "evt_722cd1a00f8987442c27",
+      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
       "category": "军事安全",
-      "score": 62.9,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 2.5,
-        "recency": 10.2,
-        "credibility": 7.5,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-28T06:30:00+00:00",
-      "last_updated": "2026-12-28T07:30:00+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "finance.eastmoney.com",
-        "finance.ifeng.com",
-        "tech.ifeng.com"
-      ],
-      "regions": [
-        "China"
-      ],
-      "keywords": [
-        "银企",
-        "企直",
-        "直连",
-        "连高",
-        "高危",
-        "危漏",
-        "漏洞",
-        "洞成"
-      ],
-      "analysis": {
-        "what_happened": "据finance.eastmoney.com、finance.ifeng.com、tech.ifeng.com等来源的3篇报道，当前关注的军事安全事件为“银企直连高危漏洞成攻击对象 ！ 多家银行发布资金安全风险提示 部分国有大行近期开展排查 _ 东方财富网”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "finance.eastmoney.com",
-          "finance.ifeng.com",
-          "tech.ifeng.com"
-        ],
-        "latest_progress": [
-          "12月28日 07:30 UTC，tech.ifeng.com报道：“银企直连高危漏洞成攻击对象 ！ 多家银行发布资金安全风险提示 ， 部分国有大行近期开展排查”。",
-          "12月28日 07:00 UTC，finance.eastmoney.com报道：“银企直连高危漏洞成攻击对象 ！ 多家银行发布资金安全风险提示 部分国有大行近期开展排查 _ 东方财富网”。",
-          "12月28日 06:30 UTC，finance.ifeng.com报道：“银企直连高危漏洞成攻击对象 ， 多家银行发布资金安全风险提示”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_bf1007cddc22053f9f58",
-          "url": "https://tech.ifeng.com/c/8zDqOyIFDVj",
-          "canonical_url": "https://tech.ifeng.com/c/8zDqOyIFDVj",
-          "title": "银企直连高危漏洞成攻击对象 ！ 多家银行发布资金安全风险提示 ， 部分国有大行近期开展排查",
-          "summary": "",
-          "source": "tech.ifeng.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-28T07:30:00+00:00",
-          "fetched_at": "2026-12-29T01:54:38.700091+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": "https://x0.ifengimg.com/ucms/2026_01/11F1EC6901EBFEE0CF73B310FC1C371748EBDEE6_size150_w975_h549.jpg"
-        },
-        {
-          "article_id": "art_5bba96612ec7684e53de",
-          "url": "https://finance.eastmoney.com/a/202612283965508127.html",
-          "canonical_url": "https://finance.eastmoney.com/a/202612283965508127.html",
-          "title": "银企直连高危漏洞成攻击对象 ！ 多家银行发布资金安全风险提示 部分国有大行近期开展排查 _ 东方财富网",
-          "summary": "",
-          "source": "finance.eastmoney.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-28T07:00:00+00:00",
-          "fetched_at": "2026-12-29T01:54:38.700137+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_6d0b2c8a2fc22b7941d4",
-          "url": "https://finance.ifeng.com/c/8zDrDD0wzHV",
-          "canonical_url": "https://finance.ifeng.com/c/8zDrDD0wzHV",
-          "title": "银企直连高危漏洞成攻击对象 ， 多家银行发布资金安全风险提示",
-          "summary": "",
-          "source": "finance.ifeng.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-28T06:30:00+00:00",
-          "fetched_at": "2026-12-29T01:54:38.699646+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": "https://x0.ifengimg.com/ucms/2026_01/9CD56750E4DD2CA98D306277FB986CD968CA66E0_size18_w400_h225.webp"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_99502c197d8813dc59f2",
-      "title": "全球产业政策竞赛升温 ： 供应链重构背后的大国博弈 _ 东方财富网",
-      "category": "产业供应链",
-      "score": 62.6,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 21.4,
-        "credibility": 7.5,
-        "impact": 10.4,
-        "velocity": 2.6
-      },
-      "first_seen": "2026-12-28T13:45:00+00:00",
-      "last_updated": "2026-12-29T01:15:00+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "finance.eastmoney.com",
-        "stcn.com"
-      ],
-      "regions": [
-        "China"
-      ],
-      "keywords": [
-        "全球",
-        "球产",
-        "产业",
-        "业政",
-        "政策",
-        "策竞",
-        "竞赛",
-        "赛升"
-      ],
-      "analysis": {
-        "what_happened": "据finance.eastmoney.com、stcn.com等来源的2篇报道，当前关注的产业供应链事件为“全球产业政策竞赛升温 ： 供应链重构背后的大国博弈 _ 东方财富网”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "生产、物流或贸易规则变化可能造成跨行业交付与成本冲击。",
-        "participants": [
-          "finance.eastmoney.com",
-          "stcn.com"
-        ],
-        "latest_progress": [
-          "12月29日 01:15 UTC，stcn.com报道：“全球产业政策竞赛升温 ： 供应链重构背后的大国博弈”。",
-          "12月28日 13:45 UTC，finance.eastmoney.com报道：“全球产业政策竞赛升温 ： 供应链重构背后的大国博弈 _ 东方财富网”。"
-        ],
-        "china_impact": "关注出口订单、关键零部件供给、航运成本及产业链迁移。",
-        "market_impact": "制造、航运、港口和受影响行业公司的盈利预期可能变化。",
-        "watch_indicators": [
-          "港口和工厂运行率",
-          "交货周期与运价",
-          "企业订单及库存"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_ffc8275c67a9a624e317",
-          "url": "https://www.stcn.com/article/detail/4399372.html",
-          "canonical_url": "https://www.stcn.com/article/detail/4399372.html",
-          "title": "全球产业政策竞赛升温 ： 供应链重构背后的大国博弈",
-          "summary": "",
-          "source": "stcn.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-29T01:15:00+00:00",
-          "fetched_at": "2026-12-29T01:54:38.698269+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_3c173c26ddecca6522c5",
-          "url": "https://finance.eastmoney.com/a/202612283965882719.html",
-          "canonical_url": "https://finance.eastmoney.com/a/202612283965882719.html",
-          "title": "全球产业政策竞赛升温 ： 供应链重构背后的大国博弈 _ 东方财富网",
-          "summary": "",
-          "source": "finance.eastmoney.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-28T13:45:00+00:00",
-          "fetched_at": "2026-12-29T01:54:38.698217+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_a7826f4f9f5d27c6ce6c",
-      "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-      "category": "军事安全",
-      "score": 60.2,
+      "score": 60.3,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
@@ -1047,8 +904,8 @@
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-28T23:12:47+00:00",
-      "last_updated": "2026-12-28T23:12:47+00:00",
+      "first_seen": "2026-12-29T06:57:28+00:00",
+      "last_updated": "2026-12-29T06:57:28+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
@@ -1058,25 +915,25 @@
         "North America"
       ],
       "keywords": [
-        "cubans",
-        "florida",
-        "rejoice",
-        "see",
-        "glimmer",
-        "hope",
-        "strike",
-        "hundreds"
+        "palestinian",
+        "death",
+        "toll",
+        "israel-hamas",
+        "war",
+        "reached",
+        "gaza's",
+        "health"
       ],
       "analysis": {
-        "what_happened": "据NPR World等来源的1篇报道，当前关注的军事安全事件为“Cubans in Florida rejoice, see glimmer of hope in US strike”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据NPR World等来源的1篇报道，当前关注的军事安全事件为“Palestinian death toll from the Israel-Hamas war has reached 75,000”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Cubans",
-          "Florida",
-          "US"
+          "Palestinian",
+          "Israel",
+          "Hamas"
         ],
         "latest_progress": [
-          "12月28日 23:12 UTC，NPR World报道：“Cubans in Florida rejoice, see glimmer of hope in US strike”。"
+          "12月29日 06:57 UTC，NPR World报道：“Palestinian death toll from the Israel-Hamas war has reached 75,000”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -1089,15 +946,15 @@
       },
       "articles": [
         {
-          "article_id": "art_59e62c57aa9c7e12199e",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-          "canonical_url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-          "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-          "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+          "article_id": "art_360a32cc8057b5fbdeec",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+          "canonical_url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+          "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
           "source": "NPR World",
           "source_type": "rss",
-          "published_at": "2026-12-28T23:12:47+00:00",
-          "fetched_at": "2026-12-29T01:54:39.447175+00:00",
+          "published_at": "2026-12-29T06:57:28+00:00",
+          "fetched_at": "2026-12-29T09:34:19.680675+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -1106,21 +963,21 @@
       ]
     },
     {
-      "event_id": "evt_167ae718d88a47cc4abb",
-      "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-      "category": "国际政治",
-      "score": 58.6,
+      "event_id": "evt_de8054e67a79ffcedaca",
+      "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+      "category": "军事安全",
+      "score": 59.8,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 19.5,
+        "recency": 18.8,
         "credibility": 10.0,
-        "impact": 11.0,
+        "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-28T23:01:08+00:00",
-      "last_updated": "2026-12-28T23:01:08+00:00",
+      "first_seen": "2026-12-29T05:45:00+00:00",
+      "last_updated": "2026-12-29T05:45:00+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
@@ -1130,24 +987,99 @@
         "Middle East"
       ],
       "keywords": [
-        "gunmen",
-        "kill",
-        "least",
-        "nigeria",
-        "northwest",
-        "ahead",
-        "election",
-        "rally"
+        "araghchi",
+        "calls",
+        "global",
+        "peace",
+        "iran",
+        "war",
+        "threat",
+        "hormuz"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Gunmen",
-          "Nigeria"
+          "Iran",
+          "Araghchi",
+          "US",
+          "Hormuz"
         ],
         "latest_progress": [
-          "12月28日 23:01 UTC，Al Jazeera报道：“Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally”。"
+          "12月29日 05:45 UTC，Al Jazeera报道：“Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_d34477ec45a0c70e24b1",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
+          "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+          "summary": "Iran's Foreign Minister Abbas Araghchi calls the US a 'significant and urgent threat' to global peace.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-29T05:45:00+00:00",
+          "fetched_at": "2026-12-29T09:34:19.746327+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_9af2f4ba6a613fac355d",
+      "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+      "category": "国际政治",
+      "score": 59.6,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.5,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-29T07:52:57+00:00",
+      "last_updated": "2026-12-29T07:52:57+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "anwar",
+        "role",
+        "malaysia",
+        "rules",
+        "out",
+        "zahid",
+        "return",
+        "deputy"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Malaysia",
+          "Anwar",
+          "Zahid",
+          "PM"
+        ],
+        "latest_progress": [
+          "12月29日 07:52 UTC，Al Jazeera报道：“Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -1160,15 +1092,15 @@
       },
       "articles": [
         {
-          "article_id": "art_e13edec5d5e1a3ed1a87",
-          "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
-          "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-          "summary": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
+          "article_id": "art_ab2e64d2c951215bf159",
+          "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
+          "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+          "summary": "Leader of the Barisan Nasional coalition offered role as minister in the Prime Minister's Department, Anwar says.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-28T23:01:08+00:00",
-          "fetched_at": "2026-12-29T01:54:39.622660+00:00",
+          "published_at": "2026-12-29T07:52:57+00:00",
+          "fetched_at": "2026-12-29T09:34:19.745702+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
