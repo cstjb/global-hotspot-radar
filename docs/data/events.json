@@ -1,63 +1,78 @@
 {
-  "generated_at": "2026-12-30T06:24:33.165035+00:00",
+  "generated_at": "2026-12-30T15:09:33.929389+00:00",
   "event_count": 10,
   "run": {
-    "status": "success",
-    "articles_fetched": 185,
-    "articles_unique": 185,
-    "errors": []
+    "status": "partial",
+    "articles_fetched": 86,
+    "articles_unique": 86,
+    "errors": [
+      {
+        "source": "GDELT: (conflict OR election OR economy OR technolog",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
+      },
+      {
+        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
+      }
+    ]
   },
   "events": [
     {
-      "event_id": "evt_c157b5ecc09ab0c7a71f",
-      "title": "化存量防增量 更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）",
+      "event_id": "evt_b9c32697b2334ac32d16",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
       "category": "军事安全",
-      "score": 79.3,
+      "score": 85.3,
       "score_breakdown": {
-        "coverage": 16.1,
+        "coverage": 17.9,
         "source_diversity": 14.4,
-        "region_diversity": 2.5,
-        "recency": 20.7,
-        "credibility": 7.5,
+        "region_diversity": 7.5,
+        "recency": 20.5,
+        "credibility": 9.8,
         "impact": 13.0,
-        "velocity": 5.0
+        "velocity": 2.1
       },
-      "first_seen": "2026-12-30T00:15:00+00:00",
-      "last_updated": "2026-12-30T05:00:00+00:00",
+      "first_seen": "2026-12-29T01:41:10+00:00",
+      "last_updated": "2026-12-30T13:29:00+00:00",
       "source_count": 4,
-      "article_count": 4,
+      "article_count": 5,
       "sources": [
-        "163.com",
-        "baijiahao.baidu.com",
-        "legaldaily.com.cn",
-        "news.qq.com"
+        "Al Jazeera",
+        "BBC World",
+        "DW Top Stories",
+        "NPR World"
       ],
       "regions": [
-        "China"
+        "Europe",
+        "Middle East",
+        "North America"
       ],
       "keywords": [
-        "稳中",
-        "中求",
-        "求进",
-        "做好",
-        "年经",
-        "经济",
-        "济工",
-        "工作"
+        "strikes",
+        "cuba",
+        "military",
+        "havana",
+        "democrats",
+        "trump's",
+        "trump",
+        "amsterdam"
       ],
       "analysis": {
-        "what_happened": "据163.com、baijiahao.baidu.com、legaldaily.com.cn、news.qq.com等来源的4篇报道，当前关注的军事安全事件为“化存量防增量 更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的5篇报道，当前关注的军事安全事件为“Democrats push war powers measure after Trump's strikes on Cuba”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "163.com",
-          "baijiahao.baidu.com",
-          "legaldaily.com.cn",
-          "news.qq.com"
+          "US",
+          "Cuba",
+          "African",
+          "What",
+          "Five",
+          "Amsterdam",
+          "Cuba Democrats",
+          "Trump"
         ],
         "latest_progress": [
-          "12月30日 05:00 UTC，news.qq.com报道：“化存量防增量更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）”。",
-          "12月30日 02:45 UTC，163.com报道：“化存量防增量 更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）”。",
-          "12月30日 02:45 UTC，legaldaily.com.cn报道：“化存量防增量 更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）”。"
+          "12月30日 13:29 UTC，DW Top Stories报道：“US strikes on Cuba draw African criticism”。",
+          "12月30日 11:43 UTC，BBC World报道：“What reasons are US leaders giving for Cuba strikes?”。",
+          "12月30日 10:45 UTC，NPR World报道：“Five moments that defined the U.S.-Cuba relationship”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -70,332 +85,314 @@
       },
       "articles": [
         {
-          "article_id": "art_534434288760179b331c",
-          "url": "https://news.qq.com/rain/a/20261230A044GD00",
-          "canonical_url": "https://news.qq.com/rain/a/20261230A044GD00",
-          "title": "化存量防增量更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）",
-          "summary": "",
-          "source": "news.qq.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T05:00:00+00:00",
-          "fetched_at": "2026-12-30T06:23:11.412673+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": "https://inews.gtimg.com/om_ls/Ohp9qYm0YeB813UC6prJeo0zWwUQCoVqs3DSgYIVOanx0AA_330330/0"
-        },
-        {
-          "article_id": "art_55118fd8d151b8a466f7",
-          "url": "https://www.163.com/news/article/LFCVCMG0000189FH.html",
-          "canonical_url": "https://www.163.com/news/article/LFCVCMG0000189FH.html",
-          "title": "化存量防增量 更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）",
-          "summary": "",
-          "source": "163.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T02:45:00+00:00",
-          "fetched_at": "2026-12-30T06:23:11.412564+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
+          "article_id": "art_3d90d2e55e5b07ee98fd",
+          "url": "https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339?maca=en-rss-en-top-1022-rdf",
+          "title": "US strikes on Cuba draw African criticism",
+          "summary": "African governments are calling for de-escalation following US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-30T13:29:00+00:00",
+          "fetched_at": "2026-12-30T15:09:32.572114+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
           "image_url": null
         },
         {
-          "article_id": "art_446d0280f4ae8b9266fc",
-          "url": "http://www.legaldaily.com.cn/index/content/2026-12/30/content_9517427.html",
-          "canonical_url": "https://www.legaldaily.com.cn/index/content/2026-12/30/content_9517427.html",
-          "title": "化存量防增量 更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）",
-          "summary": "",
-          "source": "legaldaily.com.cn",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T02:45:00+00:00",
-          "fetched_at": "2026-12-30T06:23:11.412751+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_843edb157a4b05c6458b",
-          "url": "https://baijiahao.baidu.com/s?id=1885956371803264787",
-          "canonical_url": "https://baijiahao.baidu.com/s?id=1885956371803264787",
-          "title": "稳中求进 ， 做好2027年经济工作 ： 化存量防增量 更好统筹发展和安全",
-          "summary": "",
-          "source": "baijiahao.baidu.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T00:15:00+00:00",
-          "fetched_at": "2026-12-30T06:23:11.412449+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_619688816dc1558b9665",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "category": "科技AI",
-      "score": 74.4,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 7.5,
-        "recency": 19.7,
-        "credibility": 8.3,
-        "impact": 9.8,
-        "velocity": 4.5
-      },
-      "first_seen": "2026-12-29T17:45:00+00:00",
-      "last_updated": "2026-12-30T03:43:45+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "BBC World",
-        "columbian.com",
-        "euro2day.gr"
-      ],
-      "regions": [
-        "Europe",
-        "Greece",
-        "United States"
-      ],
-      "keywords": [
-        "google",
-        "gemini",
-        "code",
-        "system",
-        "breached",
-        "hacker",
-        "stole",
-        "cutting-edge"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、columbian.com、euro2day.gr等来源的3篇报道，当前关注的科技AI事件为“Google says cutting-edge AI code stolen in Christmas hack”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
-        "participants": [
-          "Google",
-          "AI",
-          "Christmas",
-          "Gemini"
-        ],
-        "latest_progress": [
-          "12月30日 03:43 UTC，BBC World报道：“Google says cutting-edge AI code stolen in Christmas hack”。",
-          "12月30日 00:30 UTC，columbian.com报道：“Google system breached by hacker who stole Gemini AI code”。",
-          "12月29日 17:45 UTC，euro2day.gr报道：“Google : Χάκερ έκλεψε τον κώδικα του Gemini”。"
-        ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
-        "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_fd9910ee52fd37978c6f",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_campaign=rss&at_medium=RSS",
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+          "article_id": "art_400234a33d02a1bc9de7",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_campaign=rss&at_medium=RSS",
+          "title": "What reasons are US leaders giving for Cuba strikes?",
+          "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-30T03:43:45+00:00",
-          "fetched_at": "2026-12-30T06:24:28.528209+00:00",
+          "published_at": "2026-12-30T11:43:44+00:00",
+          "fetched_at": "2026-12-30T15:09:32.036054+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8528/live/3b44cb10-029a-11f2-8bae-f330ea4b322a.jpg"
         },
         {
-          "article_id": "art_0c849502918fdbf1e74e",
-          "url": "https://www.columbian.com/news/2026/dec/29/google-system-breached-by-hacker-who-stole-gemini-ai-code/",
-          "canonical_url": "https://www.columbian.com/news/2026/dec/29/google-system-breached-by-hacker-who-stole-gemini-ai-code",
-          "title": "Google system breached by hacker who stole Gemini AI code",
-          "summary": "",
-          "source": "columbian.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T00:30:00+00:00",
-          "fetched_at": "2026-12-30T06:24:28.415432+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://www.columbian.com/wp-content/uploads/2026/12/BIZ-GOOGLE-GEMINI-HACK-FILEPIC-DMT.jpg"
-        },
-        {
-          "article_id": "art_4551a3197c891cbf0fdf",
-          "url": "https://www.euro2day.gr/news/world/article/2386901/google-haker-eklepse-ton-kodika-toy-gemini.html",
-          "canonical_url": "https://www.euro2day.gr/news/world/article/2386901/google-haker-eklepse-ton-kodika-toy-gemini.html",
-          "title": "Google : Χάκερ έκλεψε τον κώδικα του Gemini",
-          "summary": "",
-          "source": "euro2day.gr",
-          "source_type": "gdelt",
-          "published_at": "2026-12-29T17:45:00+00:00",
-          "fetched_at": "2026-12-30T06:24:28.414659+00:00",
-          "language": "Greek",
-          "region": "Greece",
-          "source_weight": 0.75,
+          "article_id": "art_5361d8305eb21ff7e77b",
+          "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+          "canonical_url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+          "title": "Five moments that defined the U.S.-Cuba relationship",
+          "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-30T10:45:00+00:00",
+          "fetched_at": "2026-12-30T15:09:32.749653+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
           "image_url": null
+        },
+        {
+          "article_id": "art_b0836d0e21db51a80042",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+          "title": "Amsterdam protesters condemn US military strikes on Cuba",
+          "summary": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-30T10:15:46+00:00",
+          "fetched_at": "2026-12-30T15:09:32.908272+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_8071f642bce3a75efb48",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_campaign=rss&at_medium=RSS",
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-29T01:41:10+00:00",
+          "fetched_at": "2026-12-30T15:09:32.034842+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_4da1293d71da77ea7d59",
-      "title": "直线拉升 ！ 利好消息突袭多个赛道 _ 财经评论 ( cjpl ) 股吧 _ 东方财富网股吧",
-      "category": "经济金融",
-      "score": 71.1,
+      "event_id": "evt_9955d54ef33330e3a948",
+      "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+      "category": "军事安全",
+      "score": 77.5,
       "score_breakdown": {
-        "coverage": 17.9,
-        "source_diversity": 18.0,
-        "region_diversity": 2.5,
-        "recency": 8.5,
-        "credibility": 7.5,
-        "impact": 11.7,
-        "velocity": 5.0
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 20.3,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 4.7
       },
-      "first_seen": "2026-12-29T05:45:00+00:00",
-      "last_updated": "2026-12-29T07:30:00+00:00",
-      "source_count": 5,
-      "article_count": 5,
+      "first_seen": "2026-12-30T03:36:00+00:00",
+      "last_updated": "2026-12-30T13:14:06+00:00",
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
-        "baijiahao.baidu.com",
-        "finance.ifeng.com",
-        "guba.eastmoney.com",
-        "sc.stock.cnfol.com",
-        "stcn.com"
+        "Al Jazeera",
+        "BBC World",
+        "DW Top Stories"
       ],
       "regions": [
-        "China"
+        "Europe",
+        "Middle East"
       ],
       "keywords": [
-        "直线",
-        "线拉",
-        "拉升",
-        "利好",
-        "好消",
-        "消息",
-        "突袭",
-        "袭多"
+        "attacks",
+        "kyiv",
+        "russia",
+        "year",
+        "ceasefire",
+        "ahead",
+        "hours",
+        "before"
       ],
       "analysis": {
-        "what_happened": "据baijiahao.baidu.com、finance.ifeng.com、guba.eastmoney.com、sc.stock.cnfol.com等来源的5篇报道，当前关注的经济金融事件为“直线拉升 ！ 利好消息突袭多个赛道 _ 财经评论 ( cjpl ) 股吧 _ 东方财富网股吧”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Russian attacks on Ukraine kill at least one person, trap miners underground”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "baijiahao.baidu.com",
-          "finance.ifeng.com",
-          "guba.eastmoney.com",
-          "sc.stock.cnfol.com",
-          "stcn.com"
+          "Russia",
+          "Ukraine",
+          "Russian",
+          "Kyiv",
+          "New Year"
         ],
         "latest_progress": [
-          "12月29日 07:30 UTC，guba.eastmoney.com报道：“直线拉升 ！ 利好消息突袭多个赛道 _ 财经评论 ( cjpl ) 股吧 _ 东方财富网股吧”。",
-          "12月29日 06:30 UTC，baijiahao.baidu.com报道：“临近午盘 ， 直线拉升 ！ 利好消息 ， 突袭多个赛道”。",
-          "12月29日 06:00 UTC，stcn.com报道：“临近午盘 ， 直线拉升 ！ 利好消息 ， 突袭多个赛道”。"
+          "12月30日 13:14 UTC，BBC World报道：“Russia and Ukraine carry out deadly strikes ahead of new year ceasefire”。",
+          "12月30日 09:10 UTC，Al Jazeera报道：“Russian attacks on Ukraine kill at least one person, trap miners underground”。",
+          "12月30日 03:36 UTC，DW Top Stories报道：“Russia attacks Kyiv ahead of New Year ceasefire”。"
         ],
-        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
-        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
         "watch_indicators": [
-          "央行与财政部门表态",
-          "通胀和就业数据",
-          "利率、汇率与资金流向"
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_bc2d2a3f8af14e69d337",
-          "url": "https://guba.eastmoney.com/o/news,cjpl,1816086255.html",
-          "canonical_url": "https://guba.eastmoney.com/o/news,cjpl,1816086255.html",
-          "title": "直线拉升 ！ 利好消息突袭多个赛道 _ 财经评论 ( cjpl ) 股吧 _ 东方财富网股吧",
-          "summary": "",
-          "source": "guba.eastmoney.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-29T07:30:00+00:00",
-          "fetched_at": "2026-12-30T06:24:28.413859+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
+          "article_id": "art_0ffb6a925b437e0c02ba",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_campaign=rss&at_medium=RSS",
+          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-30T13:14:06+00:00",
+          "fetched_at": "2026-12-30T15:09:32.033121+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg"
+        },
+        {
+          "article_id": "art_f4b4c23caf96a7a20a0d",
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+          "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
+          "summary": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-30T09:10:03+00:00",
+          "fetched_at": "2026-12-30T15:09:32.908478+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_46011a56f68c71899030",
-          "url": "https://baijiahao.baidu.com/s?id=1885886936646980732",
-          "canonical_url": "https://baijiahao.baidu.com/s?id=1885886936646980732",
-          "title": "临近午盘 ， 直线拉升 ！ 利好消息 ， 突袭多个赛道",
-          "summary": "",
-          "source": "baijiahao.baidu.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-29T06:30:00+00:00",
-          "fetched_at": "2026-12-30T06:24:28.414446+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
+          "article_id": "art_247778ac84d992b76f90",
+          "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-top-1022-rdf",
+          "title": "Russia attacks Kyiv ahead of New Year ceasefire",
+          "summary": "Russia struck the Ukrainian capital of Kyiv shortly after midnight. Three people were hurt, hours before a US-brokered two-day truce is set to start. One person was killed in the neighboring city of Boryspil.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-30T03:36:00+00:00",
+          "fetched_at": "2026-12-30T15:09:32.573337+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
           "image_url": null
-        },
-        {
-          "article_id": "art_780cd357c66fbaf7786b",
-          "url": "https://www.stcn.com/article/detail/4399749.html",
-          "canonical_url": "https://www.stcn.com/article/detail/4399749.html",
-          "title": "临近午盘 ， 直线拉升 ！ 利好消息 ， 突袭多个赛道",
-          "summary": "",
-          "source": "stcn.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-29T06:00:00+00:00",
-          "fetched_at": "2026-12-30T06:24:28.413987+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_39527f1cc02e17fd2ad3",
-          "url": "https://finance.ifeng.com/c/8zFP0nlXOSm",
-          "canonical_url": "https://finance.ifeng.com/c/8zFP0nlXOSm",
-          "title": "临近午盘 ， 直线拉升 ， 利好消息突袭多个赛道",
-          "summary": "",
-          "source": "finance.ifeng.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-29T05:45:00+00:00",
-          "fetched_at": "2026-12-30T06:24:28.413793+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": "https://x0.ifengimg.com/ucms/2026_01/71E186A9E571E8A05B4FA0AD5EADB607C161A7C5_size14_w673_h379.webp"
-        },
-        {
-          "article_id": "art_4073efe634e1f16d0c41",
-          "url": "https://sc.stock.cnfol.com/shichangceping/20261229/32456476.shtml",
-          "canonical_url": "https://sc.stock.cnfol.com/shichangceping/20261229/32456476.shtml",
-          "title": "临近午盘 ， 直线拉升 ！ 利好消息 ， 突袭多个赛道 _ 市场测评 _ 市场 _ 中金在线",
-          "summary": "",
-          "source": "sc.stock.cnfol.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-29T05:45:00+00:00",
-          "fetched_at": "2026-12-30T06:24:28.413927+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": "https://images.cnfol.com/wx.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_a2b3a484d169c8cf3cea",
-      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+      "event_id": "evt_72cd770c9d614c66a364",
+      "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
+      "category": "社会突发",
+      "score": 76.2,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 20.0,
+        "credibility": 9.8,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-30T07:18:00+00:00",
+      "last_updated": "2026-12-30T12:49:36+00:00",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "eight",
+        "police",
+        "leverkusen",
+        "collapse",
+        "killed",
+        "resident",
+        "explosion",
+        "german"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的社会突发事件为“German police suspect Leverkusen explosion that killed eight was deliberate”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "participants": [
+          "German",
+          "Leverkusen",
+          "Resident"
+        ],
+        "latest_progress": [
+          "12月30日 12:49 UTC，Al Jazeera报道：“German police suspect Leverkusen explosion that killed eight was deliberate”。",
+          "12月30日 11:30 UTC，BBC World报道：“Resident investigated after eight killed in German building collapse”。",
+          "12月30日 07:18 UTC，DW Top Stories报道：“Leverkusen collapse kills eight as police investigate blast”。"
+        ],
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "watch_indicators": [
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_31c5186b39ac6d95a1e0",
+          "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
+          "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
+          "summary": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-30T12:49:36+00:00",
+          "fetched_at": "2026-12-30T15:09:32.907278+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_5e385152fa615b93f641",
+          "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_campaign=rss&at_medium=RSS",
+          "title": "Resident investigated after eight killed in German building collapse",
+          "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-30T11:30:30+00:00",
+          "fetched_at": "2026-12-30T15:09:32.033812+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a385/live/abb62910-0430-11f2-867a-3f6d23f2a099.jpg"
+        },
+        {
+          "article_id": "art_4f0f28ac6df4e5e3fda2",
+          "url": "https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217?maca=en-rss-en-top-1022-rdf",
+          "title": "Leverkusen collapse kills eight as police investigate blast",
+          "summary": "The death toll following the collapse of a house in Leverkusen has risen to eight. Police said a resident may have deliberately caused an explosion at the site.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-30T07:18:00+00:00",
+          "fetched_at": "2026-12-30T15:09:32.573252+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_f766f298633578e43b16",
+      "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
       "category": "军事安全",
-      "score": 70.5,
+      "score": 69.4,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 19.6,
+        "recency": 18.4,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-29T23:24:49+00:00",
-      "last_updated": "2026-12-30T03:36:00+00:00",
+      "first_seen": "2026-12-30T07:42:00+00:00",
+      "last_updated": "2026-12-30T10:53:25+00:00",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -407,28 +404,27 @@
         "Middle East"
       ],
       "keywords": [
-        "russia",
-        "year",
-        "kyiv",
-        "before",
-        "truce",
-        "zelenskyy",
-        "warns",
-        "planning"
+        "return",
+        "bangladesh",
+        "india",
+        "hasina's",
+        "sheikh",
+        "spar",
+        "bid",
+        "exiled"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Zelenskyy warns Russia planning significant New Year’s Eve missile attack”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Bangladesh launches security crackdown after Sheikh Hasina’s failed return”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Russia",
-          "Kyiv",
-          "New Year",
-          "Zelenskyy",
-          "Eve"
+          "Bangladesh",
+          "Sheikh Hasina",
+          "India",
+          "Hasina"
         ],
         "latest_progress": [
-          "12月30日 03:36 UTC，DW Top Stories报道：“Russia attacks Kyiv ahead of New Year ceasefire”。",
-          "12月29日 23:24 UTC，Al Jazeera报道：“Zelenskyy warns Russia planning significant New Year’s Eve missile attack”。"
+          "12月30日 10:53 UTC，Al Jazeera报道：“Bangladesh launches security crackdown after Sheikh Hasina’s failed return”。",
+          "12月30日 07:42 UTC，DW Top Stories报道：“India, Bangladesh spar over Hasina's bid to return”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -441,53 +437,53 @@
       },
       "articles": [
         {
-          "article_id": "art_247778ac84d992b76f90",
-          "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-top-1022-rdf",
-          "title": "Russia attacks Kyiv ahead of New Year ceasefire",
-          "summary": "Russia struck the Ukrainian capital of Kyiv shortly after midnight. Three people were hurt, hours before a US-brokered two-day truce is set to start. One person was killed in the neighboring city of Boryspil.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-30T03:36:00+00:00",
-          "fetched_at": "2026-12-30T06:24:30.771679+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_97d3a714470f6f52452f",
-          "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-          "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-          "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+          "article_id": "art_4be619f802a14a93043e",
+          "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+          "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+          "summary": "Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-29T23:24:49+00:00",
-          "fetched_at": "2026-12-30T06:24:31.089461+00:00",
+          "published_at": "2026-12-30T10:53:25+00:00",
+          "fetched_at": "2026-12-30T15:09:32.908057+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_3b990911d032c00c3866",
+          "url": "https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117?maca=en-rss-en-top-1022-rdf",
+          "title": "India, Bangladesh spar over Hasina's bid to return",
+          "summary": "Exiled Bangladeshi Prime Minister Sheikh Hasina's attempt to return to Dhaka has further strained tensions between India and Bangladesh.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-30T07:42:00+00:00",
+          "fetched_at": "2026-12-30T15:09:32.573079+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
           "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_86a47734e76b273deb41",
-      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-      "category": "军事安全",
-      "score": 69.3,
+      "event_id": "evt_3cac225744fa398bf8cb",
+      "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+      "category": "国际政治",
+      "score": 66.3,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 21.9,
+        "recency": 19.6,
         "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 1.5
+        "impact": 11.0,
+        "velocity": 2.8
       },
-      "first_seen": "2026-12-29T09:44:45+00:00",
-      "last_updated": "2026-12-30T06:20:15+00:00",
+      "first_seen": "2026-12-30T01:33:11+00:00",
+      "last_updated": "2026-12-30T12:19:32+00:00",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -499,28 +495,209 @@
         "North America"
       ],
       "keywords": [
+        "meeting",
+        "allies",
         "cuba",
-        "criticism",
-        "strike",
-        "international",
-        "draws",
-        "global",
-        "attack",
-        "drawing"
+        "distance",
+        "between",
+        "european",
+        "trump",
+        "latin"
       ],
       "analysis": {
-        "what_happened": "据BBC World、NPR World等来源的2篇报道，当前关注的军事安全事件为“Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、NPR World等来源的2篇报道，当前关注的国际政治事件为“Cuba backlash at UN meeting puts distance between US and European allies”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Trump",
+          "Cuba",
+          "Latin American",
+          "UN",
+          "US",
+          "European"
+        ],
+        "latest_progress": [
+          "12月30日 12:19 UTC，NPR World报道：“Trump promises a 'free Cuba' at meeting of Latin American allies”。",
+          "12月30日 01:33 UTC，BBC World报道：“Cuba backlash at UN meeting puts distance between US and European allies”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_73e7c353a990d0bb14de",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+          "canonical_url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+          "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-30T12:19:32+00:00",
+          "fetched_at": "2026-12-30T15:09:32.749421+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_e1598f01edd109db6c39",
+          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_campaign=rss&at_medium=RSS",
+          "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+          "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-30T01:33:11+00:00",
+          "fetched_at": "2026-12-30T15:09:32.035389+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f0b/live/5879ab60-0420-11f2-b462-6bbda1ac84cb.png"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_5f4aa6571d145f3d068f",
+      "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+      "category": "国际政治",
+      "score": 62.6,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.9,
+        "credibility": 9.5,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-30T12:02:58+00:00",
+      "last_updated": "2026-12-30T12:46:19+00:00",
+      "source_count": 1,
+      "article_count": 2,
+      "sources": [
+        "NPR World"
+      ],
+      "regions": [
+        "North America"
+      ],
+      "keywords": [
+        "trump's",
+        "cuba's",
+        "drone",
+        "experts",
+        "lawmakers",
+        "threat",
+        "projects",
+        "challenge"
+      ],
+      "analysis": {
+        "what_happened": "据NPR World等来源的2篇报道，当前关注的国际政治事件为“Experts challenge Trump's claims about Cuba's drone program after U.S. strike”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Lawmakers",
+          "Cuba",
+          "And",
+          "Trump",
+          "Experts"
+        ],
+        "latest_progress": [
+          "12月30日 12:46 UTC，NPR World报道：“Lawmakers question Cuba's drone threat. And, Trump's D.C. projects”。",
+          "12月30日 12:02 UTC，NPR World报道：“Experts challenge Trump's claims about Cuba's drone program after U.S. strike”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_670d60b1ce4a2d5e9e74",
+          "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+          "canonical_url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+          "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+          "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-30T12:46:19+00:00",
+          "fetched_at": "2026-12-30T15:09:32.749284+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_c9a3f767e901e2c61ea2",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+          "canonical_url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+          "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+          "summary": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-30T12:02:58+00:00",
+          "fetched_at": "2026-12-30T15:09:32.749540+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_f871e1bda7201306f573",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "category": "军事安全",
+      "score": 62.3,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 2.5,
+        "recency": 16.0,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 2.9
+      },
+      "first_seen": "2026-12-29T21:04:00+00:00",
+      "last_updated": "2026-12-30T07:34:28+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "cuba",
+        "trump",
+        "attack",
+        "international",
+        "attacking",
+        "trying",
+        "achieve",
+        "opened"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Trump says US talking to Cuba 'on daily basis' after strikes”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
           "Trump",
-          "Iran",
-          "Cuba",
           "US",
-          "UN"
+          "Cuba",
+          "By"
         ],
         "latest_progress": [
-          "12月30日 06:20 UTC，BBC World报道：“Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN”。",
-          "12月29日 09:44 UTC，NPR World报道：“U.S. strike on Cuba draws global criticism”。"
+          "12月30日 07:34 UTC，BBC World报道：“Trump says US talking to Cuba 'on daily basis' after strikes”。",
+          "12月29日 21:04 UTC，DW Top Stories报道：“By attacking Cuba, what is Trump trying to achieve?”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -536,226 +713,27 @@
           "article_id": "art_e19afed896f8a6445b19",
           "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_campaign=rss&at_medium=RSS",
-          "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-          "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+          "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+          "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-30T06:20:15+00:00",
-          "fetched_at": "2026-12-30T06:24:28.527787+00:00",
+          "published_at": "2026-12-30T07:34:28+00:00",
+          "fetched_at": "2026-12-30T15:09:32.032800+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4135/live/e883eea0-044d-11f2-857b-116d6e26972c.jpg"
         },
         {
-          "article_id": "art_0ce6e8db7a6efb187fda",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
-          "canonical_url": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
-          "title": "U.S. strike on Cuba draws global criticism",
-          "summary": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-29T09:44:45+00:00",
-          "fetched_at": "2026-12-30T06:24:30.961291+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_fc6244b84ddd1d64cdf1",
-      "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-      "category": "军事安全",
-      "score": 69.2,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.2,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-29T23:44:52+00:00",
-      "last_updated": "2026-12-30T05:30:00+00:00",
-      "source_count": 1,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "rubio",
-        "cuba",
-        "holding",
-        "talks",
-        "strikes",
-        "trump",
-        "roles",
-        "marco"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的3篇报道，当前关注的军事安全事件为“US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "US",
-          "Cuba",
-          "Trump",
-          "Rubio",
-          "Cuban",
-          "What",
-          "Marco Rubio",
-          "Pete Hegseth"
-        ],
-        "latest_progress": [
-          "12月30日 05:30 UTC，Al Jazeera报道：“US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders”。",
-          "12月30日 02:59 UTC，Al Jazeera报道：“Trump says Rubio holding daily talks with Cuba after US strikes”。",
-          "12月29日 23:44 UTC，Al Jazeera报道：“What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_50209c78652898e93bb7",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
-          "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-          "summary": "Cuba denies holding talks with the US and rejects Trump's claims that it has been developing offensive weapons.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-30T05:30:00+00:00",
-          "fetched_at": "2026-12-30T06:24:31.087630+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_6b6f6d22e6add514a96e",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
-          "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
-          "summary": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-30T02:59:33+00:00",
-          "fetched_at": "2026-12-30T06:24:31.088101+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_2d45e7059b43419cbacf",
-          "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
-          "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-          "summary": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-29T23:44:52+00:00",
-          "fetched_at": "2026-12-30T06:24:31.089233+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_76a8f9b4603420f3d420",
-      "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
-      "category": "国际政治",
-      "score": 67.6,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 18.6,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-29T21:22:00+00:00",
-      "last_updated": "2026-12-30T02:19:40+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "presidential",
-        "candidate",
-        "ruling",
-        "nigerian",
-        "election",
-        "nigeria",
-        "adc",
-        "appeals"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Nigerian presidential candidate pledges to restore fuel subsidies”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Nigerian",
-          "Nigeria",
-          "ADC"
-        ],
-        "latest_progress": [
-          "12月30日 02:19 UTC，Al Jazeera报道：“Nigerian presidential candidate pledges to restore fuel subsidies”。",
-          "12月29日 21:22 UTC，DW Top Stories报道：“Nigeria: ADC appeals ruling against presidential candidate”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_bd60d650225b1c58ce25",
-          "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
-          "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
-          "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-30T02:19:40+00:00",
-          "fetched_at": "2026-12-30T06:24:31.088328+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_e33519d032e1dd29acc2",
-          "url": "https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-top-1022-rdf",
-          "title": "Nigeria: ADC appeals ruling against presidential candidate",
-          "summary": "A leading Nigerian opposition party has urged the country's Supreme Court to ignore a ruling threatening its candidate for the 2027 presidential election.",
+          "article_id": "art_833e4f4df69ccd2b4f9c",
+          "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-top-1022-rdf",
+          "title": "By attacking Cuba, what is Trump trying to achieve?",
+          "summary": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-29T21:22:00+00:00",
-          "fetched_at": "2026-12-30T06:24:30.771909+00:00",
+          "published_at": "2026-12-29T21:04:00+00:00",
+          "fetched_at": "2026-12-30T15:09:32.573590+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -764,125 +742,21 @@
       ]
     },
     {
-      "event_id": "evt_c05a1eed1ca5916fe653",
-      "title": "美国对古巴动武 ， 金融市场为何反应冷淡 _ 东方财富网",
-      "category": "经济金融",
-      "score": 63.2,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 17.6,
-        "credibility": 7.5,
-        "impact": 11.7,
-        "velocity": 2.9
-      },
-      "first_seen": "2026-12-29T09:15:00+00:00",
-      "last_updated": "2026-12-30T01:00:00+00:00",
-      "source_count": 2,
-      "article_count": 3,
-      "sources": [
-        "baijiahao.baidu.com",
-        "finance.eastmoney.com"
-      ],
-      "regions": [
-        "China"
-      ],
-      "keywords": [
-        "美国",
-        "古巴",
-        "国打",
-        "打古",
-        "黄金",
-        "金为",
-        "为啥",
-        "啥跌"
-      ],
-      "analysis": {
-        "what_happened": "据baijiahao.baidu.com、finance.eastmoney.com等来源的3篇报道，当前关注的经济金融事件为“美国对古巴动武 ， 金融市场为何反应冷淡 _ 东方财富网”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
-        "participants": [
-          "baijiahao.baidu.com",
-          "finance.eastmoney.com"
-        ],
-        "latest_progress": [
-          "12月30日 01:00 UTC，baijiahao.baidu.com报道：“美国打古巴 ， 黄金为啥跌了”。",
-          "12月29日 13:45 UTC，finance.eastmoney.com报道：“美国对古巴动武 ， 金融市场为何反应冷淡 _ 东方财富网”。",
-          "12月29日 09:15 UTC，finance.eastmoney.com报道：“美国打古巴 ， 黄金为啥跌了 _ 东方财富网”。"
-        ],
-        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
-        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
-        "watch_indicators": [
-          "央行与财政部门表态",
-          "通胀和就业数据",
-          "利率、汇率与资金流向"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_7a0ebbafcf98d54310b4",
-          "url": "https://baijiahao.baidu.com/s?id=1885922596122465359",
-          "canonical_url": "https://baijiahao.baidu.com/s?id=1885922596122465359",
-          "title": "美国打古巴 ， 黄金为啥跌了",
-          "summary": "",
-          "source": "baijiahao.baidu.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T01:00:00+00:00",
-          "fetched_at": "2026-12-30T06:23:11.415325+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_7864e39cdf094e5ed338",
-          "url": "https://finance.eastmoney.com/a/202612293966986585.html",
-          "canonical_url": "https://finance.eastmoney.com/a/202612293966986585.html",
-          "title": "美国对古巴动武 ， 金融市场为何反应冷淡 _ 东方财富网",
-          "summary": "",
-          "source": "finance.eastmoney.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-29T13:45:00+00:00",
-          "fetched_at": "2026-12-30T06:23:11.415453+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_e4647a94ccde9c837616",
-          "url": "https://finance.eastmoney.com/a/202612293966827783.html",
-          "canonical_url": "https://finance.eastmoney.com/a/202612293966827783.html",
-          "title": "美国打古巴 ， 黄金为啥跌了 _ 东方财富网",
-          "summary": "",
-          "source": "finance.eastmoney.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-29T09:15:00+00:00",
-          "fetched_at": "2026-12-30T06:23:11.415391+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_12730307c07f9980b4ff",
-      "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+      "event_id": "evt_52dfd453e34c15f5891d",
+      "title": "Tourist bypasses security and parachutes from Tower of Pisa",
       "category": "军事安全",
-      "score": 62.5,
+      "score": 62.1,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 21.4,
+        "recency": 21.0,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-30T05:46:39+00:00",
-      "last_updated": "2026-12-30T05:46:39+00:00",
+      "first_seen": "2026-12-30T14:05:55+00:00",
+      "last_updated": "2026-12-30T14:05:55+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
@@ -892,24 +766,25 @@
         "Middle East"
       ],
       "keywords": [
-        "drones",
-        "sudan",
-        "year",
-        "war",
-        "numbers",
-        "displacement",
-        "hunger",
-        "cause"
+        "tower",
+        "pisa",
+        "tourist",
+        "bypasses",
+        "security",
+        "parachutes",
+        "man",
+        "used"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Sudan’s year of war in numbers: Drones, displacement and hunger”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Tourist bypasses security and parachutes from Tower of Pisa”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Sudan",
-          "Drones"
+          "Tourist",
+          "Tower",
+          "Pisa"
         ],
         "latest_progress": [
-          "12月30日 05:46 UTC，Al Jazeera报道：“Sudan’s year of war in numbers: Drones, displacement and hunger”。"
+          "12月30日 14:05 UTC，Al Jazeera报道：“Tourist bypasses security and parachutes from Tower of Pisa”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -922,15 +797,15 @@
       },
       "articles": [
         {
-          "article_id": "art_c28432f95a27cbed567d",
-          "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
-          "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-          "summary": "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid.",
+          "article_id": "art_9dab3a805fef372cac7a",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
+          "title": "Tourist bypasses security and parachutes from Tower of Pisa",
+          "summary": "A man used a standard admission ticket to enter the Leaning Tower of Pisa before",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-30T05:46:39+00:00",
-          "fetched_at": "2026-12-30T06:24:31.087344+00:00",
+          "published_at": "2026-12-30T14:05:55+00:00",
+          "fetched_at": "2026-12-30T15:09:32.906331+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -939,90 +814,145 @@
       ]
     },
     {
-      "event_id": "evt_6cda920e3fef6d1b302e",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "category": "国际政治",
-      "score": 62.4,
+      "event_id": "evt_20035f4a077b5593705f",
+      "title": "Trump has 'strong feeling' Putin wants to end war in Ukraine",
+      "category": "军事安全",
+      "score": 62.0,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
+        "coverage": 6.9,
+        "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 18.4,
-        "credibility": 9.8,
-        "impact": 11.0,
-        "velocity": 2.5
+        "recency": 21.4,
+        "credibility": 9.5,
+        "impact": 13.0,
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-29T14:14:00+00:00",
-      "last_updated": "2026-12-30T02:07:07+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-30T14:33:00+00:00",
+      "last_updated": "2026-12-30T14:33:00+00:00",
+      "source_count": 1,
+      "article_count": 1,
       "sources": [
-        "BBC World",
         "DW Top Stories"
       ],
       "regions": [
         "Europe"
       ],
       "keywords": [
-        "mongolia's",
-        "buddhist",
-        "publicly",
-        "dalai",
-        "lama",
-        "year-old",
-        "takes",
-        "highest"
+        "trump",
+        "war",
+        "ukraine",
+        "strong",
+        "feeling'",
+        "putin",
+        "wants",
+        "end"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Eleven-year-old becomes Mongolia's top Buddhist leader”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的军事安全事件为“Trump has 'strong feeling' Putin wants to end war in Ukraine”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Eleven",
-          "Mongolia",
-          "Buddhist"
+          "Trump",
+          "Putin",
+          "Ukraine"
         ],
         "latest_progress": [
-          "12月30日 02:07 UTC，BBC World报道：“Eleven-year-old becomes Mongolia's top Buddhist leader”。",
-          "12月29日 14:14 UTC，DW Top Stories报道：“An 11-year-old takes Mongolia's highest Buddhist throne”。"
+          "12月30日 14:33 UTC，DW Top Stories报道：“Trump has 'strong feeling' Putin wants to end war in Ukraine”。"
         ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
         "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_161392b6d057499e2fb7",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_campaign=rss&at_medium=RSS",
-          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-          "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-30T02:07:07+00:00",
-          "fetched_at": "2026-12-30T06:24:28.528799+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg"
-        },
-        {
-          "article_id": "art_6fcf3e907363c8e58227",
-          "url": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-top-1022-rdf",
-          "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
-          "summary": "Publicly identified only as A. Altannar, the boy was born in the United States. His recognition by the Dalai Lama carries diplomatic sensitivities for neighboring China.",
+          "article_id": "art_8cfa433c8af75aa328af",
+          "url": "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-top-1022-rdf",
+          "title": "Trump has 'strong feeling' Putin wants to end war in Ukraine",
+          "summary": "Ahead of a planned two-day holiday truce, Ukraine and Russia have exchanged heavy strikes — and hundreds of prisoners. And US President Trump says he has spoken to his Russian counterpart about the war.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-29T14:14:00+00:00",
-          "fetched_at": "2026-12-30T06:24:30.772695+00:00",
+          "published_at": "2026-12-30T14:33:00+00:00",
+          "fetched_at": "2026-12-30T15:09:32.571882+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1d3760183e4f28ae0302",
+      "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
+      "category": "社会突发",
+      "score": 60.0,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.3,
+        "credibility": 10.0,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-30T13:10:22+00:00",
+      "last_updated": "2026-12-30T13:10:22+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "diogenes",
+        "santos",
+        "goalkeeper",
+        "dies",
+        "aged",
+        "speedboat",
+        "accident",
+        "brazil"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的社会突发事件为“Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "participants": [
+          "Santos",
+          "Diogenes",
+          "Brazil"
+        ],
+        "latest_progress": [
+          "12月30日 13:10 UTC，Al Jazeera报道：“Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil”。"
+        ],
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "watch_indicators": [
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_ffac0d09221fb3ae79c2",
+          "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
+          "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
+          "summary": "Diogenes became a regular starter in 2026, making 14 ‌league appearances during the season.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-30T13:10:22+00:00",
+          "fetched_at": "2026-12-30T15:09:32.907052+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
         }
       ]
