@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:35:13.892490+00:00",
+  "generated_at": "2026-12-31T02:42:36.068327+00:00",
   "event_count": 10,
   "run": {
     "status": "partial",
@@ -7,33 +7,32 @@
     "articles_unique": 133,
     "errors": [
       {
-        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
+        "source": "GDELT: (conflict OR election OR economy OR technolog",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
       }
     ]
   },
   "events": [
     {
-      "event_id": "evt_7fac764f1914a836eb9a",
-      "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+      "event_id": "evt_4301619ff5d3c613e901",
+      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
       "category": "军事安全",
-      "score": 79.5,
+      "score": 74.2,
       "score_breakdown": {
-        "coverage": 16.1,
-        "source_diversity": 10.8,
+        "coverage": 13.9,
+        "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 19.8,
+        "recency": 20.3,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-30T14:22:00+00:00",
-      "last_updated": "2026-12-30T21:03:27+00:00",
-      "source_count": 3,
-      "article_count": 4,
+      "first_seen": "2026-12-30T20:22:00+00:00",
+      "last_updated": "2026-12-31T00:45:45+00:00",
+      "source_count": 2,
+      "article_count": 3,
       "sources": [
         "Al Jazeera",
-        "BBC World",
         "DW Top Stories"
       ],
       "regions": [
@@ -41,31 +40,264 @@
         "Middle East"
       ],
       "keywords": [
-        "russia",
-        "ukraine",
+        "lebanon",
+        "israeli",
+        "northern",
+        "hezbollah",
+        "weapons",
         "strikes",
-        "ahead",
-        "year",
-        "ceasefire",
-        "pow",
-        "exchange"
+        "military",
+        "struck"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的4篇报道，当前关注的军事安全事件为“Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Israeli strike in Tripoli marks first attack in northern Lebanon since June”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Israeli",
+          "Syrian",
+          "Lebanon Israeli",
+          "Tripoli",
+          "Lebanon",
+          "June Israel",
+          "Hezbollah"
+        ],
+        "latest_progress": [
+          "12月31日 00:45 UTC，Al Jazeera报道：“Israeli drone strikes Syrian passenger bus in north Lebanon”。",
+          "12月30日 20:40 UTC，Al Jazeera报道：“Israeli strike in Tripoli marks first attack in northern Lebanon since June”。",
+          "12月30日 20:22 UTC，DW Top Stories报道：“Israel strikes northern Lebanon over alleged Hezbollah weapons”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_ae89bdeb7108947abc63",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+          "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+          "summary": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-31T00:45:45+00:00",
+          "fetched_at": "2026-12-31T02:42:34.647373+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_1855a4ee444138e3c241",
+          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+          "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+          "summary": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-30T20:40:36+00:00",
+          "fetched_at": "2026-12-31T02:42:34.649522+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_2e139318fb7ef13fb487",
+          "url": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-top-1022-rdf",
+          "title": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
+          "summary": "Israel's military says it struck a Hezbollah weapons shipment in a civilian vehicle in northern Lebanon. The attack follows a series of Israeli strikes that Lebanon's president called a \"dangerous escalation.\"",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-30T20:22:00+00:00",
+          "fetched_at": "2026-12-31T02:42:34.511030+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_619688816dc1558b9665",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "category": "科技AI",
+      "score": 71.2,
+      "score_breakdown": {
+        "coverage": 16.1,
+        "source_diversity": 14.4,
+        "region_diversity": 7.5,
+        "recency": 11.3,
+        "credibility": 8.6,
+        "impact": 9.8,
+        "velocity": 3.5
+      },
+      "first_seen": "2026-12-29T17:45:00+00:00",
+      "last_updated": "2026-12-30T10:47:35+00:00",
+      "source_count": 4,
+      "article_count": 4,
+      "sources": [
+        "BBC World",
+        "DW Top Stories",
+        "columbian.com",
+        "euro2day.gr"
+      ],
+      "regions": [
+        "Europe",
+        "Greece",
+        "United States"
+      ],
+      "keywords": [
+        "gemini",
+        "google",
+        "code",
+        "hacker",
+        "stolen",
+        "system",
+        "breached",
+        "stole"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World、DW Top Stories、columbian.com、euro2day.gr等来源的4篇报道，当前关注的科技AI事件为“Google says cutting-edge AI code stolen in Christmas hack”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
+        "participants": [
+          "Google",
+          "AI",
+          "Christmas",
+          "Gemini"
+        ],
+        "latest_progress": [
+          "12月30日 10:47 UTC，BBC World报道：“Google says cutting-edge AI code stolen in Christmas hack”。",
+          "12月30日 10:06 UTC，DW Top Stories报道：“Google's Gemini AI code stolen by unknown hacker”。",
+          "12月30日 00:30 UTC，columbian.com报道：“Google system breached by hacker who stole Gemini AI code”。"
+        ],
+        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
+        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
+        "watch_indicators": [
+          "产品与模型实际能力",
+          "监管与出口限制",
+          "企业资本开支和商业化数据"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_fd9910ee52fd37978c6f",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_campaign=rss&at_medium=RSS",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-30T10:47:35+00:00",
+          "fetched_at": "2026-12-31T02:42:34.321283+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg"
+        },
+        {
+          "article_id": "art_e2f90696c4743499c5d8",
+          "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-top-1022-rdf",
+          "title": "Google's Gemini AI code stolen by unknown hacker",
+          "summary": "The US firm has said it is working with the FBI to find hackers who illegally accessed its Gemini AI models. Experts have warned that this could potentially lead to an unprecedented type of cyberattack.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-30T10:06:00+00:00",
+          "fetched_at": "2026-12-31T02:42:34.512895+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_0c849502918fdbf1e74e",
+          "url": "https://www.columbian.com/news/2026/dec/29/google-system-breached-by-hacker-who-stole-gemini-ai-code/",
+          "canonical_url": "https://www.columbian.com/news/2026/dec/29/google-system-breached-by-hacker-who-stole-gemini-ai-code",
+          "title": "Google system breached by hacker who stole Gemini AI code",
+          "summary": "",
+          "source": "columbian.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-30T00:30:00+00:00",
+          "fetched_at": "2026-12-31T02:42:34.235925+00:00",
+          "language": "English",
+          "region": "United States",
+          "source_weight": 0.75,
+          "image_url": "https://www.columbian.com/wp-content/uploads/2026/12/BIZ-GOOGLE-GEMINI-HACK-FILEPIC-DMT.jpg"
+        },
+        {
+          "article_id": "art_4551a3197c891cbf0fdf",
+          "url": "https://www.euro2day.gr/news/world/article/2386901/google-haker-eklepse-ton-kodika-toy-gemini.html",
+          "canonical_url": "https://www.euro2day.gr/news/world/article/2386901/google-haker-eklepse-ton-kodika-toy-gemini.html",
+          "title": "Google : Χάκερ έκλεψε τον κώδικα του Gemini",
+          "summary": "",
+          "source": "euro2day.gr",
+          "source_type": "gdelt",
+          "published_at": "2026-12-29T17:45:00+00:00",
+          "fetched_at": "2026-12-31T02:42:34.234839+00:00",
+          "language": "Greek",
+          "region": "Greece",
+          "source_weight": 0.75,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_7fac764f1914a836eb9a",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "category": "军事安全",
+      "score": 68.6,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 7.2,
+        "region_diversity": 2.5,
+        "recency": 17.4,
+        "credibility": 9.7,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-30T14:22:00+00:00",
+      "last_updated": "2026-12-30T21:03:27+00:00",
+      "source_count": 2,
+      "article_count": 3,
+      "sources": [
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "ukraine",
+        "russia",
+        "pow",
+        "exchange",
+        "belarus",
+        "us-brokered",
+        "ahead",
+        "place"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World、DW Top Stories等来源的3篇报道，当前关注的军事安全事件为“Second 48-hour ceasefire between Ukraine and Russia takes effect”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
           "Second",
           "Ukraine",
           "Russia",
-          "Kyiv",
           "New Year",
           "POW",
           "Belarus"
         ],
         "latest_progress": [
           "12月30日 21:03 UTC，BBC World报道：“Second 48-hour ceasefire between Ukraine and Russia takes effect”。",
-          "12月30日 15:31 UTC，Al Jazeera报道：“Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire”。",
-          "12月30日 14:33 UTC，DW Top Stories报道：“Ukraine war: New Year ceasefire begins after POW swap”。"
+          "12月30日 14:33 UTC，DW Top Stories报道：“Ukraine war: New Year ceasefire begins after POW swap”。",
+          "12月30日 14:22 UTC，DW Top Stories报道：“Russia and Ukraine POW exchange underway in Belarus”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -86,26 +318,11 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-30T21:03:27+00:00",
-          "fetched_at": "2026-12-30T23:35:11.856739+00:00",
+          "fetched_at": "2026-12-31T02:42:34.318783+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
-        },
-        {
-          "article_id": "art_fda2ac14a4f3c5a67363",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-          "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-          "summary": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-30T15:31:35+00:00",
-          "fetched_at": "2026-12-30T23:35:12.843210+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
         },
         {
           "article_id": "art_ac5cd1a89f8184c8dabd",
@@ -116,7 +333,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-30T14:33:00+00:00",
-          "fetched_at": "2026-12-30T23:35:12.387599+00:00",
+          "fetched_at": "2026-12-31T02:42:34.511929+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -131,239 +348,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-30T14:22:00+00:00",
-          "fetched_at": "2026-12-30T23:35:12.387648+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_c157b5ecc09ab0c7a71f",
-      "title": "化存量防增量 更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）",
-      "category": "军事安全",
-      "score": 75.0,
-      "score_breakdown": {
-        "coverage": 17.9,
-        "source_diversity": 18.0,
-        "region_diversity": 2.5,
-        "recency": 11.0,
-        "credibility": 7.5,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-30T00:15:00+00:00",
-      "last_updated": "2026-12-30T07:00:00+00:00",
-      "source_count": 5,
-      "article_count": 5,
-      "sources": [
-        "163.com",
-        "baijiahao.baidu.com",
-        "china.qianlong.com",
-        "legaldaily.com.cn",
-        "news.qq.com"
-      ],
-      "regions": [
-        "China"
-      ],
-      "keywords": [
-        "化存",
-        "存量",
-        "量防",
-        "防增",
-        "增量",
-        "更好",
-        "好统",
-        "统筹"
-      ],
-      "analysis": {
-        "what_happened": "据163.com、baijiahao.baidu.com、china.qianlong.com、legaldaily.com.cn等来源的5篇报道，当前关注的军事安全事件为“化存量防增量 更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "163.com",
-          "baijiahao.baidu.com",
-          "china.qianlong.com",
-          "legaldaily.com.cn",
-          "news.qq.com"
-        ],
-        "latest_progress": [
-          "12月30日 07:00 UTC，china.qianlong.com报道：“化存量防增量 更好统筹发展和安全”。",
-          "12月30日 05:00 UTC，news.qq.com报道：“化存量防增量更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）”。",
-          "12月30日 02:45 UTC，163.com报道：“化存量防增量 更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_f9505dc0567707f14202",
-          "url": "https://china.qianlong.com/2026/1230/8769300.shtml",
-          "canonical_url": "https://china.qianlong.com/2026/1230/8769300.shtml",
-          "title": "化存量防增量 更好统筹发展和安全",
-          "summary": "",
-          "source": "china.qianlong.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T07:00:00+00:00",
-          "fetched_at": "2026-12-30T23:34:04.373419+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_534434288760179b331c",
-          "url": "https://news.qq.com/rain/a/20261230A044GD00",
-          "canonical_url": "https://news.qq.com/rain/a/20261230A044GD00",
-          "title": "化存量防增量更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）",
-          "summary": "",
-          "source": "news.qq.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T05:00:00+00:00",
-          "fetched_at": "2026-12-30T23:34:04.373462+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": "https://inews.gtimg.com/om_ls/Ohp9qYm0YeB813UC6prJeo0zWwUQCoVqs3DSgYIVOanx0AA_330330/0"
-        },
-        {
-          "article_id": "art_55118fd8d151b8a466f7",
-          "url": "https://www.163.com/news/article/LFCVCMG0000189FH.html",
-          "canonical_url": "https://www.163.com/news/article/LFCVCMG0000189FH.html",
-          "title": "化存量防增量 更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）",
-          "summary": "",
-          "source": "163.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T02:45:00+00:00",
-          "fetched_at": "2026-12-30T23:34:04.373368+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_446d0280f4ae8b9266fc",
-          "url": "http://www.legaldaily.com.cn/index/content/2026-12/30/content_9517427.html",
-          "canonical_url": "https://www.legaldaily.com.cn/index/content/2026-12/30/content_9517427.html",
-          "title": "化存量防增量 更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）",
-          "summary": "",
-          "source": "legaldaily.com.cn",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T02:45:00+00:00",
-          "fetched_at": "2026-12-30T23:34:04.373505+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_843edb157a4b05c6458b",
-          "url": "https://baijiahao.baidu.com/s?id=1885956371803264787",
-          "canonical_url": "https://baijiahao.baidu.com/s?id=1885956371803264787",
-          "title": "稳中求进 ， 做好2027年经济工作 ： 化存量防增量 更好统筹发展和安全",
-          "summary": "",
-          "source": "baijiahao.baidu.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T00:15:00+00:00",
-          "fetched_at": "2026-12-30T23:34:04.373265+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_4301619ff5d3c613e901",
-      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-      "category": "军事安全",
-      "score": 70.4,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 19.5,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-30T20:22:00+00:00",
-      "last_updated": "2026-12-30T20:40:36+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "northern",
-        "lebanon",
-        "hezbollah",
-        "weapons",
-        "israeli",
-        "strikes",
-        "military",
-        "shipment"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Israeli strike in Tripoli marks first attack in northern Lebanon since June”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Israeli",
-          "Tripoli",
-          "Lebanon",
-          "June Israel",
-          "Hezbollah"
-        ],
-        "latest_progress": [
-          "12月30日 20:40 UTC，Al Jazeera报道：“Israeli strike in Tripoli marks first attack in northern Lebanon since June”。",
-          "12月30日 20:22 UTC，DW Top Stories报道：“Israel strikes northern Lebanon over alleged Hezbollah weapons”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_1855a4ee444138e3c241",
-          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-          "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-          "summary": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-30T20:40:36+00:00",
-          "fetched_at": "2026-12-30T23:35:12.842157+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_2e139318fb7ef13fb487",
-          "url": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/israel-strikes-northern-lebanon-over-alleged-hezbollah-weapons/a-80322804?maca=en-rss-en-top-1022-rdf",
-          "title": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
-          "summary": "Israel's military says it struck a Hezbollah weapons shipment in a civilian vehicle in northern Lebanon. The attack follows a series of Israeli strikes that Lebanon's president called a \"dangerous escalation.\"",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-30T20:22:00+00:00",
-          "fetched_at": "2026-12-30T23:35:12.387215+00:00",
+          "fetched_at": "2026-12-31T02:42:34.512049+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -375,12 +360,12 @@
       "event_id": "evt_8bc9431c108c342a81b5",
       "title": "What reasons are US leaders giving for Cuba strikes?",
       "category": "军事安全",
-      "score": 70.3,
+      "score": 68.0,
       "score_breakdown": {
         "coverage": 13.9,
         "source_diversity": 7.2,
         "region_diversity": 2.5,
-        "recency": 18.9,
+        "recency": 16.6,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
@@ -440,7 +425,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-30T19:59:03+00:00",
-          "fetched_at": "2026-12-30T23:35:11.858036+00:00",
+          "fetched_at": "2026-12-31T02:42:34.321578+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -455,7 +440,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-30T13:29:00+00:00",
-          "fetched_at": "2026-12-30T23:35:12.387713+00:00",
+          "fetched_at": "2026-12-31T02:42:34.512180+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -470,7 +455,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-30T11:43:44+00:00",
-          "fetched_at": "2026-12-30T23:35:11.858518+00:00",
+          "fetched_at": "2026-12-31T02:42:34.322586+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -479,337 +464,188 @@
       ]
     },
     {
-      "event_id": "evt_5f4aa6571d145f3d068f",
-      "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-      "category": "国际政治",
-      "score": 68.5,
+      "event_id": "evt_4da1293d71da77ea7d59",
+      "title": "直线拉升 ！ 利好消息突袭多个赛道 _ 财经评论 ( cjpl ) 股吧 _ 东方财富网股吧",
+      "category": "经济金融",
+      "score": 66.3,
       "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 16.7,
-        "credibility": 9.7,
-        "impact": 11.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-30T12:02:58+00:00",
-      "last_updated": "2026-12-30T16:57:55+00:00",
-      "source_count": 2,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "NPR World"
-      ],
-      "regions": [
-        "Middle East",
-        "North America"
-      ],
-      "keywords": [
-        "drone",
-        "experts",
-        "trump's",
-        "cuba's",
-        "threat",
-        "claims",
-        "president",
-        "capabilities"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、NPR World等来源的3篇报道，当前关注的国际政治事件为“Cuban president says US claims of drone threat ‘completely ridiculous’”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Cuban",
-          "US",
-          "Lawmakers",
-          "Cuba",
-          "And",
-          "Trump",
-          "Experts"
-        ],
-        "latest_progress": [
-          "12月30日 16:57 UTC，Al Jazeera报道：“Cuban president says US claims of drone threat ‘completely ridiculous’”。",
-          "12月30日 12:46 UTC，NPR World报道：“Lawmakers question Cuba's drone threat. And, Trump's D.C. projects”。",
-          "12月30日 12:02 UTC，NPR World报道：“Experts challenge Trump's claims about Cuba's drone program after U.S. strike”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_5ed4e64e8baeac902cf2",
-          "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
-          "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-          "summary": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-30T16:57:55+00:00",
-          "fetched_at": "2026-12-30T23:35:12.842955+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_670d60b1ce4a2d5e9e74",
-          "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-          "canonical_url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
-          "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-          "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-30T12:46:19+00:00",
-          "fetched_at": "2026-12-30T23:35:12.651524+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_c9a3f767e901e2c61ea2",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-          "canonical_url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-          "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-          "summary": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-30T12:02:58+00:00",
-          "fetched_at": "2026-12-30T23:35:12.651654+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_6d63ad96e1457d149631",
-      "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-      "category": "国际政治",
-      "score": 63.3,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 3.6,
+        "coverage": 17.9,
+        "source_diversity": 18.0,
         "region_diversity": 2.5,
-        "recency": 20.4,
-        "credibility": 10.0,
-        "impact": 11.0,
-        "velocity": 4.7
-      },
-      "first_seen": "2026-12-30T15:25:56+00:00",
-      "last_updated": "2026-12-30T21:48:32+00:00",
-      "source_count": 1,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "ethiopia",
-        "sudan",
-        "territory",
-        "used",
-        "sudan's",
-        "foreign",
-        "minister",
-        "attacks"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的国际政治事件为“Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Sudan",
-          "UN",
-          "Ethiopia Sudan",
-          "FM",
-          "Ethiopia"
-        ],
-        "latest_progress": [
-          "12月30日 21:48 UTC，Al Jazeera报道：“Sudan presents UN with evidence of drone attacks from Ethiopia”。",
-          "12月30日 15:25 UTC，Al Jazeera报道：“Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_9a515b5dc2038d543f5f",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-          "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-          "summary": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-30T21:48:32+00:00",
-          "fetched_at": "2026-12-30T23:35:12.841824+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_b893f76ccccba76407ed",
-          "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-          "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-          "summary": "Sudan's foreign minister told Al Jazeera that they have 'neutralised' the group that attacked its border with Ethiopia.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-30T15:25:56+00:00",
-          "fetched_at": "2026-12-30T23:35:12.843279+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_edf291e1fb330619039c",
-      "title": "新闻分析丨塞尔维亚新总统面临三大任务 - 新华网",
-      "category": "国际政治",
-      "score": 62.8,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 18.6,
+        "recency": 3.6,
         "credibility": 7.5,
-        "impact": 11.0,
+        "impact": 11.7,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-30T14:15:00+00:00",
-      "last_updated": "2026-12-30T19:30:00+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-29T05:45:00+00:00",
+      "last_updated": "2026-12-29T07:30:00+00:00",
+      "source_count": 5,
+      "article_count": 5,
       "sources": [
-        "news.cn",
-        "sohu.com"
+        "baijiahao.baidu.com",
+        "finance.ifeng.com",
+        "guba.eastmoney.com",
+        "sc.stock.cnfol.com",
+        "stcn.com"
       ],
       "regions": [
         "China"
       ],
       "keywords": [
-        "塞尔",
-        "尔维",
-        "维亚",
-        "亚新",
-        "新总",
-        "总统",
-        "统面",
-        "面临"
+        "直线",
+        "线拉",
+        "拉升",
+        "利好",
+        "好消",
+        "消息",
+        "突袭",
+        "袭多"
       ],
       "analysis": {
-        "what_happened": "据news.cn、sohu.com等来源的2篇报道，当前关注的国际政治事件为“新闻分析丨塞尔维亚新总统面临三大任务 - 新华网”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据baijiahao.baidu.com、finance.ifeng.com、guba.eastmoney.com、sc.stock.cnfol.com等来源的5篇报道，当前关注的经济金融事件为“直线拉升 ！ 利好消息突袭多个赛道 _ 财经评论 ( cjpl ) 股吧 _ 东方财富网股吧”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
         "participants": [
-          "news.cn",
-          "sohu.com"
+          "baijiahao.baidu.com",
+          "finance.ifeng.com",
+          "guba.eastmoney.com",
+          "sc.stock.cnfol.com",
+          "stcn.com"
         ],
         "latest_progress": [
-          "12月30日 19:30 UTC，sohu.com报道：“塞尔维亚新总统面临三大任务”。",
-          "12月30日 14:15 UTC，news.cn报道：“新闻分析丨塞尔维亚新总统面临三大任务 - 新华网”。"
+          "12月29日 07:30 UTC，guba.eastmoney.com报道：“直线拉升 ！ 利好消息突袭多个赛道 _ 财经评论 ( cjpl ) 股吧 _ 东方财富网股吧”。",
+          "12月29日 06:30 UTC，baijiahao.baidu.com报道：“临近午盘 ， 直线拉升 ！ 利好消息 ， 突袭多个赛道”。",
+          "12月29日 06:00 UTC，stcn.com报道：“临近午盘 ， 直线拉升 ！ 利好消息 ， 突袭多个赛道”。"
         ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
+        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
         "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
+          "央行与财政部门表态",
+          "通胀和就业数据",
+          "利率、汇率与资金流向"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_44782a9017d0773055a3",
-          "url": "https://www.sohu.com/a/1122044788_121218495?edtsign=16E60A7C129F6C1D615911A93AE7D4342808B276&edtcode=t2LpbykuINx4I7go63iwYw==&scm=thor.283_14-200000.0.0-0-0-0-0.",
-          "canonical_url": "https://www.sohu.com/a/1122044788_121218495?edtcode=t2LpbykuINx4I7go63iwYw%3D%3D&edtsign=16E60A7C129F6C1D615911A93AE7D4342808B276&scm=thor.283_14-200000.0.0-0-0-0-0.",
-          "title": "塞尔维亚新总统面临三大任务",
+          "article_id": "art_bc2d2a3f8af14e69d337",
+          "url": "https://guba.eastmoney.com/o/news,cjpl,1816086255.html",
+          "canonical_url": "https://guba.eastmoney.com/o/news,cjpl,1816086255.html",
+          "title": "直线拉升 ！ 利好消息突袭多个赛道 _ 财经评论 ( cjpl ) 股吧 _ 东方财富网股吧",
           "summary": "",
-          "source": "sohu.com",
+          "source": "guba.eastmoney.com",
           "source_type": "gdelt",
-          "published_at": "2026-12-30T19:30:00+00:00",
-          "fetched_at": "2026-12-30T23:34:04.375424+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": "https://q4.itc.cn/q_70/images03/20261230/a6ce0c03db2946a19813e564f91af22a.jpeg"
-        },
-        {
-          "article_id": "art_35773450ef08685fb0af",
-          "url": "https://www.news.cn/world/20261230/2b972501bfd84bab82099bff982e1e7b/c.html",
-          "canonical_url": "https://www.news.cn/world/20261230/2b972501bfd84bab82099bff982e1e7b/c.html",
-          "title": "新闻分析丨塞尔维亚新总统面临三大任务 - 新华网",
-          "summary": "",
-          "source": "news.cn",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T14:15:00+00:00",
-          "fetched_at": "2026-12-30T23:34:04.375532+00:00",
+          "published_at": "2026-12-29T07:30:00+00:00",
+          "fetched_at": "2026-12-31T02:42:34.233946+00:00",
           "language": "Chinese",
           "region": "China",
           "source_weight": 0.75,
           "image_url": null
+        },
+        {
+          "article_id": "art_46011a56f68c71899030",
+          "url": "https://baijiahao.baidu.com/s?id=1885886936646980732",
+          "canonical_url": "https://baijiahao.baidu.com/s?id=1885886936646980732",
+          "title": "临近午盘 ， 直线拉升 ！ 利好消息 ， 突袭多个赛道",
+          "summary": "",
+          "source": "baijiahao.baidu.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-29T06:30:00+00:00",
+          "fetched_at": "2026-12-31T02:42:34.234645+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": null
+        },
+        {
+          "article_id": "art_780cd357c66fbaf7786b",
+          "url": "https://www.stcn.com/article/detail/4399749.html",
+          "canonical_url": "https://www.stcn.com/article/detail/4399749.html",
+          "title": "临近午盘 ， 直线拉升 ！ 利好消息 ， 突袭多个赛道",
+          "summary": "",
+          "source": "stcn.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-29T06:00:00+00:00",
+          "fetched_at": "2026-12-31T02:42:34.234111+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": null
+        },
+        {
+          "article_id": "art_39527f1cc02e17fd2ad3",
+          "url": "https://finance.ifeng.com/c/8zFP0nlXOSm",
+          "canonical_url": "https://finance.ifeng.com/c/8zFP0nlXOSm",
+          "title": "临近午盘 ， 直线拉升 ， 利好消息突袭多个赛道",
+          "summary": "",
+          "source": "finance.ifeng.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-29T05:45:00+00:00",
+          "fetched_at": "2026-12-31T02:42:34.233858+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": "https://x0.ifengimg.com/ucms/2026_01/71E186A9E571E8A05B4FA0AD5EADB607C161A7C5_size14_w673_h379.webp"
+        },
+        {
+          "article_id": "art_4073efe634e1f16d0c41",
+          "url": "https://sc.stock.cnfol.com/shichangceping/20261229/32456476.shtml",
+          "canonical_url": "https://sc.stock.cnfol.com/shichangceping/20261229/32456476.shtml",
+          "title": "临近午盘 ， 直线拉升 ！ 利好消息 ， 突袭多个赛道 _ 市场测评 _ 市场 _ 中金在线",
+          "summary": "",
+          "source": "sc.stock.cnfol.com",
+          "source_type": "gdelt",
+          "published_at": "2026-12-29T05:45:00+00:00",
+          "fetched_at": "2026-12-31T02:42:34.234028+00:00",
+          "language": "Chinese",
+          "region": "China",
+          "source_weight": 0.75,
+          "image_url": "https://images.cnfol.com/wx.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_d95f93e6959e37ec62cf",
-      "title": "How are Cubans reacting to the US attack on Havana?",
+      "event_id": "evt_3d0de1e761330d17ee83",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
       "category": "军事安全",
-      "score": 62.2,
+      "score": 62.3,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 21.2,
+        "recency": 21.3,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-30T22:42:02+00:00",
-      "last_updated": "2026-12-30T22:42:02+00:00",
+      "first_seen": "2026-12-31T01:52:39+00:00",
+      "last_updated": "2026-12-31T01:52:39+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
-        "Al Jazeera"
+        "BBC World"
       ],
       "regions": [
-        "Middle East"
+        "Europe"
       ],
       "keywords": [
-        "cubans",
-        "reacting",
-        "attack",
-        "havana",
-        "cuban",
-        "leaders",
-        "rally",
-        "against"
+        "australian",
+        "supermarket",
+        "giant",
+        "woolworths",
+        "cyber-attack",
+        "cost",
+        "retailer",
+        "shut"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“How are Cubans reacting to the US attack on Havana?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World等来源的1篇报道，当前关注的军事安全事件为“Australian supermarket giant Woolworths says cyber-attack cost it $647m”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Cubans",
-          "US",
-          "Havana"
+          "Australian",
+          "Woolworths"
         ],
         "latest_progress": [
-          "12月30日 22:42 UTC，Al Jazeera报道：“How are Cubans reacting to the US attack on Havana?”。"
+          "12月31日 01:52 UTC，BBC World报道：“Australian supermarket giant Woolworths says cyber-attack cost it $647m”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -822,15 +658,158 @@
       },
       "articles": [
         {
-          "article_id": "art_ae164a316013528024de",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-          "title": "How are Cubans reacting to the US attack on Havana?",
-          "summary": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
+          "article_id": "art_a28b4b3c72c0819ca15f",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_campaign=rss&at_medium=RSS",
+          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-31T01:52:39+00:00",
+          "fetched_at": "2026-12-31T02:42:34.319310+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_5166e2b5752ab0a4a7a8",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "category": "社会突发",
+      "score": 61.4,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.7,
+        "credibility": 10.0,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-31T02:19:56+00:00",
+      "last_updated": "2026-12-31T02:19:56+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "parade",
+        "first",
+        "time",
+        "california's",
+        "rose",
+        "postponed",
+        "ever",
+        "relentless"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World等来源的1篇报道，当前关注的社会突发事件为“California's Rose Parade postponed for first time ever over relentless storm”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "participants": [
+          "California",
+          "Rose Parade"
+        ],
+        "latest_progress": [
+          "12月31日 02:19 UTC，BBC World报道：“California's Rose Parade postponed for first time ever over relentless storm”。"
+        ],
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "watch_indicators": [
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_9f00d9c7f226df44a82f",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_campaign=rss&at_medium=RSS",
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-31T02:19:56+00:00",
+          "fetched_at": "2026-12-31T02:42:34.320099+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_fe5f32b950a03930ef5e",
+      "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+      "category": "军事安全",
+      "score": 61.3,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.2,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2026-12-31T00:40:46+00:00",
+      "last_updated": "2026-12-31T00:40:46+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "eltayib",
+        "hassan",
+        "killed",
+        "drone",
+        "jazeera",
+        "cameraman",
+        "attack",
+        "sudan"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Al Jazeera",
+          "Eltayib Hassan",
+          "Sudan"
+        ],
+        "latest_progress": [
+          "12月31日 00:40 UTC，Al Jazeera报道：“Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_3e78540609f9ef01aaae",
+          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+          "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+          "summary": "Al Jazeera's Hiba Morgan says Eltayib Hassan was killed in a second drone strike as colleagues tried to evacuate him.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-30T22:42:02+00:00",
-          "fetched_at": "2026-12-30T23:35:12.841750+00:00",
+          "published_at": "2026-12-31T00:40:46+00:00",
+          "fetched_at": "2026-12-31T02:42:34.647538+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -839,141 +818,146 @@
       ]
     },
     {
-      "event_id": "evt_1b22043cabf723f31f03",
-      "title": "India sets up commission to redraw country's electoral map",
-      "category": "国际政治",
-      "score": 60.3,
+      "event_id": "evt_1696da1b9348a4125eb3",
+      "title": "Why does Gadarif matter in Sudan’s war?",
+      "category": "军事安全",
+      "score": 60.8,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 21.8,
-        "credibility": 9.5,
-        "impact": 11.0,
+        "recency": 19.7,
+        "credibility": 10.0,
+        "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-30T23:19:00+00:00",
-      "last_updated": "2026-12-30T23:19:00+00:00",
+      "first_seen": "2026-12-31T00:06:23+00:00",
+      "last_updated": "2026-12-31T00:06:23+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
-        "DW Top Stories"
+        "Al Jazeera"
       ],
       "regions": [
-        "Europe"
+        "Middle East"
       ],
       "keywords": [
-        "commission",
-        "electoral",
-        "would",
-        "india",
-        "sets",
-        "redraw",
-        "country's",
-        "map"
+        "gadarif",
+        "does",
+        "matter",
+        "sudan",
+        "war",
+        "farms",
+        "grain",
+        "reserves"
       ],
       "analysis": {
-        "what_happened": "据DW Top Stories等来源的1篇报道，当前关注的国际政治事件为“India sets up commission to redraw country's electoral map”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Why does Gadarif matter in Sudan’s war?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "India"
+          "Why",
+          "Gadarif",
+          "Sudan"
         ],
         "latest_progress": [
-          "12月30日 23:19 UTC，DW Top Stories报道：“India sets up commission to redraw country's electoral map”。"
+          "12月31日 00:06 UTC，Al Jazeera报道：“Why does Gadarif matter in Sudan’s war?”。"
         ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
         "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_b1af4e313cc8d8ca211e",
-          "url": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-top-1022-rdf",
-          "title": "India sets up commission to redraw country's electoral map",
-          "summary": "The new commission is tasked with a major electoral overhaul that would also expand India's parliament and pave the way for more female lawmakers. But opposition parties fear the move would will benefit the ruling BJP.",
-          "source": "DW Top Stories",
+          "article_id": "art_fcb5976841de1b84f3e9",
+          "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+          "title": "Why does Gadarif matter in Sudan’s war?",
+          "summary": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-30T23:19:00+00:00",
-          "fetched_at": "2026-12-30T23:35:12.387019+00:00",
+          "published_at": "2026-12-31T00:06:23+00:00",
+          "fetched_at": "2026-12-31T02:42:34.647867+00:00",
           "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_953ac4128718388625fa",
-      "title": "Cuban dissidents and human rights groups say government is cracking down",
-      "category": "国际政治",
-      "score": 60.2,
+      "event_id": "evt_05ccaf7793db8acd58df",
+      "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      "category": "军事安全",
+      "score": 60.7,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 21.6,
-        "credibility": 9.5,
-        "impact": 11.0,
+        "recency": 19.7,
+        "credibility": 10.0,
+        "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-30T23:11:23+00:00",
-      "last_updated": "2026-12-30T23:11:23+00:00",
+      "first_seen": "2026-12-31T00:00:00+00:00",
+      "last_updated": "2026-12-31T00:00:00+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
-        "NPR World"
+        "Al Jazeera"
       ],
       "regions": [
-        "North America"
+        "Middle East"
       ],
       "keywords": [
-        "president",
-        "not",
-        "cuban",
-        "dissidents",
-        "human",
-        "rights",
-        "groups",
-        "say"
+        "iran",
+        "more",
+        "tankers",
+        "catch",
+        "fire",
+        "hitting",
+        "strait",
+        "hormuz"
       ],
       "analysis": {
-        "what_happened": "据NPR World等来源的1篇报道，当前关注的国际政治事件为“Cuban dissidents and human rights groups say government is cracking down”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Iran war live: More tankers catch fire after hitting Strait of Hormuz mines”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Cuban"
+          "Iran",
+          "More",
+          "Strait",
+          "Hormuz"
         ],
         "latest_progress": [
-          "12月30日 23:11 UTC，NPR World报道：“Cuban dissidents and human rights groups say government is cracking down”。"
+          "12月31日 00:00 UTC，Al Jazeera报道：“Iran war live: More tankers catch fire after hitting Strait of Hormuz mines”。"
         ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
         "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_e661609574dabe77bb97",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down",
-          "canonical_url": "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down",
-          "title": "Cuban dissidents and human rights groups say government is cracking down",
-          "summary": "Cuba's President says his country would not \"kneel before the empire,\" while President Trump says the U.S. is not done with with Cuba and the communist nation will \"be free soon.\"",
-          "source": "NPR World",
+          "article_id": "art_38fd1d6129163e212960",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+          "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+          "summary": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-30T23:11:23+00:00",
-          "fetched_at": "2026-12-30T23:35:12.651360+00:00",
+          "published_at": "2026-12-31T00:00:00+00:00",
+          "fetched_at": "2026-12-31T02:42:34.648162+00:00",
           "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
+          "region": "Middle East",
+          "source_weight": 1.0,
           "image_url": null
         }
       ]
