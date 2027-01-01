@@ -1,168 +1,38 @@
 {
-  "generated_at": "2026-12-31T18:44:49.550256+00:00",
+  "generated_at": "2027-01-01T00:35:08.845196+00:00",
   "event_count": 10,
   "run": {
-    "status": "success",
-    "articles_fetched": 190,
-    "articles_unique": 190,
-    "errors": []
+    "status": "partial",
+    "articles_fetched": 93,
+    "articles_unique": 93,
+    "errors": [
+      {
+        "source": "GDELT: (conflict OR election OR economy OR technolog",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
+      },
+      {
+        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
+      }
+    ]
   },
   "events": [
-    {
-      "event_id": "evt_4670d10febae31533b8d",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "category": "军事安全",
-      "score": 87.3,
-      "score_breakdown": {
-        "coverage": 17.9,
-        "source_diversity": 14.4,
-        "region_diversity": 7.5,
-        "recency": 19.7,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2026-12-31T09:56:52+00:00",
-      "last_updated": "2026-12-31T16:05:31+00:00",
-      "source_count": 4,
-      "article_count": 5,
-      "sources": [
-        "Al Jazeera",
-        "BBC World",
-        "DW Top Stories",
-        "NPR World"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East",
-        "North America"
-      ],
-      "keywords": [
-        "russia",
-        "ukraine",
-        "ceasefire",
-        "swap",
-        "prisoners",
-        "exchange",
-        "year",
-        "hour"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的5篇报道，当前关注的军事安全事件为“Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Russia",
-          "Ukraine",
-          "New Year"
-        ],
-        "latest_progress": [
-          "12月31日 16:05 UTC，Al Jazeera报道：“Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners”。",
-          "12月31日 16:03 UTC，Al Jazeera报道：“700 prisoners freed in final Russia-Ukraine exchange of 2026”。",
-          "12月31日 14:55 UTC，BBC World报道：“Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_6dbeace4fd83ddef6b42",
-          "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-          "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-          "summary": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-31T16:05:31+00:00",
-          "fetched_at": "2026-12-31T18:44:47.870697+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_8d27ab363d58d524faba",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-          "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-          "summary": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-31T16:03:24+00:00",
-          "fetched_at": "2026-12-31T18:44:47.870767+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_872e981fe6d7a35aa83d",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_campaign=rss&at_medium=RSS",
-          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-          "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-31T14:55:56+00:00",
-          "fetched_at": "2026-12-31T18:44:46.865947+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
-        },
-        {
-          "article_id": "art_066c346d410de7ce3a53",
-          "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-top-1022-rdf",
-          "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
-          "summary": "Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-31T12:27:00+00:00",
-          "fetched_at": "2026-12-31T18:44:47.494468+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_656201c909004f1de4b6",
-          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-          "canonical_url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-          "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-31T09:56:52+00:00",
-          "fetched_at": "2026-12-31T18:44:47.709432+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
     {
       "event_id": "evt_d41a1c200cefb7b9326e",
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "category": "国际政治",
-      "score": 85.0,
+      "score": 82.4,
       "score_breakdown": {
         "coverage": 16.1,
         "source_diversity": 14.4,
         "region_diversity": 7.5,
-        "recency": 21.2,
+        "recency": 18.5,
         "credibility": 9.8,
         "impact": 11.0,
         "velocity": 5.0
       },
       "first_seen": "2026-12-31T09:38:00+00:00",
-      "last_updated": "2026-12-31T17:53:40+00:00",
+      "last_updated": "2026-12-31T20:28:53+00:00",
       "source_count": 4,
       "article_count": 4,
       "sources": [
@@ -181,25 +51,25 @@
         "kashmir",
         "village",
         "people",
-        "least",
-        "killed",
         "dead",
-        "buries"
+        "gurez",
+        "valley",
+        "rescue"
       ],
       "analysis": {
         "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的4篇报道，当前关注的国际政治事件为“At least 31 dead and dozens missing after avalanche buries Kashmir village”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "At",
+          "Gurez",
           "Kashmir",
-          "Dozens",
-          "Kashmir India",
+          "At",
+          "India",
           "Himalayan Kashmir India",
           "Scores"
         ],
         "latest_progress": [
+          "12月31日 20:28 UTC，Al Jazeera报道：“Gurez avalanche in Kashmir region reported days after it struck”。",
           "12月31日 17:53 UTC，BBC World报道：“At least 31 dead and dozens missing after avalanche buries Kashmir village”。",
-          "12月31日 13:28 UTC，Al Jazeera报道：“Dozens killed after avalanche buries village in Kashmir”。",
           "12月31日 11:13 UTC，NPR World报道：“India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
@@ -213,6 +83,21 @@
       },
       "articles": [
         {
+          "article_id": "art_7c6c90fe68789625ea71",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+          "title": "Gurez avalanche in Kashmir region reported days after it struck",
+          "summary": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-31T20:28:53+00:00",
+          "fetched_at": "2027-01-01T00:35:07.849450+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
           "article_id": "art_be2620665f26559d7723",
           "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_campaign=rss&at_medium=RSS",
@@ -221,26 +106,11 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-31T17:53:40+00:00",
-          "fetched_at": "2026-12-31T18:44:46.865753+00:00",
+          "fetched_at": "2027-01-01T00:35:06.961282+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "article_id": "art_5eb89dd1a2801584e569",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-          "title": "Dozens killed after avalanche buries village in Kashmir",
-          "summary": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-31T13:28:38+00:00",
-          "fetched_at": "2026-12-31T18:44:47.871271+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
         },
         {
           "article_id": "art_8047d01a5a546129e630",
@@ -251,7 +121,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-31T11:13:35+00:00",
-          "fetched_at": "2026-12-31T18:44:47.709357+00:00",
+          "fetched_at": "2027-01-01T00:35:07.746341+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -266,7 +136,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-31T09:38:00+00:00",
-          "fetched_at": "2026-12-31T18:44:47.494766+00:00",
+          "fetched_at": "2027-01-01T00:35:07.648616+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -278,12 +148,12 @@
       "event_id": "evt_0f9fe3cfc8f8e5ad5b75",
       "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
       "category": "军事安全",
-      "score": 81.4,
+      "score": 76.8,
       "score_breakdown": {
         "coverage": 16.1,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 21.6,
+        "recency": 17.0,
         "credibility": 9.9,
         "impact": 13.0,
         "velocity": 5.0
@@ -344,7 +214,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2026-12-31T18:20:35+00:00",
-          "fetched_at": "2026-12-31T18:44:47.869955+00:00",
+          "fetched_at": "2027-01-01T00:35:07.850502+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -359,7 +229,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-31T15:16:36+00:00",
-          "fetched_at": "2026-12-31T18:44:46.867955+00:00",
+          "fetched_at": "2027-01-01T00:35:06.964904+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -374,7 +244,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-31T08:22:00+00:00",
-          "fetched_at": "2026-12-31T18:44:47.494876+00:00",
+          "fetched_at": "2027-01-01T00:35:07.648809+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -389,7 +259,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-31T07:20:23+00:00",
-          "fetched_at": "2026-12-31T18:44:46.866112+00:00",
+          "fetched_at": "2027-01-01T00:35:06.961788+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -398,57 +268,162 @@
       ]
     },
     {
-      "event_id": "evt_c157b5ecc09ab0c7a71f",
-      "title": "「 人民日报 」 百年变局中 ， 塑造对外开放新格局 （ 稳中求进 ， 做好2027年经济工作 ）",
-      "category": "军事安全",
-      "score": 80.8,
+      "event_id": "evt_062b3c1273dc7d31d16a",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "category": "国际政治",
+      "score": 75.3,
       "score_breakdown": {
-        "coverage": 22.0,
-        "source_diversity": 18.0,
-        "region_diversity": 2.5,
-        "recency": 13.3,
-        "credibility": 7.5,
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 21.5,
+        "credibility": 9.8,
+        "impact": 11.0,
+        "velocity": 3.3
+      },
+      "first_seen": "2026-12-31T10:23:00+00:00",
+      "last_updated": "2027-01-01T00:00:00+00:00",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "iran",
+        "strikes",
+        "against",
+        "trump",
+        "major",
+        "warns",
+        "any",
+        "foreign"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的国际政治事件为“Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Iran",
+          "Tehran",
+          "Trump",
+          "US"
+        ],
+        "latest_progress": [
+          "01月01日 00:00 UTC，Al Jazeera报道：“Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes”。",
+          "12月31日 12:33 UTC，BBC World报道：“Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes”。",
+          "12月31日 10:23 UTC，DW Top Stories报道：“Iran 'loaded, locked' against any renewed US strikes: foreign minister”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_29d8dd37c4977d3b6d1d",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+          "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+          "summary": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2027-01-01T00:00:00+00:00",
+          "fetched_at": "2027-01-01T00:35:07.848101+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_44fde1a432416f5d8b1f",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_campaign=rss&at_medium=RSS",
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-31T12:33:17+00:00",
+          "fetched_at": "2027-01-01T00:35:06.961410+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "article_id": "art_2580aae5a27702d7b017",
+          "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-top-1022-rdf",
+          "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+          "summary": "Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-31T10:23:00+00:00",
+          "fetched_at": "2027-01-01T00:35:07.648306+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_4670d10febae31533b8d",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "category": "军事安全",
+      "score": 75.1,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 18.4,
+        "credibility": 9.7,
         "impact": 13.0,
         "velocity": 4.4
       },
-      "first_seen": "2026-12-30T00:15:00+00:00",
-      "last_updated": "2026-12-31T06:45:00+00:00",
-      "source_count": 5,
-      "article_count": 9,
+      "first_seen": "2026-12-31T09:56:52+00:00",
+      "last_updated": "2026-12-31T20:15:31+00:00",
+      "source_count": 3,
+      "article_count": 3,
       "sources": [
-        "163.com",
-        "baijiahao.baidu.com",
-        "china.qianlong.com",
-        "legaldaily.com.cn",
-        "news.qq.com"
+        "BBC World",
+        "DW Top Stories",
+        "NPR World"
       ],
       "regions": [
-        "China"
+        "Europe",
+        "North America"
       ],
       "keywords": [
-        "稳中",
-        "中求",
-        "求进",
-        "做好",
-        "年经",
-        "经济",
-        "济工",
-        "工作"
+        "ukraine",
+        "ceasefire",
+        "russia",
+        "year",
+        "hour",
+        "exchange",
+        "day",
+        "set"
       ],
       "analysis": {
-        "what_happened": "据163.com、baijiahao.baidu.com、china.qianlong.com、legaldaily.com.cn等来源的9篇报道，当前关注的军事安全事件为“「 人民日报 」 百年变局中 ， 塑造对外开放新格局 （ 稳中求进 ， 做好2027年经济工作 ）”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的3篇报道，当前关注的军事安全事件为“Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "163.com",
-          "baijiahao.baidu.com",
-          "china.qianlong.com",
-          "legaldaily.com.cn",
-          "news.qq.com"
+          "Russia",
+          "Ukraine",
+          "New Year"
         ],
         "latest_progress": [
-          "12月31日 06:45 UTC，baijiahao.baidu.com报道：“百年变局中 ， 塑造对外开放新格局 （ 稳中求进 ， 做好2027年经济工作 ）”。",
-          "12月31日 06:30 UTC，baijiahao.baidu.com报道：“百年变局中 ， 塑造对外开放新格局 （ 稳中求进 ， 做好2027年经济工作 ）”。",
-          "12月31日 05:30 UTC，baijiahao.baidu.com报道：“「 人民日报 」 百年变局中 ， 塑造对外开放新格局 （ 稳中求进 ， 做好2027年经济工作 ）”。"
+          "12月31日 20:15 UTC，BBC World报道：“Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations”。",
+          "12月31日 12:27 UTC，DW Top Stories报道：“Russia, Ukraine exchange 350 POWs each in latest swap”。",
+          "12月31日 09:56 UTC，NPR World报道：“Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -461,138 +436,48 @@
       },
       "articles": [
         {
-          "article_id": "art_0a0328c6d695341ff85d",
-          "url": "https://baijiahao.baidu.com/s?id=1886068380803793684",
-          "canonical_url": "https://baijiahao.baidu.com/s?id=1886068380803793684",
-          "title": "百年变局中 ， 塑造对外开放新格局 （ 稳中求进 ， 做好2027年经济工作 ）",
-          "summary": "",
-          "source": "baijiahao.baidu.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-31T06:45:00+00:00",
-          "fetched_at": "2026-12-31T18:44:46.406727+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
+          "article_id": "art_872e981fe6d7a35aa83d",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_campaign=rss&at_medium=RSS",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-31T20:15:31+00:00",
+          "fetched_at": "2027-01-01T00:35:06.961535+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+        },
+        {
+          "article_id": "art_066c346d410de7ce3a53",
+          "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-top-1022-rdf",
+          "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
+          "summary": "Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-31T12:27:00+00:00",
+          "fetched_at": "2027-01-01T00:35:07.648112+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
           "image_url": null
         },
         {
-          "article_id": "art_9276da3707afabd603e2",
-          "url": "https://baijiahao.baidu.com/s?id=1886051604808631896",
-          "canonical_url": "https://baijiahao.baidu.com/s?id=1886051604808631896",
-          "title": "百年变局中 ， 塑造对外开放新格局 （ 稳中求进 ， 做好2027年经济工作 ）",
-          "summary": "",
-          "source": "baijiahao.baidu.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-31T06:30:00+00:00",
-          "fetched_at": "2026-12-31T18:44:46.406770+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_ee51d6a319ebee4c56c6",
-          "url": "https://baijiahao.baidu.com/s?id=1886063430368336104",
-          "canonical_url": "https://baijiahao.baidu.com/s?id=1886063430368336104",
-          "title": "「 人民日报 」 百年变局中 ， 塑造对外开放新格局 （ 稳中求进 ， 做好2027年经济工作 ）",
-          "summary": "",
-          "source": "baijiahao.baidu.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-31T05:30:00+00:00",
-          "fetched_at": "2026-12-31T18:44:46.406814+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_5d5510d8e14a25c3eec4",
-          "url": "https://baijiahao.baidu.com/s?id=1886051534719211716",
-          "canonical_url": "https://baijiahao.baidu.com/s?id=1886051534719211716",
-          "title": "百年变局中 ， 塑造对外开放新格局 （ 稳中求进 ， 做好2027年经济工作 ）",
-          "summary": "",
-          "source": "baijiahao.baidu.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-31T01:30:00+00:00",
-          "fetched_at": "2026-12-31T18:44:46.406684+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_f9505dc0567707f14202",
-          "url": "https://china.qianlong.com/2026/1230/8769300.shtml",
-          "canonical_url": "https://china.qianlong.com/2026/1230/8769300.shtml",
-          "title": "化存量防增量 更好统筹发展和安全",
-          "summary": "",
-          "source": "china.qianlong.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T07:00:00+00:00",
-          "fetched_at": "2026-12-31T18:44:39.368956+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_534434288760179b331c",
-          "url": "https://news.qq.com/rain/a/20261230A044GD00",
-          "canonical_url": "https://news.qq.com/rain/a/20261230A044GD00",
-          "title": "化存量防增量更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）",
-          "summary": "",
-          "source": "news.qq.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T05:00:00+00:00",
-          "fetched_at": "2026-12-31T18:44:39.368997+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": "https://inews.gtimg.com/om_ls/Ohp9qYm0YeB813UC6prJeo0zWwUQCoVqs3DSgYIVOanx0AA_330330/0"
-        },
-        {
-          "article_id": "art_55118fd8d151b8a466f7",
-          "url": "https://www.163.com/news/article/LFCVCMG0000189FH.html",
-          "canonical_url": "https://www.163.com/news/article/LFCVCMG0000189FH.html",
-          "title": "化存量防增量 更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）",
-          "summary": "",
-          "source": "163.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T02:45:00+00:00",
-          "fetched_at": "2026-12-31T18:44:39.368911+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_446d0280f4ae8b9266fc",
-          "url": "http://www.legaldaily.com.cn/index/content/2026-12/30/content_9517427.html",
-          "canonical_url": "https://www.legaldaily.com.cn/index/content/2026-12/30/content_9517427.html",
-          "title": "化存量防增量 更好统筹发展和安全 （ 稳中求进 ， 做好2027年经济工作 ）",
-          "summary": "",
-          "source": "legaldaily.com.cn",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T02:45:00+00:00",
-          "fetched_at": "2026-12-31T18:44:39.369053+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
-          "image_url": null
-        },
-        {
-          "article_id": "art_843edb157a4b05c6458b",
-          "url": "https://baijiahao.baidu.com/s?id=1885956371803264787",
-          "canonical_url": "https://baijiahao.baidu.com/s?id=1885956371803264787",
-          "title": "稳中求进 ， 做好2027年经济工作 ： 化存量防增量 更好统筹发展和安全",
-          "summary": "",
-          "source": "baijiahao.baidu.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-30T00:15:00+00:00",
-          "fetched_at": "2026-12-31T18:44:39.368863+00:00",
-          "language": "Chinese",
-          "region": "China",
-          "source_weight": 0.75,
+          "article_id": "art_656201c909004f1de4b6",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+          "canonical_url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-31T09:56:52+00:00",
+          "fetched_at": "2027-01-01T00:35:07.746464+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
           "image_url": null
         }
       ]
@@ -601,18 +486,18 @@
       "event_id": "evt_272e428af087dfa38251",
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
       "category": "社会突发",
-      "score": 74.7,
+      "score": 72.0,
       "score_breakdown": {
         "coverage": 13.9,
         "source_diversity": 10.8,
         "region_diversity": 5.0,
-        "recency": 18.7,
+        "recency": 17.4,
         "credibility": 9.7,
         "impact": 11.7,
-        "velocity": 5.0
+        "velocity": 3.6
       },
       "first_seen": "2026-12-31T06:20:00+00:00",
-      "last_updated": "2026-12-31T14:48:18+00:00",
+      "last_updated": "2026-12-31T18:59:27+00:00",
       "source_count": 3,
       "article_count": 3,
       "sources": [
@@ -645,7 +530,7 @@
           "Epstein California"
         ],
         "latest_progress": [
-          "12月31日 14:48 UTC，BBC World报道：“California's Rose Parade postponed for first time ever over relentless storm”。",
+          "12月31日 18:59 UTC，BBC World报道：“California's Rose Parade postponed for first time ever over relentless storm”。",
           "12月31日 12:23 UTC，NPR World报道：“California storm disrupts New Year's plans. And, missed chances to investigate Epstein”。",
           "12月31日 06:20 UTC，DW Top Stories报道：“California storm forces historic Rose Parade postponement”。"
         ],
@@ -664,11 +549,11 @@
           "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_campaign=rss&at_medium=RSS",
           "title": "California's Rose Parade postponed for first time ever over relentless storm",
-          "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+          "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-31T14:48:18+00:00",
-          "fetched_at": "2026-12-31T18:44:46.867021+00:00",
+          "published_at": "2026-12-31T18:59:27+00:00",
+          "fetched_at": "2027-01-01T00:35:06.963103+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -683,7 +568,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-31T12:23:21+00:00",
-          "fetched_at": "2026-12-31T18:44:47.709278+00:00",
+          "fetched_at": "2027-01-01T00:35:07.746199+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -698,7 +583,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-31T06:20:00+00:00",
-          "fetched_at": "2026-12-31T18:44:47.495050+00:00",
+          "fetched_at": "2027-01-01T00:35:07.649096+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -707,23 +592,113 @@
       ]
     },
     {
-      "event_id": "evt_384d7634782aa5c34cdd",
-      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+      "event_id": "evt_91f66f5f19a7fe10019f",
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
       "category": "军事安全",
-      "score": 73.9,
+      "score": 69.9,
       "score_breakdown": {
-        "coverage": 13.9,
+        "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 19.8,
-        "credibility": 10.0,
+        "recency": 19.0,
+        "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-31T10:52:37+00:00",
-      "last_updated": "2026-12-31T16:12:15+00:00",
+      "first_seen": "2026-12-31T20:46:16+00:00",
+      "last_updated": "2026-12-31T21:01:00+00:00",
       "source_count": 2,
-      "article_count": 3,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "soldiers",
+        "killed",
+        "pakistan",
+        "two",
+        "post",
+        "balochistan",
+        "border",
+        "military"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Pakistan says 23 soldiers, 45 fighters killed in two provinces”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Pakistan",
+          "Dozens",
+          "Baloch"
+        ],
+        "latest_progress": [
+          "12月31日 21:01 UTC，DW Top Stories报道：“Pakistan: Dozens killed as Baloch rebels target army post”。",
+          "12月31日 20:46 UTC，Al Jazeera报道：“Pakistan says 23 soldiers, 45 fighters killed in two provinces”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_7f81e9f1531c14c26f4c",
+          "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-top-1022-rdf",
+          "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+          "summary": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2026-12-31T21:01:00+00:00",
+          "fetched_at": "2027-01-01T00:35:07.647338+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_74c91a97599105c93d53",
+          "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+          "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+          "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2026-12-31T20:46:16+00:00",
+          "fetched_at": "2027-01-01T00:35:07.849205+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_384d7634782aa5c34cdd",
+      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "category": "军事安全",
+      "score": 68.3,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 19.2,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 2.9
+      },
+      "first_seen": "2026-12-31T10:52:37+00:00",
+      "last_updated": "2026-12-31T21:17:56+00:00",
+      "source_count": 2,
+      "article_count": 2,
       "sources": [
         "Al Jazeera",
         "BBC World"
@@ -734,25 +709,26 @@
       ],
       "keywords": [
         "jazeera",
+        "cameraman",
         "killed",
-        "sudan",
         "drone",
         "strike",
         "hotel",
-        "cameraman",
-        "hassan"
+        "sudan",
+        "al-tayeb"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的3篇报道，当前关注的军事安全事件为“Al Jazeera staff honour colleague killed in Sudan drone strike”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的军事安全事件为“UN Condemns drone strike that killed Al Jazeera cameraman in Sudan”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
+          "UN",
+          "Condemns",
           "Al Jazeera",
-          "Sudan",
-          "Iraq"
+          "Sudan Al Jazeera",
+          "Sudan"
         ],
         "latest_progress": [
-          "12月31日 16:12 UTC，Al Jazeera报道：“Al Jazeera staff honour colleague killed in Sudan drone strike”。",
-          "12月31日 13:48 UTC，Al Jazeera报道：“Iraq to Sudan: 27 Al Jazeera journalists killed since 1996”。",
+          "12月31日 21:17 UTC，Al Jazeera报道：“UN Condemns drone strike that killed Al Jazeera cameraman in Sudan”。",
           "12月31日 10:52 UTC，BBC World报道：“Al Jazeera cameraman killed in drone strike on hotel in Sudan”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
@@ -766,30 +742,15 @@
       },
       "articles": [
         {
-          "article_id": "art_5c449ffa24ec9c62a58c",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-          "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-          "summary": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
+          "article_id": "art_cb769f2618bb38364eb8",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+          "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+          "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-31T16:12:15+00:00",
-          "fetched_at": "2026-12-31T18:44:47.870625+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_593601da6b888a05a162",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-          "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-          "summary": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-31T13:48:53+00:00",
-          "fetched_at": "2026-12-31T18:44:47.871130+00:00",
+          "published_at": "2026-12-31T21:17:56+00:00",
+          "fetched_at": "2027-01-01T00:35:07.848949+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -804,7 +765,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-31T10:52:37+00:00",
-          "fetched_at": "2026-12-31T18:44:46.866331+00:00",
+          "fetched_at": "2027-01-01T00:35:06.962022+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -813,58 +774,49 @@
       ]
     },
     {
-      "event_id": "evt_8bc9431c108c342a81b5",
-      "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+      "event_id": "evt_914fd8e0c07c98d35856",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "category": "军事安全",
-      "score": 68.6,
+      "score": 62.4,
       "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 17.8,
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.3,
         "credibility": 10.0,
         "impact": 13.0,
-        "velocity": 1.7
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-30T11:43:44+00:00",
-      "last_updated": "2026-12-31T13:42:20+00:00",
-      "source_count": 2,
-      "article_count": 3,
+      "first_seen": "2026-12-31T23:49:15+00:00",
+      "last_updated": "2026-12-31T23:49:15+00:00",
+      "source_count": 1,
+      "article_count": 1,
       "sources": [
-        "Al Jazeera",
         "BBC World"
       ],
       "regions": [
-        "Europe",
-        "Middle East"
+        "Europe"
       ],
       "keywords": [
-        "cuba",
-        "strikes",
         "trump",
-        "facility",
-        "havana",
-        "days",
-        "attack",
-        "reasons"
+        "raises",
+        "auto",
+        "tariffs",
+        "canada",
+        "trade",
+        "war",
+        "escalation"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的3篇报道，当前关注的军事安全事件为“Why was JD Vance missing when Trump announced the Cuba strikes?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据BBC World等来源的1篇报道，当前关注的军事安全事件为“Trump raises US auto tariffs on Canada in trade war escalation”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Why",
-          "JD",
-          "Vance",
           "Trump",
-          "Cuba",
-          "On",
           "US",
-          "What"
+          "Canada"
         ],
         "latest_progress": [
-          "12月31日 13:42 UTC，Al Jazeera报道：“Why was JD Vance missing when Trump announced the Cuba strikes?”。",
-          "12月30日 19:59 UTC，BBC World报道：“Watch: On the ground in Cuba after US strikes”。",
-          "12月30日 11:43 UTC，BBC World报道：“What reasons are US leaders giving for Cuba strikes?”。"
+          "12月31日 23:49 UTC，BBC World报道：“Trump raises US auto tariffs on Canada in trade war escalation”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -877,191 +829,68 @@
       },
       "articles": [
         {
-          "article_id": "art_9e693b87e464bd9f118f",
-          "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-          "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-          "summary": "Trump, Rubio and Hegseth have all defended Monday's attack, but the vice president has stayed out of public view.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2026-12-31T13:42:20+00:00",
-          "fetched_at": "2026-12-31T18:44:47.871200+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_2a41155eb2e22a937d14",
-          "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_campaign=rss&at_medium=RSS",
-          "title": "Watch: On the ground in Cuba after US strikes",
-          "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+          "article_id": "art_917fbf6f107520a25f42",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_campaign=rss&at_medium=RSS",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-30T19:59:03+00:00",
-          "fetched_at": "2026-12-31T18:44:46.867673+00:00",
+          "published_at": "2026-12-31T23:49:15+00:00",
+          "fetched_at": "2027-01-01T00:35:06.960835+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/619ddbc0-048a-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "article_id": "art_400234a33d02a1bc9de7",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_campaign=rss&at_medium=RSS",
-          "title": "What reasons are US leaders giving for Cuba strikes?",
-          "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2026-12-30T11:43:44+00:00",
-          "fetched_at": "2026-12-31T18:44:46.868243+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a4/live/57e4ef60-0476-11f2-b462-6bbda1ac84cb.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_3a892c0fdacb4bbc3ba0",
-      "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-      "category": "科技AI",
-      "score": 64.8,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 21.5,
-        "credibility": 8.5,
-        "impact": 9.8,
-        "velocity": 1.8
-      },
-      "first_seen": "2026-12-31T01:31:00+00:00",
-      "last_updated": "2026-12-31T18:15:00+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "DW Top Stories",
-        "bankinfosecurity.com"
-      ],
-      "regions": [
-        "Europe",
-        "United States"
-      ],
-      "keywords": [
-        "cyberattacks",
-        "wave",
-        "french",
-        "france",
-        "under",
-        "unprecedented'",
-        "ai-powered",
-        "enabling"
-      ],
-      "analysis": {
-        "what_happened": "据DW Top Stories、bankinfosecurity.com等来源的2篇报道，当前关注的科技AI事件为“France under 'unprecedented' wave of AI-powered cyberattacks — PM”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "技术突破与监管变化可能重塑产业竞争、资本开支和标准体系。",
-        "participants": [
-          "Autonomous Adversaries",
-          "Preparing",
-          "Next Wave",
-          "Cyberattacks France",
-          "AI",
-          "PM"
-        ],
-        "latest_progress": [
-          "12月31日 18:15 UTC，bankinfosecurity.com报道：“Autonomous Adversaries : Preparing for the Next Wave of Cyberattacks”。",
-          "12月31日 01:31 UTC，DW Top Stories报道：“France under 'unprecedented' wave of AI-powered cyberattacks — PM”。"
-        ],
-        "china_impact": "关注关键技术获取、国产替代、监管衔接与中国企业的全球竞争位置。",
-        "market_impact": "芯片、云计算、软件和设备产业链的估值与订单预期可能调整。",
-        "watch_indicators": [
-          "产品与模型实际能力",
-          "监管与出口限制",
-          "企业资本开支和商业化数据"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_2df2b36a8a7b87cbdafe",
-          "url": "https://www.bankinfosecurity.com/webinars/autonomous-adversaries-preparing-for-next-wave-cyberattacks-w-7507",
-          "canonical_url": "https://www.bankinfosecurity.com/webinars/autonomous-adversaries-preparing-for-next-wave-cyberattacks-w-7507",
-          "title": "Autonomous Adversaries : Preparing for the Next Wave of Cyberattacks",
-          "summary": "",
-          "source": "bankinfosecurity.com",
-          "source_type": "gdelt",
-          "published_at": "2026-12-31T18:15:00+00:00",
-          "fetched_at": "2026-12-31T18:44:46.404836+00:00",
-          "language": "English",
-          "region": "United States",
-          "source_weight": 0.75,
-          "image_url": "https://ismg-cdn.nyc3.cdn.digitaloceanspaces.com/webinars/webinar-frontier-ai-demystified-navigating-new-era-cyber-risk-image_small-3-w-7507.jpg"
-        },
-        {
-          "article_id": "art_f92a690880221738e9f0",
-          "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-top-1022-rdf",
-          "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-          "summary": "AI was enabling cyberattacks on an \"industrial scale,\" according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-31T01:31:00+00:00",
-          "fetched_at": "2026-12-31T18:44:47.495269+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_062b3c1273dc7d31d16a",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "event_id": "evt_52c7e7f0967dca6995b7",
+      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
       "category": "国际政治",
-      "score": 63.5,
+      "score": 59.2,
       "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
+        "coverage": 6.9,
+        "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 17.0,
-        "credibility": 9.8,
+        "recency": 20.1,
+        "credibility": 10.0,
         "impact": 11.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-31T10:23:00+00:00",
-      "last_updated": "2026-12-31T12:33:17+00:00",
-      "source_count": 2,
-      "article_count": 2,
+      "first_seen": "2026-12-31T22:27:48+00:00",
+      "last_updated": "2026-12-31T22:27:48+00:00",
+      "source_count": 1,
+      "article_count": 1,
       "sources": [
-        "BBC World",
-        "DW Top Stories"
+        "Al Jazeera"
       ],
       "regions": [
-        "Europe"
+        "Middle East"
       ],
       "keywords": [
-        "iran",
-        "against",
-        "strikes",
-        "major",
-        "foreign",
-        "minister",
-        "reports",
-        "president"
+        "trump",
+        "taps",
+        "epa",
+        "chief",
+        "lee",
+        "zeldin",
+        "acting",
+        "ambassador"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Iran",
           "Trump",
-          "US"
+          "EPA",
+          "Lee Zeldin",
+          "US",
+          "United Nations"
         ],
         "latest_progress": [
-          "12月31日 12:33 UTC，BBC World报道：“Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes”。",
-          "12月31日 10:23 UTC，DW Top Stories报道：“Iran 'loaded, locked' against any renewed US strikes: foreign minister”。"
+          "12月31日 22:27 UTC，Al Jazeera报道：“Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -1074,53 +903,38 @@
       },
       "articles": [
         {
-          "article_id": "art_44fde1a432416f5d8b1f",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_campaign=rss&at_medium=RSS",
-          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-          "source": "BBC World",
+          "article_id": "art_d97a23f2bc6ece04a9da",
+          "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+          "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+          "summary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-31T12:33:17+00:00",
-          "fetched_at": "2026-12-31T18:44:46.865860+00:00",
+          "published_at": "2026-12-31T22:27:48+00:00",
+          "fetched_at": "2027-01-01T00:35:07.848814+00:00",
           "language": "en",
-          "region": "Europe",
+          "region": "Middle East",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "article_id": "art_2580aae5a27702d7b017",
-          "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-top-1022-rdf",
-          "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
-          "summary": "Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-31T10:23:00+00:00",
-          "fetched_at": "2026-12-31T18:44:47.494590+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
           "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_92d95ba8ae703e2e5b64",
-      "title": "Cuba deploys military vehicle in Havana after US strike",
+      "event_id": "evt_59058b2aab96bc2b2f3b",
+      "title": "Could the war in Sudan spread beyond its borders?",
       "category": "军事安全",
-      "score": 62.6,
+      "score": 58.8,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 21.6,
+        "recency": 17.7,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2026-12-31T18:16:35+00:00",
-      "last_updated": "2026-12-31T18:16:35+00:00",
+      "first_seen": "2026-12-31T19:24:50+00:00",
+      "last_updated": "2026-12-31T19:24:50+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
@@ -1130,25 +944,24 @@
         "Middle East"
       ],
       "keywords": [
-        "vehicle",
-        "havana",
-        "strike",
-        "cuba",
-        "deploys",
-        "military",
-        "cuban",
-        "soldiers"
+        "could",
+        "war",
+        "sudan",
+        "spread",
+        "beyond",
+        "borders",
+        "tensions",
+        "between"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Cuba deploys military vehicle in Havana after US strike”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Could the war in Sudan spread beyond its borders?”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Cuba",
-          "Havana",
-          "US"
+          "Could",
+          "Sudan"
         ],
         "latest_progress": [
-          "12月31日 18:16 UTC，Al Jazeera报道：“Cuba deploys military vehicle in Havana after US strike”。"
+          "12月31日 19:24 UTC，Al Jazeera报道：“Could the war in Sudan spread beyond its borders?”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -1161,15 +974,15 @@
       },
       "articles": [
         {
-          "article_id": "art_5623c5860800c39acb6e",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-          "title": "Cuba deploys military vehicle in Havana after US strike",
-          "summary": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+          "article_id": "art_1a68627446759de73766",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+          "title": "Could the war in Sudan spread beyond its borders?",
+          "summary": "Tensions between Khartoum and Addis Ababa are surging.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-31T18:16:35+00:00",
-          "fetched_at": "2026-12-31T18:44:47.870086+00:00",
+          "published_at": "2026-12-31T19:24:50+00:00",
+          "fetched_at": "2027-01-01T00:35:07.850143+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
