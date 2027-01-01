@@ -1,260 +1,55 @@
 {
-  "generated_at": "2027-01-01T08:17:32.471204+00:00",
+  "generated_at": "2027-01-01T16:48:06.055998+00:00",
   "event_count": 10,
   "run": {
-    "status": "success",
-    "articles_fetched": 193,
-    "articles_unique": 193,
-    "errors": []
+    "status": "partial",
+    "articles_fetched": 97,
+    "articles_unique": 97,
+    "errors": [
+      {
+        "source": "GDELT: (conflict OR election OR economy OR technolog",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
+      },
+      {
+        "source": "GDELT: (geopolitics OR security OR supply chain OR a",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28geopolitics+OR+security+OR+supply+chain+OR+artificial+intelligence%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=2026"
+      }
+    ]
   },
   "events": [
-    {
-      "event_id": "evt_8cce558b93afd560556c",
-      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-      "category": "国际政治",
-      "score": 76.9,
-      "score_breakdown": {
-        "coverage": 16.1,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 21.6,
-        "credibility": 9.6,
-        "impact": 11.0,
-        "velocity": 2.7
-      },
-      "first_seen": "2026-12-31T09:38:00+00:00",
-      "last_updated": "2027-01-01T07:50:49+00:00",
-      "source_count": 3,
-      "article_count": 4,
-      "sources": [
-        "BBC World",
-        "DW Top Stories",
-        "NPR World"
-      ],
-      "regions": [
-        "Europe",
-        "North America"
-      ],
-      "keywords": [
-        "avalanche",
-        "village",
-        "people",
-        "kashmir",
-        "india",
-        "buried",
-        "gurez",
-        "valley"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的4篇报道，当前关注的国际政治事件为“More than 30 dead and dozens missing in Kashmir avalanche that buried village”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "More",
-          "Kashmir",
-          "India",
-          "Race",
-          "Kashmir India",
-          "Himalayan Kashmir India",
-          "Dozens"
-        ],
-        "latest_progress": [
-          "01月01日 07:50 UTC，BBC World报道：“More than 30 dead and dozens missing in Kashmir avalanche that buried village”。",
-          "01月01日 05:22 UTC，DW Top Stories报道：“India news: Race to find 34 people missing under snow in Kashmir”。",
-          "12月31日 11:13 UTC，NPR World报道：“India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_c704687356288281a5ec",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_campaign=rss&at_medium=RSS",
-          "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-          "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2027-01-01T07:50:49+00:00",
-          "fetched_at": "2027-01-01T08:17:29.661012+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
-        },
-        {
-          "article_id": "art_345208163abe2a76b181",
-          "url": "https://www.dw.com/en/india-news-race-to-find-34-people-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/india-news-race-to-find-34-people-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-top-1022-rdf",
-          "title": "India news: Race to find 34 people missing under snow in Kashmir",
-          "summary": "A massive avalanche struck Gund Gul Sheikh village in Kashmir's Gurez valley, with as many as 65 people feared killed. Rescue efforts are being hampered by heavy snowfall and poor visibility.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2027-01-01T05:22:00+00:00",
-          "fetched_at": "2027-01-01T08:17:30.211346+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_8047d01a5a546129e630",
-          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-          "canonical_url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-          "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-31T11:13:35+00:00",
-          "fetched_at": "2027-01-01T08:17:30.315653+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_8778f79ccf4f18e147ce",
-          "url": "https://www.dw.com/en/india-news-dozens-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/india-news-dozens-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-top-1022-rdf",
-          "title": "India news: Dozens dead after avalanche buries Kashmir village",
-          "summary": "More than 60 people have died after an avalanche buried a village in Kashmir's Gurez Valley, a government minister said. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2026-12-31T09:38:00+00:00",
-          "fetched_at": "2027-01-01T08:17:30.212482+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_cd3d7b18fa030d2fd690",
-      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-      "category": "军事安全",
-      "score": 71.1,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 20.1,
-        "credibility": 9.8,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2027-01-01T02:18:25+00:00",
-      "last_updated": "2027-01-01T06:10:00+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "DW Top Stories"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "anti-communist",
-        "law",
-        "trump",
-        "cold",
-        "triggers",
-        "war-era",
-        "target",
-        "ties"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的军事安全事件为“Trump triggers Cold War-era anti-communist law to target ties to Cuba”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Trump",
-          "Cold War",
-          "Cuba"
-        ],
-        "latest_progress": [
-          "01月01日 06:10 UTC，DW Top Stories报道：“Trump revives anti-communist Cold War law to”。",
-          "01月01日 02:18 UTC，Al Jazeera报道：“Trump triggers Cold War-era anti-communist law to target ties to Cuba”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_d5d45d0ccc0772e6dd79",
-          "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law-to/a-80329581?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law-to/a-80329581?maca=en-rss-en-top-1022-rdf",
-          "title": "Trump revives anti-communist Cold War law to",
-          "summary": "US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2027-01-01T06:10:00+00:00",
-          "fetched_at": "2027-01-01T08:17:30.211022+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_f947cb4054a2aec1f203",
-          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-          "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-          "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2027-01-01T02:18:25+00:00",
-          "fetched_at": "2027-01-01T08:17:30.425916+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
     {
       "event_id": "evt_4670d10febae31533b8d",
       "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "category": "军事安全",
-      "score": 70.0,
+      "score": 81.7,
       "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 13.3,
-        "credibility": 9.7,
+        "coverage": 16.1,
+        "source_diversity": 14.4,
+        "region_diversity": 7.5,
+        "recency": 18.7,
+        "credibility": 9.8,
         "impact": 13.0,
-        "velocity": 4.4
+        "velocity": 2.2
       },
       "first_seen": "2026-12-31T09:56:52+00:00",
-      "last_updated": "2026-12-31T20:15:31+00:00",
-      "source_count": 3,
-      "article_count": 3,
+      "last_updated": "2027-01-01T12:52:59+00:00",
+      "source_count": 4,
+      "article_count": 4,
       "sources": [
+        "Al Jazeera",
         "BBC World",
         "DW Top Stories",
         "NPR World"
       ],
       "regions": [
         "Europe",
+        "Middle East",
         "North America"
       ],
       "keywords": [
+        "russia",
         "ukraine",
         "ceasefire",
-        "russia",
         "year",
         "hour",
         "exchange",
@@ -262,7 +57,7 @@
         "set"
       ],
       "analysis": {
-        "what_happened": "据BBC World、DW Top Stories、NPR World等来源的3篇报道，当前关注的军事安全事件为“Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的4篇报道，当前关注的军事安全事件为“Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
           "Russia",
@@ -270,9 +65,9 @@
           "New Year"
         ],
         "latest_progress": [
+          "01月01日 12:52 UTC，Al Jazeera报道：“Russia bookends ceasefires with attacks so Ukraine gets no respite”。",
           "12月31日 20:15 UTC，BBC World报道：“Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations”。",
-          "12月31日 12:27 UTC，DW Top Stories报道：“Russia, Ukraine exchange 350 POWs each in latest swap”。",
-          "12月31日 09:56 UTC，NPR World报道：“Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners”。"
+          "12月31日 12:27 UTC，DW Top Stories报道：“Russia, Ukraine exchange 350 POWs each in latest swap”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -284,6 +79,21 @@
         "analysis_mode": "规则模板"
       },
       "articles": [
+        {
+          "article_id": "art_e29826e85977ed166c69",
+          "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+          "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+          "summary": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2027-01-01T12:52:59+00:00",
+          "fetched_at": "2027-01-01T16:48:05.231600+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
         {
           "article_id": "art_872e981fe6d7a35aa83d",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
@@ -293,7 +103,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2026-12-31T20:15:31+00:00",
-          "fetched_at": "2027-01-01T08:17:29.661747+00:00",
+          "fetched_at": "2027-01-01T16:48:04.903370+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -308,7 +118,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2026-12-31T12:27:00+00:00",
-          "fetched_at": "2027-01-01T08:17:30.212038+00:00",
+          "fetched_at": "2027-01-01T16:48:05.000205+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -323,7 +133,7 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-31T09:56:52+00:00",
-          "fetched_at": "2027-01-01T08:17:30.315760+00:00",
+          "fetched_at": "2027-01-01T16:48:05.101541+00:00",
           "language": "en",
           "region": "North America",
           "source_weight": 0.95,
@@ -332,146 +142,59 @@
       ]
     },
     {
-      "event_id": "evt_9f7b5a1aa910811fc3c4",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "category": "军事安全",
-      "score": 69.7,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 18.5,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2027-01-01T00:17:15+00:00",
-      "last_updated": "2027-01-01T04:10:27+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "BBC World"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "keywords": [
-        "raises",
-        "tariffs",
-        "trump",
-        "canada",
-        "canadian",
-        "autos",
-        "percent",
-        "ripping"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的军事安全事件为“Trump raises US auto tariffs on Canada in trade war escalation”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Trump",
-          "US",
-          "Canada",
-          "Canadian"
-        ],
-        "latest_progress": [
-          "01月01日 04:10 UTC，BBC World报道：“Trump raises US auto tariffs on Canada in trade war escalation”。",
-          "01月01日 00:17 UTC，Al Jazeera报道：“US raises tariffs on Canadian autos from 25 to 35 percent”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_917fbf6f107520a25f42",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_campaign=rss&at_medium=RSS",
-          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2027-01-01T04:10:27+00:00",
-          "fetched_at": "2027-01-01T08:17:29.661180+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
-        },
-        {
-          "article_id": "art_3979216f31c438d1ee2c",
-          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-          "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-          "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2027-01-01T00:17:15+00:00",
-          "fetched_at": "2027-01-01T08:17:30.426545+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_062b3c1273dc7d31d16a",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "event_id": "evt_9f3e7cfdf92a84484f59",
+      "title": "Kashmiri man mourns 28 family members killed in avalanche",
       "category": "国际政治",
-      "score": 69.6,
+      "score": 78.3,
       "score_breakdown": {
-        "coverage": 13.9,
+        "coverage": 16.1,
         "source_diversity": 10.8,
-        "region_diversity": 5.0,
-        "recency": 15.8,
+        "region_diversity": 7.5,
+        "recency": 21.0,
         "credibility": 9.8,
         "impact": 11.0,
-        "velocity": 3.2
+        "velocity": 2.1
       },
-      "first_seen": "2026-12-31T10:23:00+00:00",
-      "last_updated": "2027-01-01T00:16:17+00:00",
+      "first_seen": "2026-12-31T11:13:35+00:00",
+      "last_updated": "2027-01-01T15:42:13+00:00",
       "source_count": 3,
-      "article_count": 3,
+      "article_count": 4,
       "sources": [
         "Al Jazeera",
-        "BBC World",
-        "DW Top Stories"
+        "DW Top Stories",
+        "NPR World"
       ],
       "regions": [
         "Europe",
-        "Middle East"
+        "Middle East",
+        "North America"
       ],
       "keywords": [
-        "iran",
-        "strikes",
-        "against",
-        "trump",
-        "major",
-        "renewed",
-        "foreign",
+        "avalanche",
+        "kashmir",
+        "people",
+        "killed",
+        "least",
+        "indian-administered",
+        "india",
         "minister"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的国际政治事件为“Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、DW Top Stories、NPR World等来源的4篇报道，当前关注的国际政治事件为“Kashmiri man mourns 28 family members killed in avalanche”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
         "participants": [
-          "Trump",
-          "Iran",
-          "Tehran",
-          "US"
+          "Kashmiri",
+          "Indian",
+          "Kashmir",
+          "India",
+          "Race",
+          "Kashmir India",
+          "Himalayan Kashmir"
         ],
         "latest_progress": [
-          "01月01日 00:16 UTC，Al Jazeera报道：“Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’”。",
-          "12月31日 12:33 UTC，BBC World报道：“Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes”。",
-          "12月31日 10:23 UTC，DW Top Stories报道：“Iran 'loaded, locked' against any renewed US strikes: foreign minister”。"
+          "01月01日 15:42 UTC，Al Jazeera报道：“Kashmiri man mourns 28 family members killed in avalanche”。",
+          "01月01日 12:01 UTC，Al Jazeera报道：“Indian-administered Kashmir mourns avalanche victims”。",
+          "01月01日 05:22 UTC，DW Top Stories报道：“India news: Race to find dozens missing under snow in Kashmir”。"
         ],
         "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
         "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
@@ -484,68 +207,192 @@
       },
       "articles": [
         {
-          "article_id": "art_89d0d71b1d145a2ae25c",
-          "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-          "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
-          "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+          "article_id": "art_046a186def553f0da78c",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+          "title": "Kashmiri man mourns 28 family members killed in avalanche",
+          "summary": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2027-01-01T00:16:17+00:00",
-          "fetched_at": "2027-01-01T08:17:30.426650+00:00",
+          "published_at": "2027-01-01T15:42:13+00:00",
+          "fetched_at": "2027-01-01T16:48:05.230297+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_44fde1a432416f5d8b1f",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_campaign=rss&at_medium=RSS",
-          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-          "source": "BBC World",
+          "article_id": "art_d5b560d6a270286b8b71",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+          "title": "Indian-administered Kashmir mourns avalanche victims",
+          "summary": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+          "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2026-12-31T12:33:17+00:00",
-          "fetched_at": "2027-01-01T08:17:29.661851+00:00",
+          "published_at": "2027-01-01T12:01:22+00:00",
+          "fetched_at": "2027-01-01T16:48:05.231679+00:00",
           "language": "en",
-          "region": "Europe",
+          "region": "Middle East",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg"
+          "image_url": null
         },
         {
-          "article_id": "art_2580aae5a27702d7b017",
-          "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-top-1022-rdf",
-          "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
-          "summary": "Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran.",
+          "article_id": "art_74b571ef11a840799024",
+          "url": "https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-top-1022-rdf",
+          "title": "India news: Race to find dozens missing under snow in Kashmir",
+          "summary": "A massive avalanche struck Gund Gul Sheikh village in Kashmir's Gurez valley, with as many as 65 people feared killed. Rescue efforts are being hampered by heavy snowfall and poor visibility.",
           "source": "DW Top Stories",
           "source_type": "rss",
-          "published_at": "2026-12-31T10:23:00+00:00",
-          "fetched_at": "2027-01-01T08:17:30.212225+00:00",
+          "published_at": "2027-01-01T05:22:00+00:00",
+          "fetched_at": "2027-01-01T16:48:04.999654+00:00",
           "language": "en",
           "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_8047d01a5a546129e630",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+          "canonical_url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-31T11:13:35+00:00",
+          "fetched_at": "2027-01-01T16:48:05.101460+00:00",
+          "language": "en",
+          "region": "North America",
           "source_weight": 0.95,
           "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_ff85b19245bcd38a0167",
-      "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+      "event_id": "evt_914fd8e0c07c98d35856",
+      "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+      "category": "经济金融",
+      "score": 75.5,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 5.0,
+        "recency": 19.8,
+        "credibility": 9.8,
+        "impact": 11.7,
+        "velocity": 4.5
+      },
+      "first_seen": "2027-01-01T04:10:27+00:00",
+      "last_updated": "2027-01-01T14:16:47+00:00",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "trade",
+        "raises",
+        "tariffs",
+        "trump",
+        "auto",
+        "canada",
+        "war",
+        "escalation"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories等来源的3篇报道，当前关注的经济金融事件为“Trump raises Canada car tariffs: Why it’s a major escalation of trade war”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
+        "participants": [
+          "Trump",
+          "Canada",
+          "Why",
+          "US",
+          "Canadian"
+        ],
+        "latest_progress": [
+          "01月01日 14:16 UTC，Al Jazeera报道：“Trump raises Canada car tariffs: Why it’s a major escalation of trade war”。",
+          "01月01日 08:37 UTC，DW Top Stories报道：“US raises tariffs on Canadian vehicles, auto parts”。",
+          "01月01日 04:10 UTC，BBC World报道：“Trump raises US auto tariffs on Canada in trade war escalation”。"
+        ],
+        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
+        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
+        "watch_indicators": [
+          "央行与财政部门表态",
+          "通胀和就业数据",
+          "利率、汇率与资金流向"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_a2f9c763bce552509c6c",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+          "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+          "summary": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2027-01-01T14:16:47+00:00",
+          "fetched_at": "2027-01-01T16:48:05.230926+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_a319b061628a56c82a30",
+          "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-top-1022-rdf",
+          "title": "US raises tariffs on Canadian vehicles, auto parts",
+          "summary": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2027-01-01T08:37:00+00:00",
+          "fetched_at": "2027-01-01T16:48:04.999378+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_917fbf6f107520a25f42",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_campaign=rss&at_medium=RSS",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2027-01-01T04:10:27+00:00",
+          "fetched_at": "2027-01-01T16:48:04.903122+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1e555a6f2cec5d35b71a",
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
       "category": "军事安全",
-      "score": 64.7,
+      "score": 72.0,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 17.5,
+        "recency": 20.8,
         "credibility": 10.0,
         "impact": 13.0,
-        "velocity": 1.0
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-30T19:59:03+00:00",
-      "last_updated": "2027-01-01T02:47:11+00:00",
+      "first_seen": "2027-01-01T10:41:37+00:00",
+      "last_updated": "2027-01-01T15:30:23+00:00",
       "source_count": 2,
       "article_count": 2,
       "sources": [
@@ -557,27 +404,28 @@
         "Middle East"
       ],
       "keywords": [
+        "castro",
         "cuba",
-        "strikes",
-        "havana",
-        "attack",
-        "watch",
-        "ground",
-        "bbc's",
-        "grant"
+        "trump",
+        "overcome",
+        "obstacles'",
+        "castros",
+        "could",
+        "leave"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的军事安全事件为“Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、BBC World等来源的2篇报道，当前关注的军事安全事件为“Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Kim Jong Un",
           "Cuba",
+          "Castro",
           "US",
-          "On"
+          "Trump",
+          "Castros"
         ],
         "latest_progress": [
-          "01月01日 02:47 UTC，Al Jazeera报道：“Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes”。",
-          "12月30日 19:59 UTC，BBC World报道：“Watch: On the ground in Cuba after US strikes”。"
+          "01月01日 15:30 UTC，Al Jazeera报道：“Cuba’s Castro makes first address since US attack”。",
+          "01月01日 10:41 UTC，BBC World报道：“Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -590,88 +438,435 @@
       },
       "articles": [
         {
-          "article_id": "art_b19d56cbc55823b4a04b",
-          "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
-          "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-          "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+          "article_id": "art_5d86e8cea02cdaef1e79",
+          "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+          "title": "Cuba’s Castro makes first address since US attack",
+          "summary": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2027-01-01T02:47:11+00:00",
-          "fetched_at": "2027-01-01T08:17:30.425705+00:00",
+          "published_at": "2027-01-01T15:30:23+00:00",
+          "fetched_at": "2027-01-01T16:48:05.230399+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
           "image_url": null
         },
         {
-          "article_id": "art_2a41155eb2e22a937d14",
-          "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_campaign=rss&at_medium=RSS",
-          "title": "Watch: On the ground in Cuba after US strikes",
-          "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+          "article_id": "art_237bb2dd7560fcda8a80",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_campaign=rss&at_medium=RSS",
+          "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+          "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2026-12-30T19:59:03+00:00",
-          "fetched_at": "2027-01-01T08:17:29.664077+00:00",
+          "published_at": "2027-01-01T10:41:37+00:00",
+          "fetched_at": "2027-01-01T16:48:04.902508+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/619ddbc0-048a-11f2-83aa-1be806eb3ef7.jpg"
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/be1a/live/02394fe0-05fa-11f2-9482-1fe8b740ebf2.jpg"
         }
       ]
     },
     {
-      "event_id": "evt_cac2b97ed1db33c33103",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "category": "社会突发",
-      "score": 64.3,
+      "event_id": "evt_668057cd502df6e8ef19",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "category": "国际政治",
+      "score": 68.1,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
-        "region_diversity": 5.0,
-        "recency": 17.6,
+        "region_diversity": 2.5,
+        "recency": 21.6,
         "credibility": 9.8,
-        "impact": 11.7,
-        "velocity": 2.1
+        "impact": 11.0,
+        "velocity": 5.0
       },
-      "first_seen": "2026-12-31T12:23:21+00:00",
-      "last_updated": "2027-01-01T02:52:11+00:00",
+      "first_seen": "2027-01-01T12:49:00+00:00",
+      "last_updated": "2027-01-01T16:22:45+00:00",
       "source_count": 2,
       "article_count": 2,
       "sources": [
         "BBC World",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "israeli",
+        "gaza",
+        "family",
+        "killed",
+        "strikes",
+        "took",
+        "attacks",
+        "continue"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World、DW Top Stories等来源的2篇报道，当前关注的国际政治事件为“Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Israeli",
+          "Palestinians",
+          "Gaza",
+          "Family"
+        ],
+        "latest_progress": [
+          "01月01日 16:22 UTC，BBC World报道：“Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say”。",
+          "01月01日 12:49 UTC，DW Top Stories报道：“Family killed as Israeli strikes on Gaza continue”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_54e29a5204ca6e2755ce",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_campaign=rss&at_medium=RSS",
+          "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+          "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2027-01-01T16:22:45+00:00",
+          "fetched_at": "2027-01-01T16:48:04.902744+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg"
+        },
+        {
+          "article_id": "art_107b9f16097f52e405d5",
+          "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-top-1022-rdf",
+          "title": "Family killed as Israeli strikes on Gaza continue",
+          "summary": "Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2027-01-01T12:49:00+00:00",
+          "fetched_at": "2027-01-01T16:48:04.999058+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ad757682ed7818a0b915",
+      "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+      "category": "军事安全",
+      "score": 65.7,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.6,
+        "credibility": 10.0,
+        "impact": 13.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2027-01-01T13:54:17+00:00",
+      "last_updated": "2027-01-01T15:14:24+00:00",
+      "source_count": 1,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "thousands",
+        "istanbul",
+        "gaza",
+        "hundreds",
+        "day",
+        "end",
+        "war",
+        "rally"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“Hundreds of thousands march in Istanbul in solidarity with Gaza”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Tens",
+          "Istanbul",
+          "Palestine Hundreds",
+          "Gaza"
+        ],
+        "latest_progress": [
+          "01月01日 15:14 UTC，Al Jazeera报道：“Tens of thousands rally in Istanbul in support of Palestine”。",
+          "01月01日 13:54 UTC，Al Jazeera报道：“Hundreds of thousands march in Istanbul in solidarity with Gaza”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_0f90f96247b905c66d1d",
+          "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+          "title": "Tens of thousands rally in Istanbul in support of Palestine",
+          "summary": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2027-01-01T15:14:24+00:00",
+          "fetched_at": "2027-01-01T16:48:05.230493+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_c8f2cd7449f26ce807ca",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+          "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+          "summary": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2027-01-01T13:54:17+00:00",
+          "fetched_at": "2027-01-01T16:48:05.231008+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_9391c3e376c486ce06f6",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "category": "社会突发",
+      "score": 64.5,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 20.7,
+        "credibility": 10.0,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2027-01-01T12:16:53+00:00",
+      "last_updated": "2027-01-01T15:21:46+00:00",
+      "source_count": 1,
+      "article_count": 2,
+      "sources": [
+        "BBC World"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "year",
+        "one",
+        "deadly",
+        "swiss",
+        "ski",
+        "resort",
+        "fire",
+        "crans-montana"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World等来源的2篇报道，当前关注的社会突发事件为“'Every step we take is a victory': One year on from deadly Swiss ski resort fire”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "participants": [
+          "Every",
+          "Swiss"
+        ],
+        "latest_progress": [
+          "01月01日 15:21 UTC，BBC World报道：“'Every step we take is a victory': One year on from deadly Swiss ski resort fire”。",
+          "01月01日 12:16 UTC，BBC World报道：“'A flood of emotions' - One year on from deadly Swiss ski resort fire”。"
+        ],
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "watch_indicators": [
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_3fe50a8c652da3ce00c0",
+          "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_campaign=rss&at_medium=RSS",
+          "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+          "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2027-01-01T15:21:46+00:00",
+          "fetched_at": "2027-01-01T16:48:04.902838+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg"
+        },
+        {
+          "article_id": "art_d432c9bc24e8a881e2fe",
+          "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_campaign=rss&at_medium=RSS",
+          "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+          "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2027-01-01T12:16:53+00:00",
+          "fetched_at": "2027-01-01T16:48:04.904854+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03df/live/592bb830-05df-11f2-8a05-a59d269f810f.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_099c6251869efda4e0ed",
+      "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+      "category": "军事安全",
+      "score": 62.0,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 18.3,
+        "credibility": 9.5,
+        "impact": 13.0,
+        "velocity": 4.1
+      },
+      "first_seen": "2027-01-01T05:00:00+00:00",
+      "last_updated": "2027-01-01T12:23:19+00:00",
+      "source_count": 1,
+      "article_count": 2,
+      "sources": [
         "NPR World"
       ],
       "regions": [
-        "Europe",
         "North America"
       ],
       "keywords": [
-        "california",
-        "storm",
-        "year's",
-        "plans",
-        "powerful",
-        "disrupts",
-        "missed",
-        "chances"
+        "year",
+        "ahead",
+        "can",
+        "expect",
+        "another",
+        "iran",
+        "began",
+        "military"
       ],
       "analysis": {
-        "what_happened": "据BBC World、NPR World等来源的2篇报道，当前关注的社会突发事件为“Tornado hits LA as powerful storm upends California New Year celebrations”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "what_happened": "据NPR World等来源的2篇报道，当前关注的军事安全事件为“Trump weighs new attacks on Iran. And, what the world can expect for the year ahead”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "Tornado",
-          "LA",
-          "California New Year",
-          "California",
-          "New Year",
+          "Trump",
+          "Iran",
           "And",
-          "Epstein"
+          "What"
         ],
         "latest_progress": [
-          "01月01日 02:52 UTC，BBC World报道：“Tornado hits LA as powerful storm upends California New Year celebrations”。",
-          "12月31日 12:23 UTC，NPR World报道：“California storm disrupts New Year's plans. And, missed chances to investigate Epstein”。"
+          "01月01日 12:23 UTC，NPR World报道：“Trump weighs new attacks on Iran. And, what the world can expect for the year ahead”。",
+          "01月01日 05:00 UTC，NPR World报道：“The year ahead: What the world can expect in 2027”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_5a4cfc530c4774f03134",
+          "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+          "canonical_url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+          "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+          "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2027-01-01T12:23:19+00:00",
+          "fetched_at": "2027-01-01T16:48:05.100986+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_7ecc4af3fe66f2497bf3",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+          "canonical_url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+          "title": "The year ahead: What the world can expect in 2027",
+          "summary": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2027-01-01T05:00:00+00:00",
+          "fetched_at": "2027-01-01T16:48:05.101201+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1dd13daf2306afd0ace4",
+      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "category": "社会突发",
+      "score": 61.6,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 21.8,
+        "credibility": 10.0,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2027-01-01T16:37:30+00:00",
+      "last_updated": "2027-01-01T16:37:30+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "BBC World"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "keywords": [
+        "powerful",
+        "storm",
+        "threatens",
+        "second",
+        "tornado",
+        "near",
+        "los",
+        "angeles"
+      ],
+      "analysis": {
+        "what_happened": "据BBC World等来源的1篇报道，当前关注的社会突发事件为“Powerful storm threatens second tornado near Los Angeles”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "participants": [
+          "Powerful",
+          "Los Angeles"
+        ],
+        "latest_progress": [
+          "01月01日 16:37 UTC，BBC World报道：“Powerful storm threatens second tornado near Los Angeles”。"
         ],
         "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
         "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
@@ -687,50 +882,35 @@
           "article_id": "art_fd8afeba453067d6d090",
           "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_campaign=rss&at_medium=RSS",
-          "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-          "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+          "title": "Powerful storm threatens second tornado near Los Angeles",
+          "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
           "source": "BBC World",
           "source_type": "rss",
-          "published_at": "2027-01-01T02:52:11+00:00",
-          "fetched_at": "2027-01-01T08:17:29.661535+00:00",
+          "published_at": "2027-01-01T16:37:30+00:00",
+          "fetched_at": "2027-01-01T16:48:04.903287+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
           "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg"
-        },
-        {
-          "article_id": "art_2f897fde96f245d2454d",
-          "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-          "canonical_url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-          "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-          "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-31T12:23:21+00:00",
-          "fetched_at": "2027-01-01T08:17:30.315545+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
         }
       ]
     },
     {
-      "event_id": "evt_19e0b0a2e802a3647a16",
-      "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+      "event_id": "evt_33b329f4def08d2a97a3",
+      "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
       "category": "军事安全",
-      "score": 62.0,
+      "score": 61.3,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 21.0,
+        "recency": 20.2,
         "credibility": 10.0,
         "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2027-01-01T07:10:27+00:00",
-      "last_updated": "2027-01-01T07:10:27+00:00",
+      "first_seen": "2027-01-01T14:47:35+00:00",
+      "last_updated": "2027-01-01T14:47:35+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
@@ -740,24 +920,23 @@
         "Middle East"
       ],
       "keywords": [
-        "sudan",
-        "fears",
-        "conflict",
-        "war",
-        "shifts",
-        "ethiopian",
-        "border",
-        "wider"
+        "lebanon",
+        "soldiers",
+        "security",
+        "personnel",
+        "wounded",
+        "protesters",
+        "lebanese",
+        "army"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“As Sudan war shifts to Ethiopian border, fears of a wider conflict mount”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Lebanon says 24 soldiers, security personnel, wounded by protesters”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "As Sudan",
-          "Ethiopian"
+          "Lebanon"
         ],
         "latest_progress": [
-          "01月01日 07:10 UTC，Al Jazeera报道：“As Sudan war shifts to Ethiopian border, fears of a wider conflict mount”。"
+          "01月01日 14:47 UTC，Al Jazeera报道：“Lebanon says 24 soldiers, security personnel, wounded by protesters”。"
         ],
         "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
         "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
@@ -770,158 +949,15 @@
       },
       "articles": [
         {
-          "article_id": "art_e1f036ecd4766e88e9e6",
-          "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-          "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-          "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+          "article_id": "art_889c2dfaa09f34123d7d",
+          "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+          "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+          "summary": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2027-01-01T07:10:27+00:00",
-          "fetched_at": "2027-01-01T08:17:30.424375+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_bbabd3e17627faa55ccc",
-      "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
-      "category": "军事安全",
-      "score": 62.0,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 20.9,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2027-01-01T07:06:38+00:00",
-      "last_updated": "2027-01-01T07:06:38+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "latin",
-        "america",
-        "failure",
-        "stand",
-        "together",
-        "cuba",
-        "emboldens",
-        "trump"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Latin America’s failure to stand together on Cuba emboldens Trump”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Latin America",
-          "Cuba",
-          "Trump"
-        ],
-        "latest_progress": [
-          "01月01日 07:06 UTC，Al Jazeera报道：“Latin America’s failure to stand together on Cuba emboldens Trump”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_f077743f16f688790cc2",
-          "url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
-          "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
-          "summary": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2027-01-01T07:06:38+00:00",
-          "fetched_at": "2027-01-01T08:17:30.424601+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "event_id": "evt_388414a5f4c266263f3e",
-      "title": "Putin hails war effort as Russians wish for peace",
-      "category": "军事安全",
-      "score": 61.1,
-      "score_breakdown": {
-        "coverage": 6.9,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 20.0,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2027-01-01T06:01:15+00:00",
-      "last_updated": "2027-01-01T06:01:15+00:00",
-      "source_count": 1,
-      "article_count": 1,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "putin",
-        "war",
-        "hails",
-        "effort",
-        "russians",
-        "wish",
-        "peace",
-        "russian"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Putin hails war effort as Russians wish for peace”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Putin",
-          "Russians"
-        ],
-        "latest_progress": [
-          "01月01日 06:01 UTC，Al Jazeera报道：“Putin hails war effort as Russians wish for peace”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_44b114f4abd2ece87f5e",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
-          "title": "Putin hails war effort as Russians wish for peace",
-          "summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2027-01-01T06:01:15+00:00",
-          "fetched_at": "2027-01-01T08:17:30.425045+00:00",
+          "published_at": "2027-01-01T14:47:35+00:00",
+          "fetched_at": "2027-01-01T16:48:05.230758+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
