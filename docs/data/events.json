@@ -1,31 +1,240 @@
 {
-  "generated_at": "2027-01-01T22:46:55.141554+00:00",
+  "generated_at": "2027-01-02T03:30:45.030087+00:00",
   "event_count": 10,
   "run": {
-    "status": "success",
-    "articles_fetched": 197,
-    "articles_unique": 196,
-    "errors": []
+    "status": "partial",
+    "articles_fetched": 147,
+    "articles_unique": 147,
+    "errors": [
+      {
+        "source": "GDELT: (conflict OR election OR economy OR technolog",
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28conflict+OR+election+OR+economy+OR+technology+OR+energy+OR+disaster%29&mode=ArtList&maxrecords=50&format=json&sort=HybridRel&startdatetime=202"
+      }
+    ]
   },
   "events": [
     {
-      "event_id": "evt_cac2b97ed1db33c33103",
-      "title": "New year storm hits California",
-      "category": "社会突发",
-      "score": 76.7,
+      "event_id": "evt_4ad88ff83eb414432331",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "category": "军事安全",
+      "score": 90.6,
       "score_breakdown": {
-        "coverage": 13.9,
+        "coverage": 22.0,
+        "source_diversity": 14.4,
+        "region_diversity": 7.5,
+        "recency": 20.2,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 3.7
+      },
+      "first_seen": "2026-12-31T12:33:17+00:00",
+      "last_updated": "2027-01-02T01:30:16+00:00",
+      "source_count": 4,
+      "article_count": 9,
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "DW Top Stories",
+        "NPR World"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East",
+        "North America"
+      ],
+      "keywords": [
+        "iran",
+        "strikes",
+        "israel",
+        "trump",
+        "launch",
+        "explosions",
+        "across",
+        "missiles"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、DW Top Stories、NPR World等来源的9篇报道，当前关注的军事安全事件为“Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "US",
+          "Media",
+          "Israel",
+          "Iran",
+          "Supreme Leader Iran",
+          "Israeli",
+          "Iran The",
+          "Iran Burnham"
+        ],
+        "latest_progress": [
+          "01月02日 01:30 UTC，Al Jazeera报道：“US Media reports Israel tried to assassinate Iran’s Supreme Leader”。",
+          "01月02日 01:29 UTC，Al Jazeera报道：“Iran fires missiles at Israel in retaliation to US-Israeli strikes”。",
+          "01月02日 00:00 UTC，Al Jazeera报道：“Iran war live: US, Israel launch air strikes as blasts rock Iran”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_9ae870ad6ea85fe55dfe",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+          "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+          "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2027-01-02T01:30:16+00:00",
+          "fetched_at": "2027-01-02T03:30:43.895753+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_df9995dcf9b7c3d04859",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+          "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+          "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2027-01-02T01:29:08+00:00",
+          "fetched_at": "2027-01-02T03:30:43.895845+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_4ae260e79d36e7fa9813",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+          "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+          "summary": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2027-01-02T00:00:00+00:00",
+          "fetched_at": "2027-01-02T03:30:43.896191+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_01d6227adb8d744ccd8d",
+          "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-top-1022-rdf",
+          "title": "US, Israel launch new strikes on Iran",
+          "summary": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2027-01-01T23:52:00+00:00",
+          "fetched_at": "2027-01-02T03:30:43.635211+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_32148a5dfc904254952d",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+          "canonical_url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+          "title": "The U.S. and Israel have launched new strikes against Iran",
+          "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2027-01-01T23:48:46+00:00",
+          "fetched_at": "2027-01-02T03:30:43.710249+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_33b31f5ad2426089374f",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_campaign=rss&at_medium=RSS",
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2027-01-01T23:42:46+00:00",
+          "fetched_at": "2027-01-02T03:30:43.345335+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "article_id": "art_45445a20ddb0dccde508",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+          "title": "Trump says US and Israel have resumed strikes on Iran",
+          "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2027-01-01T23:42:40+00:00",
+          "fetched_at": "2027-01-02T03:30:43.896272+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_ed8e43c272b96221268d",
+          "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-top-1022-rdf",
+          "title": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+          "summary": "Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2027-01-01T22:46:00+00:00",
+          "fetched_at": "2027-01-02T03:30:43.635305+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 0.95,
+          "image_url": null
+        },
+        {
+          "article_id": "art_44fde1a432416f5d8b1f",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_campaign=rss&at_medium=RSS",
+          "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-31T12:33:17+00:00",
+          "fetched_at": "2027-01-02T03:30:43.346019+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_cac2b97ed1db33c33103",
+      "title": "California hit by flash floods on New Year’s Day",
+      "category": "社会突发",
+      "score": 77.4,
+      "score_breakdown": {
+        "coverage": 16.1,
         "source_diversity": 10.8,
         "region_diversity": 7.5,
-        "recency": 21.9,
-        "credibility": 9.7,
+        "recency": 19.9,
+        "credibility": 9.8,
         "impact": 11.7,
-        "velocity": 1.3
+        "velocity": 1.6
       },
       "first_seen": "2026-12-31T12:23:21+00:00",
-      "last_updated": "2027-01-01T22:38:00+00:00",
+      "last_updated": "2027-01-02T01:07:09+00:00",
       "source_count": 3,
-      "article_count": 3,
+      "article_count": 4,
       "sources": [
         "Al Jazeera",
         "DW Top Stories",
@@ -40,27 +249,28 @@
         "california",
         "storm",
         "across",
-        "year's",
-        "plans",
         "powerful",
         "year",
-        "disrupts"
+        "year's",
+        "plans",
+        "winter"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories、NPR World等来源的3篇报道，当前关注的社会突发事件为“New year storm hits California”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "what_happened": "据Al Jazeera、DW Top Stories、NPR World等来源的4篇报道，当前关注的社会突发事件为“California hit by flash floods on New Year’s Day”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
         "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
         "participants": [
-          "Severe",
+          "California",
           "New Year",
+          "Day Severe",
           "California New",
           "California California",
           "And",
           "Epstein"
         ],
         "latest_progress": [
+          "01月02日 01:07 UTC，Al Jazeera报道：“California hit by flash floods on New Year’s Day”。",
           "01月01日 22:38 UTC，DW Top Stories报道：“Severe storm washes out New Year celebrations across California”。",
-          "01月01日 21:46 UTC，Al Jazeera报道：“New year storm hits California”。",
-          "12月31日 12:23 UTC，NPR World报道：“California storm disrupts New Year's plans. And, missed chances to investigate Epstein”。"
+          "01月01日 21:46 UTC，Al Jazeera报道：“New year storm hits California”。"
         ],
         "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
         "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
@@ -73,6 +283,21 @@
       },
       "articles": [
         {
+          "article_id": "art_45bd3fefc9c838d9af6f",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+          "title": "California hit by flash floods on New Year’s Day",
+          "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2027-01-02T01:07:09+00:00",
+          "fetched_at": "2027-01-02T03:30:43.895937+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
           "article_id": "art_561bfcdc4788db6088ba",
           "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-top-1022-rdf",
           "canonical_url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-top-1022-rdf",
@@ -81,7 +306,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2027-01-01T22:38:00+00:00",
-          "fetched_at": "2027-01-01T22:46:52.865714+00:00",
+          "fetched_at": "2027-01-02T03:30:43.635392+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -96,7 +321,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2027-01-01T21:46:06+00:00",
-          "fetched_at": "2027-01-01T22:46:53.088246+00:00",
+          "fetched_at": "2027-01-02T03:30:43.896882+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -111,9 +336,208 @@
           "source": "NPR World",
           "source_type": "rss",
           "published_at": "2026-12-31T12:23:21+00:00",
-          "fetched_at": "2027-01-01T22:46:52.967415+00:00",
+          "fetched_at": "2027-01-02T03:30:43.710897+00:00",
           "language": "en",
           "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_4670d10febae31533b8d",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "category": "军事安全",
+      "score": 74.9,
+      "score_breakdown": {
+        "coverage": 13.9,
+        "source_diversity": 10.8,
+        "region_diversity": 7.5,
+        "recency": 18.7,
+        "credibility": 9.8,
+        "impact": 13.0,
+        "velocity": 1.2
+      },
+      "first_seen": "2026-12-31T09:56:52+00:00",
+      "last_updated": "2027-01-01T23:37:25+00:00",
+      "source_count": 3,
+      "article_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "BBC World",
+        "NPR World"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East",
+        "North America"
+      ],
+      "keywords": [
+        "ceasefire",
+        "ukraine",
+        "russia",
+        "year",
+        "violations",
+        "day",
+        "set",
+        "more"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、BBC World、NPR World等来源的3篇报道，当前关注的军事安全事件为“Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
+        "participants": [
+          "Missile",
+          "Ukraine",
+          "New Year",
+          "Russia"
+        ],
+        "latest_progress": [
+          "01月01日 23:37 UTC，Al Jazeera报道：“Missile alerts issued across Ukraine after New Year ceasefire ends”。",
+          "12月31日 20:15 UTC，BBC World报道：“Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations”。",
+          "12月31日 09:56 UTC，NPR World报道：“Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners”。"
+        ],
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
+        "watch_indicators": [
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_44e80630de199c7faaef",
+          "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+          "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2027-01-01T23:37:25+00:00",
+          "fetched_at": "2027-01-02T03:30:43.896352+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_872e981fe6d7a35aa83d",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_campaign=rss&at_medium=RSS",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+          "source": "BBC World",
+          "source_type": "rss",
+          "published_at": "2026-12-31T20:15:31+00:00",
+          "fetched_at": "2027-01-02T03:30:43.345938+00:00",
+          "language": "en",
+          "region": "Europe",
+          "source_weight": 1.0,
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+        },
+        {
+          "article_id": "art_656201c909004f1de4b6",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+          "canonical_url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+          "source": "NPR World",
+          "source_type": "rss",
+          "published_at": "2026-12-31T09:56:52+00:00",
+          "fetched_at": "2027-01-02T03:30:43.711055+00:00",
+          "language": "en",
+          "region": "North America",
+          "source_weight": 0.95,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_94a9a7fe75599d76e36a",
+      "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "category": "社会突发",
+      "score": 70.4,
+      "score_breakdown": {
+        "coverage": 11.0,
+        "source_diversity": 7.2,
+        "region_diversity": 5.0,
+        "recency": 20.7,
+        "credibility": 9.8,
+        "impact": 11.7,
+        "velocity": 5.0
+      },
+      "first_seen": "2027-01-01T20:04:00+00:00",
+      "last_updated": "2027-01-02T02:06:00+00:00",
+      "source_count": 2,
+      "article_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "DW Top Stories"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "keywords": [
+        "france",
+        "storm",
+        "eric",
+        "power",
+        "strong",
+        "winds",
+        "heavy",
+        "rain"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera、DW Top Stories等来源的2篇报道，当前关注的社会突发事件为“France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "participants": [
+          "France",
+          "Storm Eric",
+          "New Year"
+        ],
+        "latest_progress": [
+          "01月02日 02:06 UTC，Al Jazeera报道：“France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power”。",
+          "01月01日 20:04 UTC，DW Top Stories报道：“Storm Eric disrupts New Year travel, cuts power across France”。"
+        ],
+        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
+        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "watch_indicators": [
+          "伤亡和受影响范围",
+          "救援与基础设施恢复",
+          "次生灾害或跨境扩散"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_54328054c7c4e436dee1",
+          "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+          "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+          "summary": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2027-01-02T02:06:00+00:00",
+          "fetched_at": "2027-01-02T03:30:43.895651+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        },
+        {
+          "article_id": "art_1026ce7b9bfc14dc0bb0",
+          "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-top-1022-rdf",
+          "canonical_url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-top-1022-rdf",
+          "title": "Storm Eric disrupts New Year travel, cuts power across France",
+          "summary": "Forecasters have warned of strong winds, heavy rain and snow in France. Train services ⁠have been severely disrupted, and hundreds of thousands of households were left without electricity.",
+          "source": "DW Top Stories",
+          "source_type": "rss",
+          "published_at": "2027-01-01T20:04:00+00:00",
+          "fetched_at": "2027-01-02T03:30:43.635556+00:00",
+          "language": "en",
+          "region": "Europe",
           "source_weight": 0.95,
           "image_url": null
         }
@@ -123,12 +547,12 @@
       "event_id": "evt_2a38776562bcb9b7bab8",
       "title": "Truck explosion in New York City injures eight people",
       "category": "社会突发",
-      "score": 71.0,
+      "score": 67.3,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 21.1,
+        "recency": 17.4,
         "credibility": 10.0,
         "impact": 11.7,
         "velocity": 5.0
@@ -186,7 +610,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2027-01-01T21:49:52+00:00",
-          "fetched_at": "2027-01-01T22:46:53.088107+00:00",
+          "fetched_at": "2027-01-02T03:30:43.896803+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -201,7 +625,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2027-01-01T20:38:39+00:00",
-          "fetched_at": "2027-01-01T22:46:50.361458+00:00",
+          "fetched_at": "2027-01-02T03:30:43.345501+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -210,125 +634,15 @@
       ]
     },
     {
-      "event_id": "evt_9f3e7cfdf92a84484f59",
-      "title": "Kashmiri man mourns 28 family members killed in avalanche",
-      "category": "国际政治",
-      "score": 70.9,
-      "score_breakdown": {
-        "coverage": 13.9,
-        "source_diversity": 10.8,
-        "region_diversity": 7.5,
-        "recency": 16.4,
-        "credibility": 9.7,
-        "impact": 11.0,
-        "velocity": 1.6
-      },
-      "first_seen": "2026-12-31T11:13:35+00:00",
-      "last_updated": "2027-01-01T15:42:13+00:00",
-      "source_count": 3,
-      "article_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "DW Top Stories",
-        "NPR World"
-      ],
-      "regions": [
-        "Europe",
-        "Middle East",
-        "North America"
-      ],
-      "keywords": [
-        "people",
-        "killed",
-        "avalanche",
-        "kashmir",
-        "least",
-        "india",
-        "minister",
-        "village"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera、DW Top Stories、NPR World等来源的3篇报道，当前关注的国际政治事件为“Kashmiri man mourns 28 family members killed in avalanche”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
-        "participants": [
-          "Kashmiri",
-          "India",
-          "Race",
-          "Kashmir India",
-          "Himalayan Kashmir"
-        ],
-        "latest_progress": [
-          "01月01日 15:42 UTC，Al Jazeera报道：“Kashmiri man mourns 28 family members killed in avalanche”。",
-          "01月01日 05:22 UTC，DW Top Stories报道：“India news: Race to find dozens missing under snow in Kashmir”。",
-          "12月31日 11:13 UTC，NPR World报道：“India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir”。"
-        ],
-        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
-        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
-        "watch_indicators": [
-          "官方声明与后续会谈",
-          "制裁或政策文本落地",
-          "主要经济体立场变化"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_046a186def553f0da78c",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-          "title": "Kashmiri man mourns 28 family members killed in avalanche",
-          "summary": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2027-01-01T15:42:13+00:00",
-          "fetched_at": "2027-01-01T22:46:53.090500+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_74b571ef11a840799024",
-          "url": "https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-top-1022-rdf",
-          "canonical_url": "https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-top-1022-rdf",
-          "title": "India news: Race to find dozens missing under snow in Kashmir",
-          "summary": "A massive avalanche struck Gund Gul Sheikh village in Kashmir's Gurez valley, with as many as 65 people feared killed. Rescue efforts are being hampered by heavy snowfall and poor visibility.",
-          "source": "DW Top Stories",
-          "source_type": "rss",
-          "published_at": "2027-01-01T05:22:00+00:00",
-          "fetched_at": "2027-01-01T22:46:52.867283+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 0.95,
-          "image_url": null
-        },
-        {
-          "article_id": "art_8047d01a5a546129e630",
-          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-          "canonical_url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-          "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-          "source": "NPR World",
-          "source_type": "rss",
-          "published_at": "2026-12-31T11:13:35+00:00",
-          "fetched_at": "2027-01-01T22:46:52.967547+00:00",
-          "language": "en",
-          "region": "North America",
-          "source_weight": 0.95,
-          "image_url": null
-        }
-      ]
-    },
-    {
       "event_id": "evt_5fa86a2e5d6b487bceab",
       "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
       "category": "军事安全",
-      "score": 70.8,
+      "score": 67.2,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 5.0,
-        "recency": 19.8,
+        "recency": 16.3,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
@@ -385,7 +699,7 @@
           "source": "Al Jazeera",
           "source_type": "rss",
           "published_at": "2027-01-01T20:18:34+00:00",
-          "fetched_at": "2027-01-01T22:46:53.088662+00:00",
+          "fetched_at": "2027-01-02T03:30:43.897132+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
@@ -400,7 +714,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2027-01-01T18:44:00+00:00",
-          "fetched_at": "2027-01-01T22:46:52.866182+00:00",
+          "fetched_at": "2027-01-02T03:30:43.635718+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -412,12 +726,12 @@
       "event_id": "evt_e60c4889b586a16c9f2c",
       "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
       "category": "军事安全",
-      "score": 68.7,
+      "score": 65.1,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 2.5,
-        "recency": 20.3,
+        "recency": 16.6,
         "credibility": 9.8,
         "impact": 13.0,
         "velocity": 5.0
@@ -473,7 +787,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2027-01-01T20:48:00+00:00",
-          "fetched_at": "2027-01-01T22:46:52.865848+00:00",
+          "fetched_at": "2027-01-02T03:30:43.635471+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -488,7 +802,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2027-01-01T18:18:02+00:00",
-          "fetched_at": "2027-01-01T22:46:50.360826+00:00",
+          "fetched_at": "2027-01-02T03:30:43.345060+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -497,105 +811,15 @@
       ]
     },
     {
-      "event_id": "evt_269cf5e06d3e48e63f0e",
-      "title": "Cuba relying on China to develop drones, US intel assessment claims",
-      "category": "军事安全",
-      "score": 66.9,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.8,
-        "credibility": 10.0,
-        "impact": 13.0,
-        "velocity": 5.0
-      },
-      "first_seen": "2027-01-01T17:42:13+00:00",
-      "last_updated": "2027-01-01T22:32:50+00:00",
-      "source_count": 1,
-      "article_count": 2,
-      "sources": [
-        "Al Jazeera"
-      ],
-      "regions": [
-        "Middle East"
-      ],
-      "keywords": [
-        "claims",
-        "cuba",
-        "drones",
-        "report",
-        "growing",
-        "iran",
-        "relying",
-        "china"
-      ],
-      "analysis": {
-        "what_happened": "据Al Jazeera等来源的2篇报道，当前关注的军事安全事件为“Cuba relying on China to develop drones, US intel assessment claims”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
-        "participants": [
-          "Did Iran",
-          "Cuba",
-          "What",
-          "US",
-          "China"
-        ],
-        "latest_progress": [
-          "01月01日 22:32 UTC，Al Jazeera报道：“Did Iran supply Cuba with drones? What we know about US claims”。",
-          "01月01日 17:42 UTC，Al Jazeera报道：“Cuba relying on China to develop drones, US intel assessment claims”。"
-        ],
-        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
-        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
-        "watch_indicators": [
-          "冲突范围与烈度",
-          "停火或斡旋进展",
-          "关键航线与基础设施状态"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_78f9c108b10709691ae0",
-          "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-          "title": "Did Iran supply Cuba with drones? What we know about US claims",
-          "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2027-01-01T22:32:50+00:00",
-          "fetched_at": "2027-01-01T22:46:53.087948+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        },
-        {
-          "article_id": "art_061a3d3d66ad5527256d",
-          "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-          "title": "Cuba relying on China to develop drones, US intel assessment claims",
-          "summary": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
-          "source": "Al Jazeera",
-          "source_type": "rss",
-          "published_at": "2027-01-01T17:42:13+00:00",
-          "fetched_at": "2027-01-01T22:46:53.089538+00:00",
-          "language": "en",
-          "region": "Middle East",
-          "source_weight": 1.0,
-          "image_url": null
-        }
-      ]
-    },
-    {
       "event_id": "evt_668057cd502df6e8ef19",
       "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "category": "国际政治",
-      "score": 66.3,
+      "score": 62.4,
       "score_breakdown": {
         "coverage": 11.0,
         "source_diversity": 7.2,
         "region_diversity": 2.5,
-        "recency": 21.6,
+        "recency": 17.7,
         "credibility": 9.8,
         "impact": 11.0,
         "velocity": 3.1
@@ -653,7 +877,7 @@
           "source": "BBC World",
           "source_type": "rss",
           "published_at": "2027-01-01T22:20:53+00:00",
-          "fetched_at": "2027-01-01T22:46:50.360957+00:00",
+          "fetched_at": "2027-01-02T03:30:43.345155+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 1.0,
@@ -668,7 +892,7 @@
           "source": "DW Top Stories",
           "source_type": "rss",
           "published_at": "2027-01-01T12:49:00+00:00",
-          "fetched_at": "2027-01-01T22:46:52.866498+00:00",
+          "fetched_at": "2027-01-02T03:30:43.635923+00:00",
           "language": "en",
           "region": "Europe",
           "source_weight": 0.95,
@@ -677,196 +901,21 @@
       ]
     },
     {
-      "event_id": "evt_5166e2b5752ab0a4a7a8",
-      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-      "category": "社会突发",
-      "score": 61.5,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 3.6,
-        "region_diversity": 2.5,
-        "recency": 21.1,
-        "credibility": 10.0,
-        "impact": 11.7,
-        "velocity": 1.6
-      },
-      "first_seen": "2027-01-01T02:43:08+00:00",
-      "last_updated": "2027-01-01T21:48:47+00:00",
-      "source_count": 1,
-      "article_count": 2,
-      "sources": [
-        "BBC World"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "keywords": [
-        "rose",
-        "first",
-        "time",
-        "ever",
-        "more",
-        "than",
-        "tornado",
-        "california's"
-      ],
-      "analysis": {
-        "what_happened": "据BBC World等来源的2篇报道，当前关注的社会突发事件为“Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
-        "participants": [
-          "Rose Bowl",
-          "Los Angeles California",
-          "Rose Parade"
-        ],
-        "latest_progress": [
-          "01月01日 21:48 UTC，BBC World报道：“Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles”。",
-          "01月01日 02:43 UTC，BBC World报道：“California's Rose Parade postponed for first time ever over relentless storm”。"
-        ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
-        "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_fd8afeba453067d6d090",
-          "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_campaign=rss&at_medium=RSS",
-          "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-          "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2027-01-01T21:48:47+00:00",
-          "fetched_at": "2027-01-01T22:46:50.361935+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg"
-        },
-        {
-          "article_id": "art_9f00d9c7f226df44a82f",
-          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_campaign=rss&at_medium=RSS",
-          "title": "California's Rose Parade postponed for first time ever over relentless storm",
-          "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-          "source": "BBC World",
-          "source_type": "rss",
-          "published_at": "2027-01-01T02:43:08+00:00",
-          "fetched_at": "2027-01-01T22:46:50.363736+00:00",
-          "language": "en",
-          "region": "Europe",
-          "source_weight": 1.0,
-          "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_87d34b3e4f3af9e48cad",
-      "title": "PM orders strict protection of citizen data , financial institutions",
-      "category": "经济金融",
-      "score": 61.1,
-      "score_breakdown": {
-        "coverage": 11.0,
-        "source_diversity": 7.2,
-        "region_diversity": 2.5,
-        "recency": 16.2,
-        "credibility": 7.5,
-        "impact": 11.7,
-        "velocity": 5.0
-      },
-      "first_seen": "2027-01-01T13:45:00+00:00",
-      "last_updated": "2027-01-01T15:30:00+00:00",
-      "source_count": 2,
-      "article_count": 2,
-      "sources": [
-        "radio.gov.pk",
-        "samaa.tv"
-      ],
-      "regions": [
-        "Pakistan"
-      ],
-      "keywords": [
-        "orders",
-        "protection",
-        "citizen",
-        "data",
-        "strict",
-        "financial",
-        "institutions",
-        "against"
-      ],
-      "analysis": {
-        "what_happened": "据radio.gov.pk、samaa.tv等来源的2篇报道，当前关注的经济金融事件为“PM orders strict protection of citizen data , financial institutions”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "宏观政策与金融条件变化会影响全球增长、融资成本和资产定价。",
-        "participants": [
-          "PM"
-        ],
-        "latest_progress": [
-          "01月01日 15:30 UTC，radio.gov.pk报道：“PM orders protection of citizen data against cyber threats”。",
-          "01月01日 13:45 UTC，samaa.tv报道：“PM orders strict protection of citizen data , financial institutions”。"
-        ],
-        "china_impact": "关注外需、人民币汇率、跨境资金以及国内政策对冲空间。",
-        "market_impact": "利率、汇率、股票与大宗商品可能根据数据和政策预期重新定价。",
-        "watch_indicators": [
-          "央行与财政部门表态",
-          "通胀和就业数据",
-          "利率、汇率与资金流向"
-        ],
-        "analysis_mode": "规则模板"
-      },
-      "articles": [
-        {
-          "article_id": "art_b06c38ec7d795590bfdd",
-          "url": "https://www.radio.gov.pk/01-01-2027/pm-orders-protection-of-citizens-data-against-cyber-threats",
-          "canonical_url": "https://www.radio.gov.pk/01-01-2027/pm-orders-protection-of-citizens-data-against-cyber-threats",
-          "title": "PM orders protection of citizen data against cyber threats",
-          "summary": "",
-          "source": "radio.gov.pk",
-          "source_type": "gdelt",
-          "published_at": "2027-01-01T15:30:00+00:00",
-          "fetched_at": "2027-01-01T22:46:50.207763+00:00",
-          "language": "English",
-          "region": "Pakistan",
-          "source_weight": 0.75,
-          "image_url": "https://newsimage.radio.gov.pk/20270101/2179839631798810520.jpg"
-        },
-        {
-          "article_id": "art_2d75840c1e1f7522c566",
-          "url": "https://www.samaa.tv/2087363225-pm-orders-strict-protection-of-citizens-data-financial-institutions",
-          "canonical_url": "https://www.samaa.tv/2087363225-pm-orders-strict-protection-of-citizens-data-financial-institutions",
-          "title": "PM orders strict protection of citizen data , financial institutions",
-          "summary": "",
-          "source": "samaa.tv",
-          "source_type": "gdelt",
-          "published_at": "2027-01-01T13:45:00+00:00",
-          "fetched_at": "2027-01-01T22:46:50.209607+00:00",
-          "language": "English",
-          "region": "Pakistan",
-          "source_weight": 0.75,
-          "image_url": "https://images.samaa.tv/images/Shehbaz-Sharif-oman-Pakistan-Poverty.jpg"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_169965307926935b926b",
-      "title": "French police investigate new year explosion that injured dozens",
-      "category": "社会突发",
-      "score": 60.6,
+      "event_id": "evt_b10905ea310cf219cfaa",
+      "title": "Iran fires missiles after new joint US-Israeli attack",
+      "category": "军事安全",
+      "score": 59.5,
       "score_breakdown": {
         "coverage": 6.9,
         "source_diversity": 3.6,
         "region_diversity": 2.5,
-        "recency": 20.8,
+        "recency": 18.4,
         "credibility": 10.0,
-        "impact": 11.7,
+        "impact": 13.0,
         "velocity": 5.0
       },
-      "first_seen": "2027-01-01T21:27:54+00:00",
-      "last_updated": "2027-01-01T21:27:54+00:00",
+      "first_seen": "2027-01-01T23:14:56+00:00",
+      "last_updated": "2027-01-01T23:14:56+00:00",
       "source_count": 1,
       "article_count": 1,
       "sources": [
@@ -876,44 +925,117 @@
         "Middle East"
       ],
       "keywords": [
-        "french",
-        "police",
-        "year",
-        "explosion",
-        "injured",
-        "investigate",
-        "dozens",
-        "examining"
+        "iran",
+        "fires",
+        "missiles",
+        "joint",
+        "us-israeli",
+        "attack",
+        "president",
+        "donald"
       ],
       "analysis": {
-        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的社会突发事件为“French police investigate new year explosion that injured dozens”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
-        "why_important": "突发事件通常具有高不确定性，可能迅速扩大人道、治理和经济影响。",
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的军事安全事件为“Iran fires missiles after new joint US-Israeli attack”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "安全局势升级会带来人员、贸易通道和地缘政治层面的连锁反应。",
         "participants": [
-          "French"
+          "Iran",
+          "US",
+          "Israeli"
         ],
         "latest_progress": [
-          "01月01日 21:27 UTC，Al Jazeera报道：“French police investigate new year explosion that injured dozens”。"
+          "01月01日 23:14 UTC，Al Jazeera报道：“Iran fires missiles after new joint US-Israeli attack”。"
         ],
-        "china_impact": "关注当地中国公民和项目安全、救援协作以及相关商品供给。",
-        "market_impact": "影响通常集中在当地资产、保险、交通和相关商品，需观察是否外溢。",
+        "china_impact": "关注中国公民与企业安全、航运通道、能源进口和地区外交空间。",
+        "market_impact": "避险资产、能源价格、航运费率及国防板块可能出现波动。",
         "watch_indicators": [
-          "伤亡和受影响范围",
-          "救援与基础设施恢复",
-          "次生灾害或跨境扩散"
+          "冲突范围与烈度",
+          "停火或斡旋进展",
+          "关键航线与基础设施状态"
         ],
         "analysis_mode": "规则模板"
       },
       "articles": [
         {
-          "article_id": "art_fb1847bd7a8892701939",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-          "title": "French police investigate new year explosion that injured dozens",
-          "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+          "article_id": "art_a54c7725cb83c457accb",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+          "title": "Iran fires missiles after new joint US-Israeli attack",
+          "summary": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
           "source": "Al Jazeera",
           "source_type": "rss",
-          "published_at": "2027-01-01T21:27:54+00:00",
-          "fetched_at": "2027-01-01T22:46:53.088381+00:00",
+          "published_at": "2027-01-01T23:14:56+00:00",
+          "fetched_at": "2027-01-02T03:30:43.896525+00:00",
+          "language": "en",
+          "region": "Middle East",
+          "source_weight": 1.0,
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ab76230e55019f61fea9",
+      "title": "Uganda’s Mount Elgon families fight to keep their land",
+      "category": "国际政治",
+      "score": 58.8,
+      "score_breakdown": {
+        "coverage": 6.9,
+        "source_diversity": 3.6,
+        "region_diversity": 2.5,
+        "recency": 19.8,
+        "credibility": 10.0,
+        "impact": 11.0,
+        "velocity": 5.0
+      },
+      "first_seen": "2027-01-02T00:55:24+00:00",
+      "last_updated": "2027-01-02T00:55:24+00:00",
+      "source_count": 1,
+      "article_count": 1,
+      "sources": [
+        "Al Jazeera"
+      ],
+      "regions": [
+        "Middle East"
+      ],
+      "keywords": [
+        "uganda",
+        "mount",
+        "elgon",
+        "families",
+        "fight",
+        "keep",
+        "land",
+        "residents"
+      ],
+      "analysis": {
+        "what_happened": "据Al Jazeera等来源的1篇报道，当前关注的国际政治事件为“Uganda’s Mount Elgon families fight to keep their land”。以下内容依据标题和摘要自动整理；具体事实请核对原文。",
+        "why_important": "事件可能改变外交关系、政策预期或地区力量平衡。",
+        "participants": [
+          "Uganda",
+          "Mount Elgon"
+        ],
+        "latest_progress": [
+          "01月02日 00:55 UTC，Al Jazeera报道：“Uganda’s Mount Elgon families fight to keep their land”。"
+        ],
+        "china_impact": "关注相关外交立场、双边经贸安排以及对中国企业海外经营环境的影响。",
+        "market_impact": "政策与制裁预期可能通过风险偏好、汇率和跨境资本流动影响市场。",
+        "watch_indicators": [
+          "官方声明与后续会谈",
+          "制裁或政策文本落地",
+          "主要经济体立场变化"
+        ],
+        "analysis_mode": "规则模板"
+      },
+      "articles": [
+        {
+          "article_id": "art_4514ef1475eecd0a86c0",
+          "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+          "canonical_url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+          "title": "Uganda’s Mount Elgon families fight to keep their land",
+          "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+          "source": "Al Jazeera",
+          "source_type": "rss",
+          "published_at": "2027-01-02T00:55:24+00:00",
+          "fetched_at": "2027-01-02T03:30:43.896024+00:00",
           "language": "en",
           "region": "Middle East",
           "source_weight": 1.0,
